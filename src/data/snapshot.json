@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T19:15:31.269Z",
+  "generatedAt": "2026-12-01T19:22:43.088Z",
   "entries": {
     "fahrschule": {
-      "capturedAt": "2026-12-01T19:15:26.708Z",
+      "capturedAt": "2026-12-01T19:22:40.612Z",
       "data": {
         "budgetGesamt": 2400,
         "preisFahrstunde": 89,
-        "bezahlt": 2864.82,
-        "bezahltAusBudget": 1899,
+        "bezahlt": 2810.82,
+        "bezahltAusBudget": 1845,
         "bezahltVonMarcel": 965.82,
-        "budgetRest": 501,
+        "budgetRest": 555,
         "offenFixSumme": 337.3,
         "offenFix": [
           {
@@ -22,8 +22,8 @@
           }
         ],
         "fahrstundenBezahlt": 1068,
-        "elternOffen": 501,
-        "duOffen": 815.3,
+        "elternOffen": 555,
+        "duOffen": 761.3,
         "sonderfahrtenOffen": 0,
         "sonderfahrtenKosten": 1068,
         "uebungsstundenGefahren": 3,
@@ -34,23 +34,23 @@
         "gutscheinMoeglich": 178,
         "gutscheinEinrechnen": false,
         "uebungKosten": 979,
-        "gesamtMinimum": 4181.12,
-        "eigenanteil": 1781.12,
-        "markerAnteil": 57.40088780039798,
+        "gesamtMinimum": 4127.12,
+        "eigenanteil": 1727.12,
+        "markerAnteil": 58.15193161332842,
         "segmente": [
           {
             "key": "eltern_bezahlt",
             "label": "Eltern bezahlt",
-            "betrag": 1899,
-            "anteil": 45.4184524720649,
+            "betrag": 1845,
+            "anteil": 44.704297427746226,
             "bezahlt": true,
             "wer": "eltern"
           },
           {
             "key": "eltern_offen",
             "label": "Eltern offen",
-            "betrag": 501,
-            "anteil": 11.982435328333079,
+            "betrag": 555,
+            "anteil": 13.447634185582197,
             "bezahlt": false,
             "wer": "eltern"
           },
@@ -58,15 +58,15 @@
             "key": "du_bezahlt",
             "label": "du bezahlt",
             "betrag": 965.82,
-            "anteil": 23.099552273075158,
+            "anteil": 23.40179107949369,
             "bezahlt": true,
             "wer": "marcel"
           },
           {
             "key": "du_offen",
             "label": "du offen",
-            "betrag": 815.3,
-            "anteil": 19.499559926526864,
+            "betrag": 761.3,
+            "anteil": 18.446277307177887,
             "bezahlt": false,
             "wer": "marcel"
           }
@@ -106,10 +106,10 @@
           },
           {
             "posten": "Fahrstunden 23.11. + 27.11. (4 x Autobahn)",
-            "betrag": 410,
+            "betrag": 356,
             "zahler": "Vater",
             "datum": "2026-12-01",
-            "hinweis": "Von Marcel am 01.12.2026 gemeldet: Vater hat 210,00 + 200,00 EUR ueberwiesen, damit sind laut Marcel alle Fahrten ausser den 3 Nachtfahrten vom 01.12. bezahlt. Offen waren rechnerisch nur 4 x 89,00 = 356,00 EUR (Nr. 8 und 9). Die Differenz von 54,00 EUR ist UNGEKLAERT (Guthaben? andere Position?) - bei Marcel/APEX nachfragen. deckt_fahrstunden = 356,00, weil nur diese Stunden in sonderfahrten mitgezaehlt werden. Genaues Ueberweisungsdatum nicht genannt, 01.12. ist das Meldedatum.",
+            "hinweis": "Geklaert mit Marcel am 01.12.2026: Vater hat MARCEL 410,00 EUR ueberwiesen (210 + 200). Marcel hat davon am 01.12. genau 356,00 EUR an APEX ueberwiesen (4 x 89,00, Nr. 8 und 9). Als Zahler steht Vater, weil es Geld aus dem Elternbudget ist. Die restlichen 54,00 EUR liegen als Polster bei Marcel (siehe vorschuss_bei_marcel) und sind KEINE Ausgabe. Die 3 Nachtfahrten vom 01.12. (267,00 EUR) sind noch nicht bezahlt.",
             "deckt_fahrstunden": 356
           }
         ],
@@ -250,10 +250,10 @@
         "alternativ": {
           "budgetGesamt": 2400,
           "preisFahrstunde": 89,
-          "bezahlt": 2864.82,
-          "bezahltAusBudget": 1899,
+          "bezahlt": 2810.82,
+          "bezahltAusBudget": 1845,
           "bezahltVonMarcel": 965.82,
-          "budgetRest": 501,
+          "budgetRest": 555,
           "offenFixSumme": 337.3,
           "offenFix": [
             {
@@ -266,8 +266,8 @@
             }
           ],
           "fahrstundenBezahlt": 1068,
-          "elternOffen": 501,
-          "duOffen": 637.3,
+          "elternOffen": 555,
+          "duOffen": 583.3,
           "sonderfahrtenOffen": 0,
           "sonderfahrtenKosten": 1068,
           "uebungsstundenGefahren": 3,
@@ -278,23 +278,23 @@
           "gutscheinMoeglich": 178,
           "gutscheinEinrechnen": true,
           "uebungKosten": 801,
-          "gesamtMinimum": 4003.12,
-          "eigenanteil": 1603.12,
-          "markerAnteil": 59.953236475549076,
+          "gesamtMinimum": 3949.12,
+          "eigenanteil": 1549.12,
+          "markerAnteil": 60.773032979499234,
           "segmente": [
             {
               "key": "eltern_bezahlt",
               "label": "Eltern bezahlt",
-              "betrag": 1899,
-              "anteil": 47.437998361278204,
+              "betrag": 1845,
+              "anteil": 46.71926910299003,
               "bezahlt": true,
               "wer": "eltern"
             },
             {
               "key": "eltern_offen",
               "label": "Eltern offen",
-              "betrag": 501,
-              "anteil": 12.515238114270868,
+              "betrag": 555,
+              "anteil": 14.053763876509198,
               "bezahlt": false,
               "wer": "eltern"
             },
@@ -302,15 +302,15 @@
               "key": "du_bezahlt",
               "label": "du bezahlt",
               "betrag": 965.82,
-              "anteil": 24.126681188672837,
+              "anteil": 24.45658779677498,
               "bezahlt": true,
               "wer": "marcel"
             },
             {
               "key": "du_offen",
               "label": "du offen",
-              "betrag": 637.3,
-              "anteil": 15.920082335778094,
+              "betrag": 583.3,
+              "anteil": 14.77037922372579,
               "bezahlt": false,
               "wer": "marcel"
             }
@@ -350,10 +350,10 @@
             },
             {
               "posten": "Fahrstunden 23.11. + 27.11. (4 x Autobahn)",
-              "betrag": 410,
+              "betrag": 356,
               "zahler": "Vater",
               "datum": "2026-12-01",
-              "hinweis": "Von Marcel am 01.12.2026 gemeldet: Vater hat 210,00 + 200,00 EUR ueberwiesen, damit sind laut Marcel alle Fahrten ausser den 3 Nachtfahrten vom 01.12. bezahlt. Offen waren rechnerisch nur 4 x 89,00 = 356,00 EUR (Nr. 8 und 9). Die Differenz von 54,00 EUR ist UNGEKLAERT (Guthaben? andere Position?) - bei Marcel/APEX nachfragen. deckt_fahrstunden = 356,00, weil nur diese Stunden in sonderfahrten mitgezaehlt werden. Genaues Ueberweisungsdatum nicht genannt, 01.12. ist das Meldedatum.",
+              "hinweis": "Geklaert mit Marcel am 01.12.2026: Vater hat MARCEL 410,00 EUR ueberwiesen (210 + 200). Marcel hat davon am 01.12. genau 356,00 EUR an APEX ueberwiesen (4 x 89,00, Nr. 8 und 9). Als Zahler steht Vater, weil es Geld aus dem Elternbudget ist. Die restlichen 54,00 EUR liegen als Polster bei Marcel (siehe vorschuss_bei_marcel) und sind KEINE Ausgabe. Die 3 Nachtfahrten vom 01.12. (267,00 EUR) sind noch nicht bezahlt.",
               "deckt_fahrstunden": 356
             }
           ],
@@ -495,7 +495,7 @@
       }
     },
     "graph": {
-      "capturedAt": "2026-12-01T19:15:30.275Z",
+      "capturedAt": "2026-12-01T19:22:42.549Z",
       "data": {
         "nodes": [
           {
@@ -1451,6 +1451,14 @@
         ],
         "edges": [
           {
+            "source": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen",
+            "target": "02 Projekte/Abitur"
+          },
+          {
             "source": "00 Kontext/Erinnerungen - Archiv",
             "target": "02 Projekte/TikTok KI-Videos"
           },
@@ -1743,16 +1751,16 @@
             "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
           },
           {
+            "source": "00 Kontext/ICP",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
             "source": "00 Kontext/Kalender-Kategorien",
             "target": "03 Bereiche/Sport & Fitness/Sport & Fitness"
           },
           {
             "source": "00 Kontext/Kalender-Kategorien",
             "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "00 Kontext/Branding",
-            "target": "07 Anhänge"
           },
           {
             "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
@@ -1799,10 +1807,6 @@
             "target": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen"
           },
           {
-            "source": "00 Kontext/ICP",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
             "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
             "target": "CLAUDE"
           },
@@ -1827,12 +1831,8 @@
             "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
           {
-            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
-            "target": "03 Bereiche/Sport & Fitness/Skischuhe - Passform und Größe"
-          },
-          {
-            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
-            "target": "00 Kontext/Erinnerungen"
+            "source": "00 Kontext/Branding",
+            "target": "07 Anhänge"
           },
           {
             "source": "02 Projekte/Abitur",
@@ -1891,6 +1891,14 @@
             "target": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)"
           },
           {
+            "source": "02 Projekte/Etsy Listing - Budget Planer",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "02 Projekte/Etsy Listing - Budget Planer",
+            "target": "04 Ressourcen/KI & E-Commerce/Etsy Konkurrenzanalyse Budget Planer"
+          },
+          {
             "source": "02 Projekte/Führerschein - Budget (Daten)",
             "target": "02 Projekte/Führerschein"
           },
@@ -1928,10 +1936,6 @@
           },
           {
             "source": "02 Projekte/KI Business (Etsy Shop)",
-            "target": "02 Projekte/Etsy Listing - Budget Planer"
-          },
-          {
-            "source": "02 Projekte/KI Business (Etsy Shop)",
             "target": "00 Kontext/Branding"
           },
           {
@@ -1951,8 +1955,52 @@
             "target": "04 Ressourcen/KI & E-Commerce/KI-Geld-Videos - Auswertung 27.11.2026"
           },
           {
-            "source": "02 Projekte/Etsy Listing - Budget Planer",
-            "target": "04 Ressourcen/KI & E-Commerce/Etsy Konkurrenzanalyse Budget Planer"
+            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
+            "target": "03 Bereiche/Sport & Fitness/Skischuhe - Passform und Größe"
+          },
+          {
+            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Gliederungs-Revision (25.10.2026)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.4 (Risikoklassen)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)"
           },
           {
             "source": "02 Projekte/TikTok KI-Videos",
@@ -1981,50 +2029,6 @@
           {
             "source": "02 Projekte/TikTok KI-Videos",
             "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Gliederungs-Revision (25.10.2026)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.4 (Risikoklassen)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.3 (Folgen)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 5 (Regulierung nach der Finanzkrise)",
@@ -2083,6 +2087,10 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
           },
           {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.3 (Folgen)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
+          },
+          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
@@ -2091,32 +2099,12 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
-            "target": "05 Daily Notes/2026-10-18"
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
-            "target": "05 Daily Notes/2026-10-19"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Überarbeitungsblock 3.3 bis 3.6 (07.11.2026)"
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
@@ -2167,12 +2155,8 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Materialsammlung (geparkte Sätze)"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)"
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Überarbeitungsblock 3.3 bis 3.6 (07.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
@@ -2185,6 +2169,66 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
+            "target": "05 Daily Notes/2026-10-18"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
+            "target": "05 Daily Notes/2026-10-19"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "05 Daily Notes/2026-10-25"
+          },
+          {
+            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
+          },
+          {
+            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "03 Bereiche/Finanzen/Finanzen",
+            "target": "04 Ressourcen/Investieren & Immobilien/Investieren & Immobilien"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit",
@@ -2217,10 +2261,6 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Materialsammlung (geparkte Sätze)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit",
-            "target": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit",
@@ -2287,46 +2327,6 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 6 (Fazit)"
           },
           {
-            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "05 Daily Notes/2026-10-25"
-          },
-          {
-            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
-          },
-          {
-            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
-          },
-          {
-            "source": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)",
-            "target": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck"
-          },
-          {
-            "source": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)",
-            "target": "02 Projekte/Etsy Listing - Budget Planer"
-          },
-          {
-            "source": "03 Bereiche/Finanzen/Finanzen",
-            "target": "04 Ressourcen/Investieren & Immobilien/Investieren & Immobilien"
-          },
-          {
             "source": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log",
             "target": "05 Daily Notes/2026-10-18"
           },
@@ -2351,6 +2351,14 @@
             "target": "03 Bereiche/Gesundheit/Gesundheit"
           },
           {
+            "source": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)",
+            "target": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck"
+          },
+          {
+            "source": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)",
+            "target": "02 Projekte/Etsy Listing - Budget Planer"
+          },
+          {
             "source": "03 Bereiche/Sport & Fitness/Sport & Fitness",
             "target": "05 Daily Notes/2026-09-15"
           },
@@ -2367,8 +2375,8 @@
             "target": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck"
           },
           {
-            "source": "04 Ressourcen/KI & E-Commerce/KI & E-Commerce",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
+            "source": "04 Ressourcen/KI & E-Commerce/Claude Modelle und Denkstufen",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
           {
             "source": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026",
@@ -2383,8 +2391,8 @@
             "target": "04 Ressourcen/KI & E-Commerce/Claude Modelle und Denkstufen"
           },
           {
-            "source": "04 Ressourcen/KI & E-Commerce/Claude Modelle und Denkstufen",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+            "source": "04 Ressourcen/KI & E-Commerce/KI & E-Commerce",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
           },
           {
             "source": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)",
@@ -2393,14 +2401,6 @@
           {
             "source": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)",
             "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen",
-            "target": "02 Projekte/Abitur"
           },
           {
             "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
@@ -2459,6 +2459,22 @@
             "target": "05 Daily Notes/2026-10-11"
           },
           {
+            "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
+            "target": "04 Ressourcen/Schule/Biologie/Neuronale Informationsverarbeitung"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
             "source": "04 Ressourcen/Schule/Deutsch/Erörterung - Musteraufgabe Stefanowitsch Empörungswellen",
             "target": "04 Ressourcen/Schule/Deutsch/Erörterung - Vorgehensweise und Methodik"
           },
@@ -2477,26 +2493,6 @@
           {
             "source": "04 Ressourcen/Schule/Deutsch/Erörterung - Vorgehensweise und Methodik",
             "target": "04 Ressourcen/Schule/Deutsch/Eröffnungsrede Jugend debattiert (Buch S. 80-81)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
-            "target": "04 Ressourcen/Schule/Biologie/Neuronale Informationsverarbeitung"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Deutsch/Prüfungsprofil Deutsch (Bräu)",
-            "target": "04 Ressourcen/Schule/Fehlermuster über alle Fächer (Q13)"
           },
           {
             "source": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller",
@@ -2541,6 +2537,10 @@
           {
             "source": "04 Ressourcen/Schule/Fehlermuster über alle Fächer (Q13)",
             "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Deutsch/Prüfungsprofil Deutsch (Bräu)",
+            "target": "04 Ressourcen/Schule/Fehlermuster über alle Fächer (Q13)"
           },
           {
             "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
@@ -2595,6 +2595,14 @@
             "target": "02 Projekte/Abitur"
           },
           {
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
+            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
+            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+          },
+          {
             "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend",
             "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
           },
@@ -2603,16 +2611,8 @@
             "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
           },
           {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
+            "source": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)",
             "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
           },
           {
             "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
@@ -2659,18 +2659,6 @@
             "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
           },
           {
-            "source": "04 Ressourcen/Schule/Noten (Daten)",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten (Daten)",
-            "target": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten (Daten)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
             "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
           },
@@ -2703,6 +2691,10 @@
             "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
           },
           {
+            "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse - Kurzfassung",
+            "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
+          },
+          {
             "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
             "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
           },
@@ -2713,6 +2705,18 @@
           {
             "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
             "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten (Daten)",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten (Daten)",
+            "target": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten (Daten)",
+            "target": "02 Projekte/Abitur"
           },
           {
             "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)",
@@ -2767,30 +2771,6 @@
             "target": "00 Kontext/Erinnerungen"
           },
           {
-            "source": "05 Daily Notes/2026-09-21",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-21",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-22",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse - Kurzfassung",
-            "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-24",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-24",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
             "source": "05 Daily Notes/2026-09-17",
             "target": "00 Kontext/Erinnerungen"
           },
@@ -2803,24 +2783,32 @@
             "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
           {
+            "source": "05 Daily Notes/2026-09-21",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-21",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-22",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-24",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-24",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
             "source": "05 Daily Notes/2026-09-25",
             "target": "05 Daily Notes/2026-09-24"
           },
           {
             "source": "05 Daily Notes/2026-09-25",
             "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
           },
           {
             "source": "05 Daily Notes/2026-10-05",
@@ -2847,6 +2835,18 @@
             "target": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck"
           },
           {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
+          },
+          {
             "source": "05 Daily Notes/2026-10-06",
             "target": "03 Bereiche/Gesundheit/Gesundheit"
           },
@@ -2865,6 +2865,30 @@
           {
             "source": "05 Daily Notes/2026-10-06",
             "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "05 Daily Notes/2026-10-06"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "04 Ressourcen/PC & Technik/Windows Energieeinstellungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
           },
           {
             "source": "05 Daily Notes/2026-10-08",
@@ -2935,28 +2959,24 @@
             "target": "05 Daily Notes/2026-10-11"
           },
           {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "05 Daily Notes/2026-10-06"
+            "source": "05 Daily Notes/2026-10-11",
+            "target": "00 Kontext/Kalender-Kategorien"
           },
           {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
+            "source": "05 Daily Notes/2026-10-11",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
           {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "04 Ressourcen/PC & Technik/Windows Energieeinstellungen"
+            "source": "05 Daily Notes/2026-10-11",
+            "target": "CLAUDE"
           },
           {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
+            "source": "05 Daily Notes/2026-10-11",
+            "target": "00 Kontext/Branding"
           },
           {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+            "source": "05 Daily Notes/2026-10-11",
+            "target": "07 Anhänge"
           },
           {
             "source": "05 Daily Notes/2026-10-12",
@@ -2981,26 +3001,6 @@
           {
             "source": "05 Daily Notes/2026-10-13",
             "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-11",
-            "target": "00 Kontext/Kalender-Kategorien"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-11",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-11",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-11",
-            "target": "00 Kontext/Branding"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-11",
-            "target": "07 Anhänge"
           },
           {
             "source": "05 Daily Notes/2026-10-14",
@@ -3423,14 +3423,6 @@
             "target": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl"
           },
           {
-            "source": "05 Daily Notes/2026-11-02",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-03",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
             "source": "05 Daily Notes/2026-11-01",
             "target": "05 Daily Notes/2026-10-31"
           },
@@ -3439,16 +3431,12 @@
             "target": "00 Kontext/Erinnerungen - Archiv"
           },
           {
-            "source": "05 Daily Notes/2026-11-05",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-05",
+            "source": "05 Daily Notes/2026-11-02",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
-            "source": "05 Daily Notes/2026-11-05",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
+            "source": "05 Daily Notes/2026-11-03",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
             "source": "05 Daily Notes/2026-11-04",
@@ -3535,6 +3523,66 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 5 (Regulierung nach der Finanzkrise)"
           },
           {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 5 (Regulierung nach der Finanzkrise)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 6 (Fazit)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Block 1 Sinnfehler A1-A28 (Bausteine)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-08",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-09",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-09",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-09",
+            "target": "00 Kontext/Erinnerungen - Archiv"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-09",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-09",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
             "source": "05 Daily Notes/2026-11-10",
             "target": "00 Kontext/Erinnerungen"
           },
@@ -3583,6 +3631,18 @@
             "target": "04 Ressourcen/Schule/Deutsch/Kafka - Biografie mit Bezug auf Die Verwandlung"
           },
           {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
+          },
+          {
             "source": "05 Daily Notes/2026-11-12",
             "target": "02 Projekte/Abitur"
           },
@@ -3603,26 +3663,6 @@
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
           {
-            "source": "05 Daily Notes/2026-11-09",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-09",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-09",
-            "target": "00 Kontext/Erinnerungen - Archiv"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-09",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-09",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
             "source": "05 Daily Notes/2026-11-13",
             "target": "02 Projekte/KI Business (Etsy Shop)"
           },
@@ -3641,46 +3681,6 @@
           {
             "source": "05 Daily Notes/2026-11-14",
             "target": "02 Projekte/Etsy Listing - Budget Planer"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 5 (Regulierung nach der Finanzkrise)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 6 (Fazit)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Block 1 Sinnfehler A1-A28 (Bausteine)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-08",
-            "target": "00 Kontext/Erinnerungen"
           },
           {
             "source": "05 Daily Notes/2026-11-15",
@@ -3783,15 +3783,15 @@
             "target": "04 Ressourcen/Schule/Deutsch/Prüfungsprofil Deutsch (Bräu)"
           },
           {
-            "source": "05 Daily Notes/2026-11-20",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
-          },
-          {
             "source": "05 Daily Notes/2026-11-19",
             "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
           },
           {
             "source": "05 Daily Notes/2026-11-19",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-20",
             "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
           },
           {
@@ -3845,6 +3845,18 @@
           {
             "source": "05 Daily Notes/2026-11-25",
             "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-27",
+            "target": "04 Ressourcen/KI & E-Commerce/KI-Geld-Videos - Auswertung 27.11.2026"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-27",
+            "target": "02 Projekte/Führerschein"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-27",
+            "target": "02 Projekte/Führerschein - Budget (Daten)"
           },
           {
             "source": "05 Daily Notes/2026-11-26",
@@ -3923,18 +3935,6 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
           },
           {
-            "source": "05 Daily Notes/2026-11-27",
-            "target": "04 Ressourcen/KI & E-Commerce/KI-Geld-Videos - Auswertung 27.11.2026"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-27",
-            "target": "02 Projekte/Führerschein"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-27",
-            "target": "02 Projekte/Führerschein - Budget (Daten)"
-          },
-          {
             "source": "CLAUDE",
             "target": "00 Kontext/Über mich"
           },
@@ -4006,75 +4006,9 @@
       }
     },
     "habits": {
-      "capturedAt": "2026-12-01T19:15:30.525Z",
+      "capturedAt": "2026-12-01T19:22:42.634Z",
       "data": {
         "tage": [
-          {
-            "datum": "2026-11-17",
-            "wochentag": "Di",
-            "werte": {
-              "auf": {
-                "status": "fehlt",
-                "roh": "07:38 (Soll 06:30, +68 Min, Wecker 06:30 gehört, wieder eingeschlafen)",
-                "zahl": 7.633333333333333
-              },
-              "schlaf": {
-                "status": "ok",
-                "roh": "8,5 (eingeschlafen ca. 23:00–23:15, Nasenbluten in der Nacht)",
-                "zahl": 8.5
-              },
-              "wasser": {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              "dehnen": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "zaehne": {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              "news": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "duschen": {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
-              "zehnfinger": {
-                "status": "fehlt",
-                "roh": "✗ (Nachtrag 18.11.)",
-                "zahl": null
-              },
-              "englisch": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "lesen": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "schwimmen": {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
-              "training": {
-                "status": "ok",
-                "roh": "✓ (okay)",
-                "zahl": null
-              }
-            }
-          },
           {
             "datum": "2026-11-18",
             "wochentag": "Mi",
@@ -4932,6 +4866,72 @@
                 "zahl": null
               }
             }
+          },
+          {
+            "datum": "2026-12-01",
+            "wochentag": "Di",
+            "werte": {
+              "auf": {
+                "status": "fehlt",
+                "roh": "08:05 (Soll 06:30, +95 Min; erste 2 Schulstunden verpasst)",
+                "zahl": 8.083333333333334
+              },
+              "schlaf": {
+                "status": "ok",
+                "roh": "8 (Bett kurz nach 00:00)",
+                "zahl": 8
+              },
+              "wasser": {
+                "status": "ok",
+                "roh": "✓",
+                "zahl": null
+              },
+              "dehnen": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "zaehne": {
+                "status": "ok",
+                "roh": "✓",
+                "zahl": null
+              },
+              "news": {
+                "status": "fehlt",
+                "roh": "✗ (EN und DE)",
+                "zahl": null
+              },
+              "duschen": {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
+              },
+              "zehnfinger": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "englisch": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "lesen": {
+                "status": "fehlt",
+                "roh": "✗ (abends DFB-Pokal mit Freunden)",
+                "zahl": null
+              },
+              "schwimmen": {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
+              },
+              "training": {
+                "status": "nichtFaellig",
+                "roh": "– (Winterpause bis Feb.)",
+                "zahl": null
+              }
+            }
           }
         ],
         "habits": [
@@ -4956,11 +4956,6 @@
               }
             },
             "verlauf": [
-              {
-                "status": "fehlt",
-                "roh": "07:38 (Soll 06:30, +68 Min, Wecker 06:30 gehört, wieder eingeschlafen)",
-                "zahl": 7.633333333333333
-              },
               {
                 "status": "fehlt",
                 "roh": "09:30 (Soll 06:00, +210 Min, schulfrei – Buß- und Bettag)",
@@ -5025,14 +5020,19 @@
                 "status": "fehlt",
                 "roh": "07:00 (Soll 06:00, +60 Min)",
                 "zahl": 7
+              },
+              {
+                "status": "fehlt",
+                "roh": "08:05 (Soll 06:30, +95 Min; erste 2 Schulstunden verpasst)",
+                "zahl": 8.083333333333334
               }
             ],
             "erledigt": 1,
             "faellig": 14,
             "quote": 0.07142857142857142,
             "streak": 0,
-            "ausfallStreak": 4,
-            "schnitt": 8.438095238095238,
+            "ausfallStreak": 5,
+            "schnitt": 8.470238095238095,
             "trend": "gleich"
           },
           {
@@ -5047,11 +5047,6 @@
               "numerisch": true
             },
             "verlauf": [
-              {
-                "status": "ok",
-                "roh": "8,5 (eingeschlafen ca. 23:00–23:15, Nasenbluten in der Nacht)",
-                "zahl": 8.5
-              },
               {
                 "status": "ok",
                 "roh": "8,5–9 (eingeschlafen ca. 00:30–01:00)",
@@ -5116,15 +5111,20 @@
                 "status": "fehlt",
                 "roh": "6,5–7 (Bett kurz nach 00:00)",
                 "zahl": 6.5
+              },
+              {
+                "status": "ok",
+                "roh": "8 (Bett kurz nach 00:00)",
+                "zahl": 8
               }
             ],
             "erledigt": 7,
             "faellig": 14,
             "quote": 0.5,
-            "streak": 0,
-            "ausfallStreak": 1,
-            "schnitt": 7.392857142857143,
-            "trend": "schlechter"
+            "streak": 1,
+            "ausfallStreak": 0,
+            "schnitt": 7.357142857142857,
+            "trend": "gleich"
           },
           {
             "def": {
@@ -5154,11 +5154,6 @@
                 "zahl": null
               },
               {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              {
                 "status": "fehlt",
                 "roh": "✗",
                 "zahl": null
@@ -5201,6 +5196,11 @@
               {
                 "status": "fehlt",
                 "roh": "✗",
+                "zahl": null
+              },
+              {
+                "status": "ok",
+                "roh": "✓",
                 "zahl": null
               },
               {
@@ -5212,7 +5212,7 @@
             "erledigt": 11,
             "faellig": 14,
             "quote": 0.7857142857142857,
-            "streak": 1,
+            "streak": 2,
             "ausfallStreak": 0,
             "schnitt": null,
             "trend": "gleich"
@@ -5321,11 +5321,6 @@
             },
             "verlauf": [
               {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              {
                 "status": "fehlt",
                 "roh": "✗",
                 "zahl": null
@@ -5383,6 +5378,11 @@
               {
                 "status": "fehlt",
                 "roh": "✗",
+                "zahl": null
+              },
+              {
+                "status": "ok",
+                "roh": "✓",
                 "zahl": null
               },
               {
@@ -5394,7 +5394,7 @@
             "erledigt": 7,
             "faellig": 14,
             "quote": 0.5,
-            "streak": 1,
+            "streak": 2,
             "ausfallStreak": 0,
             "schnitt": null,
             "trend": "gleich"
@@ -5413,11 +5413,6 @@
             "verlauf": [
               {
                 "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              {
-                "status": "fehlt",
                 "roh": "✗ (EN und DE)",
                 "zahl": null
               },
@@ -5454,6 +5449,11 @@
               {
                 "status": "ok",
                 "roh": "✓ (EN und DE)",
+                "zahl": null
+              },
+              {
+                "status": "fehlt",
+                "roh": "✗ (EN und DE)",
                 "zahl": null
               },
               {
@@ -5486,7 +5486,7 @@
             "faellig": 14,
             "quote": 0.14285714285714285,
             "streak": 0,
-            "ausfallStreak": 5,
+            "ausfallStreak": 6,
             "schnitt": null,
             "trend": "gleich"
           },
@@ -5506,11 +5506,6 @@
               "numerisch": false
             },
             "verlauf": [
-              {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
               {
                 "status": "fehlt",
                 "roh": "✗",
@@ -5575,6 +5570,11 @@
                 "status": "fehlt",
                 "roh": "✗",
                 "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
               }
             ],
             "erledigt": 3,
@@ -5600,7 +5600,7 @@
             "verlauf": [
               {
                 "status": "fehlt",
-                "roh": "✗ (Nachtrag 18.11.)",
+                "roh": "✗",
                 "zahl": null
               },
               {
@@ -5809,11 +5809,6 @@
               },
               {
                 "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              {
-                "status": "fehlt",
                 "roh": "✗ (Nachtrag 24.11.)",
                 "zahl": null
               },
@@ -5851,6 +5846,11 @@
                 "status": "fehlt",
                 "roh": "✗",
                 "zahl": null
+              },
+              {
+                "status": "fehlt",
+                "roh": "✗ (abends DFB-Pokal mit Freunden)",
+                "zahl": null
               }
             ],
             "erledigt": 0,
@@ -5876,11 +5876,6 @@
               "numerisch": true
             },
             "verlauf": [
-              {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
               {
                 "status": "ok",
                 "roh": "950 m Brust, 21:30 Min",
@@ -5945,6 +5940,11 @@
                 "status": "nichtFaellig",
                 "roh": "–",
                 "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
               }
             ],
             "erledigt": 1,
@@ -5970,11 +5970,6 @@
               "numerisch": false
             },
             "verlauf": [
-              {
-                "status": "ok",
-                "roh": "✓ (okay)",
-                "zahl": null
-              },
               {
                 "status": "nichtFaellig",
                 "roh": "–",
@@ -6039,24 +6034,29 @@
                 "status": "nichtFaellig",
                 "roh": "– (Winterpause bis Feb.)",
                 "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "– (Winterpause bis Feb.)",
+                "zahl": null
               }
             ],
-            "erledigt": 2,
-            "faellig": 2,
+            "erledigt": 1,
+            "faellig": 1,
             "quote": 1,
-            "streak": 2,
+            "streak": 1,
             "ausfallStreak": 0,
             "schnitt": null,
             "trend": null
           }
         ],
-        "tageGesamt": 36,
-        "letzterEintrag": "2026-11-30",
-        "tageSeitLetztem": 1
+        "tageGesamt": 37,
+        "letzterEintrag": "2026-12-01",
+        "tageSeitLetztem": 0
       }
     },
     "noten": {
-      "capturedAt": "2026-12-01T19:15:30.627Z",
+      "capturedAt": "2026-12-01T19:22:42.732Z",
       "data": {
         "halbjahre": [
           {
@@ -6916,14 +6916,14 @@
       }
     },
     "projects": {
-      "capturedAt": "2026-12-01T19:15:30.788Z",
+      "capturedAt": "2026-12-01T19:22:42.846Z",
       "data": {
         "projects": [
           {
             "name": "Führerschein",
             "path": "02 Projekte/Führerschein.md",
             "status": "aktiv",
-            "nextStep": "💶 **Stand 01.12.2026 – Zahlung Vater:** 210 € + 200 € = **410 €** überwiesen. Damit laut Marcel alles bezahlt außer den 3 Nachtfahrten (**267 € offen**). ❓ Rechnerisch offen waren nur 4 × 89 € = 356 € (23.11. + 27.11.) – **54 € Differenz ungeklärt** (Guthaben? andere Position?).",
+            "nextStep": "🚗 **Mo 07.12.2026, 15:00–16:30 Doppelstunde Übung.** Muzi schätzt noch **3–5 Doppelstunden** bis zur Prüfung (je 178 €). Prognose steht seit 01.12. im Dashboard (`uebungsstunden_geplant: 8` = Mitte).",
             "priority": 2
           },
           {
@@ -6979,7 +6979,7 @@
       }
     },
     "reminders": {
-      "capturedAt": "2026-12-01T19:15:30.896Z",
+      "capturedAt": "2026-12-01T19:22:42.924Z",
       "data": {
         "heute": [
           {
@@ -6999,6 +6999,11 @@
           }
         ],
         "woche": [
+          {
+            "icon": "🚗",
+            "title": "Führerschein: Nachtfahrten bezahlen + Gutschein einfordern",
+            "details": "(seit 01.12.). Die Rechnung über die 3 Nachtfahrten (**267 €**) kommt noch. Bei der Gelegenheit den **Gutschein (1 Doppelstunde = 178 €)** bei APEX einfordern. 54 € von Papas 410 € liegen noch bei dir. Nach dem Bezahlen in `Führerschein - Budget (Daten).md` unter `zahlungen` eintragen. Nächste Fahrstunde **Mo 07.12., 15:00–16:30**."
+          },
           {
             "icon": "💳",
             "title": "TikTok: Credit-Engpass entscheiden",
@@ -7095,11 +7100,6 @@
             "details": "Seine Worte im Abend-Check: *„Ja, das war jetzt auch nur eine Ausnahmesituation, weil die Deadline halt näher rückt, aber an sich brauche ich schon mehr Pausen eigentlich.\"* ➡️ Das ist die erste Rückmeldung, die nicht an einem einzelnen Block hängt, sondern an der **Taktung insgesamt**. Umzusetzen: **kürzere Blöcke mit echten Schnitten** statt drei Stunden am Stück, und bei jedem Block über 2 Stunden ein **Zwischenschnitt**. 📌 Belegfall: Am 07.11. hing über eine Stunde an einem einzigen Satz, bis Marcel abgebrochen hat. ⚠️ Nicht vor dem 10.11. anfassen – bis dahin trägt die Dichte bewusst. Erkenntnisse stehen im Kalibrierungs-Log vom 07.11."
           },
           {
-            "icon": "🚗",
-            "title": "Alle 7 offenen Sonderfahrten sind terminiert",
-            "details": "(von Marcel am 16.11.2026 gemeldet, im Kalender eingetragen):"
-          },
-          {
             "icon": "💻",
             "title": "Dashboard-Automatik: Autostart + stündlicher Schnappschuss fehlt noch",
             "details": "✅ Der Offline-Modus ist gebaut (29.10.) – das Dashboard zeigt bei nicht erreichbarem Obsidian den letzten Stand mit gelbem Band. ⚠️ **Aber beides läuft noch von Hand:** `npm run dev` startet nicht beim Anmelden, und `npm run snapshot` + Push muss jemand auslösen. **Solange das so ist, ist der Offline-Stand nur so frisch wie der letzte Push.** ➡️ **Ein Task Scheduler-Eintrag löst beides:** Trigger „Bei Anmeldung\" startet `npm run dev` minimiert, ein zweiter Task macht stündlich `npm run snapshot` + `git push`. Der Vorschlag steht seit dem **16.09.** ungenutzt in [[02 Projekte/Digitaler Schreibtisch (Dashboard).md]]."
@@ -7163,15 +7163,15 @@
       }
     },
     "today": {
-      "capturedAt": "2026-12-01T19:15:30.999Z",
+      "capturedAt": "2026-12-01T19:22:43.023Z",
       "data": {
         "path": "05 Daily Notes/2026-12-01.md",
         "exists": true,
-        "content": "# 2026-12-01 (Di)\n\n## TikTok\n- 🔎 **14:50–14:53: Vorbild-Video „Trichternetzspinne“ (@2d.lowpoly, 652.300 Aufrufe = 55×) komplett angeschaut** – Ton per whisper, 171 Screenshots → [[04 Ressourcen/KI & E-Commerce/TikTok - Analyse Vorbild Trichternetzspinne 2d.lowpoly (01.12.2026).md]]. Erkenntnis: Hook dort ist „Was würde passieren, wenn …?“, Zeitanzeige oben, zwei Krisen, Loop-Ende statt A/B, 170 s.\n- ❌ **Spinnen-Konzept verworfen** (zu nah am Original). ✅ **Regel A geändert (Marcel, 15:27): Hook darf Frage ODER Warnung sein.**\n- 🗑️ Upload-Termin heute 16:00 gelöscht (kein Video fertig, Fahrstunde + Training). Heute kein Upload.\n- 🐙 **Neues Thema Blauring-Krake**, Fakten an Australian Museum, ABC, NSW Poisons, National Geographic, Narahashi 2008 geprüft. Marcel (~15:35): **„Lehn dich so krass wie möglich an dieses Video an, nur halt anderer Content“** → Fassung 2, Satz für Satz nach dem Vorbild, freigegeben 15:43.\n- 🎬 **Video 17 produziert** (15:51–16:10, eigene Session): 174,4 s, Roger, 2.814 Credits (Rest ca. 7.828 bis 15.12.). Quelle „tötet innerhalb von 30 Minuten“ (ABC) nachgetragen.\n- 📤 **Video 17 doch HEUTE um 17:00 hochgeladen** (Marcel hat es für 17:00 eingeplant, KI-Label gesetzt) – nicht erst Mi 02.12. Datei im `Video-Archiv` als „2026-12-01 - Blauring-Krake (geplant 17-00).mp4“, `Zum Hochladen` ist leer. Längentest 1 von 2 (Regel C) läuft.\n\n## Nächster Schritt (bei Rückkehr)\n- **Video 17 ist seit 17:00 online:** Kommentar posten + anpinnen („Ehrlich: Wovor hättest du mehr Angst? 1 = Hai · 2 = Blauring-Krake 🐙“), Kommentare heute Abend beantworten (Regel B). Falls jemand „sackt erschöpft“ anmerkt: whisper hörte dort „sagt er schöpft“.\n- **Credits:** Nach Video 17 bleiben ca. 7.828 bis 15.12. – reicht nicht für 1 Video/Tag (~1.000 je Video). Vor dem nächsten Konzept entscheiden: kürzer, Tage auslassen oder Creator früher."
+        "content": "# 2026-12-01 (Di)\n\n## TikTok\n- 🔎 **14:50–14:53: Vorbild-Video „Trichternetzspinne“ (@2d.lowpoly, 652.300 Aufrufe = 55×) komplett angeschaut** – Ton per whisper, 171 Screenshots → [[04 Ressourcen/KI & E-Commerce/TikTok - Analyse Vorbild Trichternetzspinne 2d.lowpoly (01.12.2026).md]]. Erkenntnis: Hook dort ist „Was würde passieren, wenn …?“, Zeitanzeige oben, zwei Krisen, Loop-Ende statt A/B, 170 s.\n- ❌ **Spinnen-Konzept verworfen** (zu nah am Original). ✅ **Regel A geändert (Marcel, 15:27): Hook darf Frage ODER Warnung sein.**\n- 🗑️ Upload-Termin heute 16:00 gelöscht (kein Video fertig, Fahrstunde + Training). Heute kein Upload.\n- 🐙 **Neues Thema Blauring-Krake**, Fakten an Australian Museum, ABC, NSW Poisons, National Geographic, Narahashi 2008 geprüft. Marcel (~15:35): **„Lehn dich so krass wie möglich an dieses Video an, nur halt anderer Content“** → Fassung 2, Satz für Satz nach dem Vorbild, freigegeben 15:43.\n- 🎬 **Video 17 produziert** (15:51–16:10, eigene Session): 174,4 s, Roger, 2.814 Credits (Rest ca. 7.828 bis 15.12.). Quelle „tötet innerhalb von 30 Minuten“ (ABC) nachgetragen.\n- 📤 **Video 17 doch HEUTE um 17:00 hochgeladen** (Marcel hat es für 17:00 eingeplant, KI-Label gesetzt) – nicht erst Mi 02.12. Datei im `Video-Archiv` als „2026-12-01 - Blauring-Krake (geplant 17-00).mp4“, `Zum Hochladen` ist leer. Längentest 1 von 2 (Regel C) läuft.\n\n## 🚗 Führerschein\n- **16:30–18:45: 3× Nachtfahrt** gefahren → **alle 12 Pflicht-Sonderfahrten komplett** (5 Überland · 4 Autobahn · 3 Nacht).\n- 💶 **Vater hat dir 410 € überwiesen** (210 + 200). Du hast davon **356 € an APEX** gezahlt (4 × Autobahn). **54 € bleiben bei dir als Polster.** Offen: 3 Nachtfahrten (**267 €**), die Rechnung kommt noch.\n- 📅 **Mo 07.12., 15:00–16:30 Doppelstunde Übung** (im Kalender). Muzi schätzt noch **3–5 Doppelstunden** bis zur Prüfung.\n- 📊 Dashboard aktualisiert (Datendatei + Snapshot gepusht): Prognose **4.127,12 €** gesamt (Mitte = 4 DS, ohne Gutschein). Dabei den veralteten Autobahn-Zähler (stand seit 27.11. auf 2/4) auf 4/4 korrigiert.\n\n## ✅ Abend-Check\n| Habit | Stand |\n|---|---|\n| 🕕 Aufstehzeit | ca. 08:05 (Soll 06:30, +95 Min) – die ersten 2 Schulstunden verpasst |\n| 😴 Schlaf | ca. 8 h (Bett kurz nach 00:00) |\n| 🚰 Wasser | ✅ |\n| 🧘 Dehnen | ❌ |\n| 🦷 Zähne | ✅ |\n| 📰 News EN / DE | ❌ / ❌ |\n| ⌨️ 10-Finger | ❌ |\n| 🇬🇧 Englisch | ❌ |\n| 📕 Lesen | ❌ (DFB-Pokal mit Freunden) |\n| 🚿 Duschen · 🏊 Schwimmen · ⚽ Training | ⬜ nicht fällig / Winterpause |\n\nRückblick: Tag okay · Plantreue teilweise · Pausen passen.\n\n## Nächster Schritt (bei Rückkehr)\n- 🚗 **Nachtfahrten-Rechnung (267 €) abwarten + bezahlen**, dabei den Gutschein (1 DS) bei APEX einfordern.\n- 🏫 Heute die ersten 2 Schulstunden verpasst (erst kurz nach 08:00 aufgewacht). Ggf. Stoff nachholen bzw. Entschuldigung klären.\n- **Video 17 ist seit 17:00 online:** Kommentar posten + anpinnen („Ehrlich: Wovor hättest du mehr Angst? 1 = Hai · 2 = Blauring-Krake 🐙“), Kommentare heute Abend beantworten (Regel B). Falls jemand „sackt erschöpft“ anmerkt: whisper hörte dort „sagt er schöpft“.\n- **Credits:** Nach Video 17 bleiben ca. 7.828 bis 15.12. – reicht nicht für 1 Video/Tag (~1.000 je Video). Vor dem nächsten Konzept entscheiden: kürzer, Tage auslassen oder Creator früher."
       }
     },
     "vault": {
-      "capturedAt": "2026-12-01T19:15:31.267Z",
+      "capturedAt": "2026-12-01T19:22:43.088Z",
       "data": {
         "files": [
           "00 Kontext/",
@@ -7187,7 +7187,7 @@
       }
     },
     "ausgaben": {
-      "capturedAt": "2026-12-01T19:15:26.656Z",
+      "capturedAt": "2026-12-01T19:22:40.571Z",
       "data": {
         "etsy": {
           "preisTypisch": 4.99,
