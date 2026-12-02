@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T19:59:18.693Z",
+  "generatedAt": "2026-12-02T20:45:57.159Z",
   "entries": {
     "fahrschule": {
-      "capturedAt": "2026-12-02T19:59:14.061Z",
+      "capturedAt": "2026-12-02T20:45:54.089Z",
       "data": {
         "budgetGesamt": 2400,
         "preisFahrstunde": 89,
@@ -495,7 +495,7 @@
       }
     },
     "graph": {
-      "capturedAt": "2026-12-02T19:59:18.144Z",
+      "capturedAt": "2026-12-02T20:45:56.414Z",
       "data": {
         "nodes": [
           {
@@ -1476,6 +1476,14 @@
         ],
         "edges": [
           {
+            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
+            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
+          },
+          {
+            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
+            "target": "05 Daily Notes/2026-11-09"
+          },
+          {
             "source": "00 Kontext/Branding",
             "target": "07 Anhänge"
           },
@@ -1856,6 +1864,14 @@
             "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
           {
+            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
+            "target": "03 Bereiche/Sport & Fitness/Skischuhe - Passform und Größe"
+          },
+          {
+            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
             "source": "02 Projekte/Abitur",
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
@@ -1920,14 +1936,6 @@
             "target": "04 Ressourcen/KI & E-Commerce/Etsy Konkurrenzanalyse Budget Planer"
           },
           {
-            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
-            "target": "03 Bereiche/Sport & Fitness/Skischuhe - Passform und Größe"
-          },
-          {
-            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
             "source": "02 Projekte/Führerschein - Budget (Daten)",
             "target": "02 Projekte/Führerschein"
           },
@@ -1984,6 +1992,50 @@
             "target": "04 Ressourcen/KI & E-Commerce/KI-Geld-Videos - Auswertung 27.11.2026"
           },
           {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Posting-Frequenz und Kanalaufbau (Recherche 15.11.2026)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/Shorts, Reels, Snapchat - Monetarisierung (Recherche 16.11.2026)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Ausreißer-Suche, erster Lauf (30.11.2026)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Vorbild Trichternetzspinne 2d.lowpoly (01.12.2026)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Account dunkle.chronik3 (02.12.2026)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Stilanalyse dunkle.chronik3 Top 3 (02.12.2026)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
@@ -2012,10 +2064,6 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
@@ -2026,6 +2074,10 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.3 (Folgen)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 5 (Regulierung nach der Finanzkrise)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 6 (Fazit)",
@@ -2056,8 +2108,8 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 5 (Regulierung nach der Finanzkrise)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Block 1 Sinnfehler A1-A28 (Bausteine)",
@@ -2080,12 +2132,20 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
@@ -2114,26 +2174,6 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Überarbeitungsblock 3.3 bis 3.6 (07.11.2026)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche",
@@ -2172,8 +2212,28 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Materialsammlung (geparkte Sätze)"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch",
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
+            "target": "05 Daily Notes/2026-11-09"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit",
@@ -2344,18 +2404,6 @@
             "target": "05 Daily Notes/2026-09-15"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
-            "target": "05 Daily Notes/2026-11-09"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
-          },
-          {
             "source": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren",
             "target": "CLAUDE"
           },
@@ -2370,10 +2418,6 @@
           {
             "source": "04 Ressourcen/KI & E-Commerce/Claude Modelle und Denkstufen",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026",
-            "target": "02 Projekte/TikTok KI-Videos"
           },
           {
             "source": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026",
@@ -2392,36 +2436,20 @@
             "target": "02 Projekte/KI Business (Etsy Shop)"
           },
           {
-            "source": "04 Ressourcen/KI & E-Commerce/Shorts, Reels, Snapchat - Monetarisierung (Recherche 16.11.2026)",
-            "target": "02 Projekte/TikTok KI-Videos"
+            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Posting-Frequenz und Kanalaufbau (Recherche 15.11.2026)"
           },
           {
-            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Account dunkle.chronik3 (02.12.2026)",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Ausreißer-Suche, erster Lauf (30.11.2026)",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026)",
-            "target": "02 Projekte/TikTok KI-Videos"
+            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
           },
           {
             "source": "04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026)",
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)"
           },
           {
-            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Posting-Frequenz und Kanalaufbau (Recherche 15.11.2026)",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
             "source": "04 Ressourcen/KI & E-Commerce/TikTok - Stilanalyse dunkle.chronik3 Top 3 (02.12.2026)",
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Account dunkle.chronik3 (02.12.2026)"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Stilanalyse dunkle.chronik3 Top 3 (02.12.2026)",
-            "target": "02 Projekte/TikTok KI-Videos"
           },
           {
             "source": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen",
@@ -2430,14 +2458,6 @@
           {
             "source": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen",
             "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
-            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
-          },
-          {
-            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
-            "target": "05 Daily Notes/2026-11-09"
           },
           {
             "source": "04 Ressourcen/PC & Technik/Obsidian Autostart (Windows)",
@@ -2484,16 +2504,8 @@
             "target": "05 Daily Notes/2026-10-28"
           },
           {
-            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Posting-Frequenz und Kanalaufbau (Recherche 15.11.2026)"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
+            "source": "04 Ressourcen/Schule/Biologie/Neuronale Informationsverarbeitung",
+            "target": "05 Daily Notes/2026-10-11"
           },
           {
             "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
@@ -2580,20 +2592,16 @@
             "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
           },
           {
-            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
-            "target": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
             "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
             "target": "00 Kontext/Erinnerungen"
           },
           {
             "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
             "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
+            "target": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)"
           },
           {
             "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
@@ -2614,6 +2622,10 @@
           {
             "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
             "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
           {
             "source": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)",
@@ -2748,10 +2760,6 @@
             "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
           },
           {
-            "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse - Kurzfassung",
-            "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
-          },
-          {
             "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
             "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
           },
@@ -2762,6 +2770,10 @@
           {
             "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
             "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse - Kurzfassung",
+            "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
           },
           {
             "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)",
@@ -2856,18 +2868,6 @@
             "target": "00 Kontext/Erinnerungen"
           },
           {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
-          },
-          {
             "source": "05 Daily Notes/2026-10-05",
             "target": "07 Anhänge"
           },
@@ -2910,6 +2910,18 @@
           {
             "source": "05 Daily Notes/2026-10-06",
             "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
           },
           {
             "source": "05 Daily Notes/2026-10-07",
@@ -3006,10 +3018,6 @@
           {
             "source": "05 Daily Notes/2026-10-11",
             "target": "00 Kontext/Kalender-Kategorien"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-11",
-            "target": "04 Ressourcen/Schule/Biologie/Neuronale Informationsverarbeitung"
           },
           {
             "source": "05 Daily Notes/2026-10-11",
@@ -3204,6 +3212,22 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
           {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "00 Kontext/Erinnerungen - Archiv"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
+          },
+          {
             "source": "05 Daily Notes/2026-10-22",
             "target": "05 Daily Notes/2026-10-21"
           },
@@ -3226,22 +3250,6 @@
           {
             "source": "05 Daily Notes/2026-10-22",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "00 Kontext/Erinnerungen - Archiv"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
           {
             "source": "05 Daily Notes/2026-10-24",
@@ -3488,6 +3496,18 @@
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
+          },
+          {
             "source": "05 Daily Notes/2026-11-04",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
@@ -3518,18 +3538,6 @@
           {
             "source": "05 Daily Notes/2026-11-04",
             "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-05",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-05",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-05",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
           },
           {
             "source": "05 Daily Notes/2026-11-06",
@@ -3712,14 +3720,6 @@
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
           {
-            "source": "05 Daily Notes/2026-11-13",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-13",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
             "source": "05 Daily Notes/2026-11-14",
             "target": "02 Projekte/TikTok KI-Videos"
           },
@@ -3778,6 +3778,14 @@
           {
             "source": "05 Daily Notes/2026-11-16",
             "target": "02 Projekte/Führerschein"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-13",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-13",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
             "source": "05 Daily Notes/2026-11-17",
@@ -4078,20 +4086,12 @@
           {
             "source": "CLAUDE",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "02 Projekte/TikTok KI-Videos",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "02 Projekte/TikTok KI-Videos",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Vorbild Trichternetzspinne 2d.lowpoly (01.12.2026)"
           }
         ]
       }
     },
     "habits": {
-      "capturedAt": "2026-12-02T19:59:18.249Z",
+      "capturedAt": "2026-12-02T20:45:56.697Z",
       "data": {
         "tage": [
           {
@@ -6141,7 +6141,7 @@
       }
     },
     "noten": {
-      "capturedAt": "2026-12-02T19:59:18.322Z",
+      "capturedAt": "2026-12-02T20:45:56.781Z",
       "data": {
         "halbjahre": [
           {
@@ -7008,7 +7008,7 @@
       }
     },
     "projects": {
-      "capturedAt": "2026-12-02T19:59:18.467Z",
+      "capturedAt": "2026-12-02T20:45:56.969Z",
       "data": {
         "projects": [
           {
@@ -7071,7 +7071,7 @@
       }
     },
     "reminders": {
-      "capturedAt": "2026-12-02T19:59:18.539Z",
+      "capturedAt": "2026-12-02T20:45:57.027Z",
       "data": {
         "heute": [
           {
@@ -7280,15 +7280,15 @@
       }
     },
     "today": {
-      "capturedAt": "2026-12-02T19:59:18.637Z",
+      "capturedAt": "2026-12-02T20:45:57.110Z",
       "data": {
         "path": "05 Daily Notes/2026-12-02.md",
         "exists": true,
-        "content": "# 2026-12-02 (Mi)\n\n## TikTok / Claude in Chrome (00:58–01:22)\n- **Chrome-Test gelaufen.** Claudian bekommt die Chrome-Werkzeuge **nicht** – das Plugin (v2.3.49) hat keinen Schalter dafür. Erweiterung und Kopplung („Browser 1\") sind in Ordnung.\n- **Lösung:** Claude im Terminal mit `--chrome` funktioniert. Claude kann diese Terminal-Session auch **selbst aus Claudian starten** (`claude -p --chrome …`), getestet um 01:19. Regel steht in der CLAUDE.md, Abschnitt „🌐 Browser-Aufgaben aus Claudian\".\n- **Video 17 „Blauring-Krake\" nach ~1 Tag** (über Chrome abgelesen, 01:15 in [[02 Projekte/TikTok KI-Videos.md]] eingetragen): 227 Aufrufe · Ø 28,26 s von 174 s · 6,8 % ganz angeschaut · Bindungskurve identisch mit 01.12. Höchste absolute Wiedergabezeit der fünf Vergleichsvideos, aber niedrigster Anteil der Länge. Zählt als Längentest nur eingeschränkt (174 s statt 90–120 s). Endvergleich Di 15.12.\n- **Kosten:** Läuft über das Abo, kein Extra-Geld. ⚠️ Im Konto ist „Extra Usage\" eingeschaltet – nur wenn das Limit erschöpft ist, kann echtes Geld anfallen. Ausschalten ginge in den claude.ai-Einstellungen (Marcels Entscheidung, keine Pflicht).\n\n## TikTok / Gesamtauswertung aller Videos (01:23–01:30)\n- Marcel will **alle Videos zusammen auswerten** (Bindungskurve, Ø Wiedergabezeit, Zu-Ende-Quote …) und daraus Schlüsse für die nächsten Videos ziehen, auch für das heutige.\n- 🔑 **Kanal heißt jetzt `@what_if_clips_`** (umbenannt von `ai_cartoon_shorts_`, von Marcel bestätigt). Erster Chrome-Lauf hat deshalb abgebrochen.\n- ▶️ **01:28 zweiter Chrome-Lauf gestartet** (Hintergrund, Sonnet, max. 8 $): liest in TikTok Studio für jedes Video die Kennzahlen + Bindungskurve aus. ✅ **01:43 fertig: alle 16 Beiträge ausgelesen** (Kennzahlen + Bindungskurve), gesichert in `Claude Files\\02 KI Business\\TikTok\\Studio-Werte\\2026-12-02 Studio-Werte alle Videos (Rohdaten Chrome).md`. Noch nicht geprüft, nicht ausgewertet. ⚠️ Schlaf Teil 1 (23.11.) fehlt in der Liste – klären.\n- 📅 Heute 17:00 ist ein Upload im Kalender, `Zum Hochladen` ist aber leer (Video 17 lief schon am 01.12.).\n\n## TikTok / Gesamtauswertung geprüft und ausgewertet (13:42–13:47)\n- ✅ Rohdaten geprüft: Aufrufe passen zu Metricool, Werte vom 01.12. identisch, „Bank“ jetzt eindeutig zugeordnet. Ø Wiedergabe liegt immer etwas unter Gesamtzeit ÷ Aufrufe (TikTok rechnet anders, kein Ablesefehler).\n- ✅ **Schlaf Teil 1:** online und öffentlich (Metricool + oEmbed), fehlt aber tatsächlich in der Studio-Beitragsliste. Grund ungeklärt. Werte per Chrome-Nachlauf über Direktlink geholt.\n- 📊 Notiz: [[04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026).md]]. Kernaussagen: Aufrufe hängen an keiner Bindungskennzahl (Testgruppe, kein Video kommt raus) · Für dich ~99 % · Verlust gleichmäßig über Sekunde 0–10, nicht nur die erste · Story-Format besser erst ab 20 s · Länge bis ~100 s kostet keinen Anteil, bringt mehr Wiedergabezeit · 6 Shares in 16 Videos.\n- ✅ Regeln ergänzt (Marcel): A+ Hook bis 10 s · B nächstes Video mit A/B · C bleibt Test · I Weiterleit-Moment (Test) · J Messen 48 h nach jedem Video per Chrome. Drei Stellen angesehen (Rasieren/Eis/Schnee) → bestätigen A+.\n- ❌ Themen: Gondel/Bus/Nachtzug = Horror, Steinfisch-Konzept (Video 18) abgelehnt – „nicht interessant“, keine Tiere mehr. Offene Kandidaten: Klarträume (EN-Belege), Midas (nur 2 Belege), Welt-Szenario.\n- 🔎 Neue Accounts per Chrome-Suche (14:35–14:40): 24 Kandidaten, Follower aller Accounts geholt, 12 mit Treffern in die Startliste (jetzt 30) → `TikTokAusreißer6-12-02 Follower Startliste.md`.\n- Themenklasse „verrückte Tricks“ (Marcel). Ratten von Hanoi abgelehnt → **Video 18 „Kampfjet für Pepsi-Punkte“** (Urteil Leonard v. PepsiCo im Wortlaut geprüft), freigegeben ~15:05 („keine einzige Pepsi“, Marcel nicht ganz überzeugt). ▶️ Produktion 15:03 in eigener Claudian-Session gestartet (`conv-1796220191055-lyg8r17ls`).\n\n## TikTok / Video 18 Pepsi produziert (15:08–15:24)\n- ✅ Fertig in `Zum Hochladen`: Video **119,98 s** (Stimme Lenny, 1 Take, ~153 W/Min) **mit ElevenLabs-Musik (Test)** + Titelbild. Fassung **ohne Musik** liegt in `_Quelldateien\\Pepsi-Kampfjet\\`.\n- 💳 Credits 7.588 → **3.683** (Sprache 2.105, Musik 900, Differenz von 900 ungeklärt). Details: [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „✈️ Video 18“ → „✅ PRODUZIERT“.\n- ⚠️ Beim Anhören prüfen: „Pepsi-Punkten“ (whisper hört „Pumpen“), „tauschst“, „Fehlen dir Punkte“, Musiklautstärke, ob Gesangsfetzen in der Musik sind.\n\n- 🎵 Musik-Test Video 18: Musik nicht hörbar → **ElevenLabs-Musik ab sofort weglassen**, Musik wieder in der App (Marcel, ~15:30). ⚠️ Credits nur noch 3.683 bis 15.12. (900 Abzug ungeklärt).\n\n- 🖼️ Titelbild neu (15:34): Profilraster schneidet auf 3:4 → Texte in den sicheren Bereich gerückt, Regel H ergänzt. 📤 **Video 18 von Marcel hochgeladen** (~15:35). Datei im `Video-Archiv` als „2026-12-02 - Pepsi-Kampfjet (veröffentlicht).mp4“, `Zum Hochladen` leer.\n\n## TikTok / Account @dunkle.chronik3 analysiert (19:48–19:55)\n- 36 Videos, Median 33.000, Bestwert 323.700. Fünf Videos ausgewertet → [[04 Ressourcen/KI & E-Commerce/TikTok - Analyse Account dunkle.chronik3 (02.12.2026).md]]. In der Startliste für `/ausreisser` seit 02.12. (Marcel).\n- 🏰 **Marcel will solche Videos machen** (~19:58): neuer Account sofort, eigener Silhouetten-Stil, 50–60 s, mehr Bauaufwand. Thema offen → [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt.\n- 🎨 **Stilanalyse der Top 3 fertig** (~20:15): [[04 Ressourcen/KI & E-Commerce/TikTok - Stilanalyse dunkle.chronik3 Top 3 (02.12.2026).md]]\n- 🎬 **Zwei Stilproben gerendert** (~20:35, 0 Credits), warten auf Marcels Urteil → [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt.\n\n## Abend-Check (20:01)\n| Wasser | Dehnen | Zähne | News EN | News DE | Duschen | 10-Finger | Englisch | Schwimmen | Lesen | Aufstehen | Schlaf |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ? (bis 20:58 nicht) | 08:00 aufgewacht (Soll 06:00) | ca. 6,5 h (Bett ca. 01:30, evtl. später) |\n\nTag schlecht · Plantreue teilweise · Pausen passen so. Verschlafen, wieder zu spät zur Schule. Nur Lesen ist noch offen.\n\n## Note Französisch (20:27)\n- 🇫🇷 Mündliche Klausur: **10 Punkte**, Marcel sehr enttäuscht. Eingetragen in Noten (Daten) und Noten & Leistungsnachweise Q13. Prüfung war am 23.11.\n- Bewertungsbogen ausgewertet: Sprache 13 · Gespräch 8 · Inhalt 9 = 10,4. Größter Verlust Inhalt (−2,4), wieder „zu allgemein“. Rechnung stimmt, ein Punkt mehr in einem Bereich wäre 11 → [[04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen).md|Bewertungsbogen + Analyse]]\n- 📅 2. Halbjahr im Kalender korrigiert: nur Deutsch, Mathe, Sport als Klausur, Rest Kurzarbeit, alles in der Fachstunde. Falsche Daten berichtigt: Ethik 16.03., Bio 24.02., Mathe 08.03. Neu eingetragen: Geschichte 21.12. (Klausur) und 22.02. (Kurzarbeit), Französisch 01.02. (Kurzarbeit). Abi-Doppeleinträge „Klausur: …“ (27.04., 05.05., 07.05.) auf Marcels Ja gelöscht, die Abiturprüfungen sind jetzt rot.\n\n## TikTok / Zwischenstand Video 18 (20:43)\n- 234 Aufrufe nach ~5 h, ab Stunde 3 fast Stillstand. Bindung besser als der Schnitt (3 s 60 %, 10 s 36 %), Ø 36,7 s = Kanalrekord. Details: [[02 Projekte/TikTok KI-Videos.md]], Video 18.\n\n## TikTok Promote geprüft (20:47–20:52)\n- Marcel hat nach bezahlter Reichweite gefragt, danach Erfahrungen recherchiert. Einschätzung Claude: jetzt nicht, frühestens nach dem 15.12. ein 10-€-Test. **Marcel hat nicht entschieden.** Alles in [[02 Projekte/TikTok KI-Videos.md]], Video 18.\n- Kommentar anpinnen: Marcel findet die Funktion nicht.\n\n## Nächster Schritt (bei Rückkehr)\n- 📕 **Am 03.12. nachfragen: Hast du am 02.12. abends noch gelesen (Minuten + Seiten)?** Bis 20:58 nicht. Antwort ins Habit-Log und in die Tabelle oben.\n- 🏛️ **Geschichte-Schulaufgabe Mo 21.12.:** Lernblöcke fehlen (Erinnerungen).\n- 🎨 **Do 03.12., 11:40–13:10: Schulaufgabe Kunst** (Kalender), Stoff Werkanalyse laut Erinnerungen.\n- 🏰 **Geschichts-Videos (englisch, 1 Pilotvideo, Silhouetten ohne Gesicht):** Stil gefällt Marcel. Offen: Thema, Account (Name + E-Mail/Nummer). Stimme: **Sawyer** (Marcel, ~20:53). Danach Konzept → OK → Produktion.\n- 📌 **Video 18:** Kommentar „Ehrlich: Hättest du die 700.000 $ riskiert? 1 = ja · 2 = nein ✈️“ ist gepostet. Anpinnen: in der App gedrückt halten, fehlt die Funktion → weglassen. Fremdkommentar von Marcel_muc beantworten, am Abend Kommentare beantworten (Regel B). Steht in den Erinnerungen.\n- 📊 **Fr 04.12., 17:25** (Kalender): Studio-Werte Video 18 per Chrome holen (Regel J), Vergleich mit Kanal-Schnitt 3 s 51 % · 10 s 28 % · Anteil 22 % ([[04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026).md]]). Erster Test mit Stimme **Lenny** und Themenklasse „verrückte Tricks“.\n- 🎬 **Do 03.12., 17:00 steht ein TikTok-Upload im Kalender, `Zum Hochladen` ist aber leer** (Stand 02.12., 20:56). Entscheiden: Video bauen oder die Instanz löschen.\n- 💳 **Credits nur noch 3.683 bis 15.12.** (~2.100 pro Lenny-Video) → vor dem nächsten Konzept Credit-Engpass entscheiden (Erinnerungen).\n- 🎬 **Nächstes Video:** Regeln A–J + Musik nur in der App + Titelbild im 3:4-Bereich (alles in [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „Regeln aus der Analyse vom 30.11.2026“). Themen per `/ausreisser` (Startliste jetzt 30 Accounts). Marcel will **keine gefährlichen Tiere, keinen Horror**. Offene Trick-Ideen: Eiffelturm verkauft (Lustig 1925), Pudding gegen Flugmeilen.\n- 🔎 „Schlaf Teil 1“ unsichtbar im Profil – in der App prüfen (Erinnerungen).\n- Offene Punkte von gestern: [[05 Daily Notes/2026-12-01.md]] „Nächster Schritt“ (Nachtfahrten-Rechnung, verpasste Schulstunden, Kommentar zu Video 17)."
+        "content": "# 2026-12-02 (Mi)\n\n## TikTok / Claude in Chrome (00:58–01:22)\n- **Chrome-Test gelaufen.** Claudian bekommt die Chrome-Werkzeuge **nicht** – das Plugin (v2.3.49) hat keinen Schalter dafür. Erweiterung und Kopplung („Browser 1\") sind in Ordnung.\n- **Lösung:** Claude im Terminal mit `--chrome` funktioniert. Claude kann diese Terminal-Session auch **selbst aus Claudian starten** (`claude -p --chrome …`), getestet um 01:19. Regel steht in der CLAUDE.md, Abschnitt „🌐 Browser-Aufgaben aus Claudian\".\n- **Video 17 „Blauring-Krake\" nach ~1 Tag** (über Chrome abgelesen, 01:15 in [[02 Projekte/TikTok KI-Videos.md]] eingetragen): 227 Aufrufe · Ø 28,26 s von 174 s · 6,8 % ganz angeschaut · Bindungskurve identisch mit 01.12. Höchste absolute Wiedergabezeit der fünf Vergleichsvideos, aber niedrigster Anteil der Länge. Zählt als Längentest nur eingeschränkt (174 s statt 90–120 s). Endvergleich Di 15.12.\n- **Kosten:** Läuft über das Abo, kein Extra-Geld. ⚠️ Im Konto ist „Extra Usage\" eingeschaltet – nur wenn das Limit erschöpft ist, kann echtes Geld anfallen. Ausschalten ginge in den claude.ai-Einstellungen (Marcels Entscheidung, keine Pflicht).\n\n## TikTok / Gesamtauswertung aller Videos (01:23–01:30)\n- Marcel will **alle Videos zusammen auswerten** (Bindungskurve, Ø Wiedergabezeit, Zu-Ende-Quote …) und daraus Schlüsse für die nächsten Videos ziehen, auch für das heutige.\n- 🔑 **Kanal heißt jetzt `@what_if_clips_`** (umbenannt von `ai_cartoon_shorts_`, von Marcel bestätigt). Erster Chrome-Lauf hat deshalb abgebrochen.\n- ▶️ **01:28 zweiter Chrome-Lauf gestartet** (Hintergrund, Sonnet, max. 8 $): liest in TikTok Studio für jedes Video die Kennzahlen + Bindungskurve aus. ✅ **01:43 fertig: alle 16 Beiträge ausgelesen** (Kennzahlen + Bindungskurve), gesichert in `Claude Files\\02 KI Business\\TikTok\\Studio-Werte\\2026-12-02 Studio-Werte alle Videos (Rohdaten Chrome).md`. Noch nicht geprüft, nicht ausgewertet. ⚠️ Schlaf Teil 1 (23.11.) fehlt in der Liste – klären.\n- 📅 Heute 17:00 ist ein Upload im Kalender, `Zum Hochladen` ist aber leer (Video 17 lief schon am 01.12.).\n\n## TikTok / Gesamtauswertung geprüft und ausgewertet (13:42–13:47)\n- ✅ Rohdaten geprüft: Aufrufe passen zu Metricool, Werte vom 01.12. identisch, „Bank“ jetzt eindeutig zugeordnet. Ø Wiedergabe liegt immer etwas unter Gesamtzeit ÷ Aufrufe (TikTok rechnet anders, kein Ablesefehler).\n- ✅ **Schlaf Teil 1:** online und öffentlich (Metricool + oEmbed), fehlt aber tatsächlich in der Studio-Beitragsliste. Grund ungeklärt. Werte per Chrome-Nachlauf über Direktlink geholt.\n- 📊 Notiz: [[04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026).md]]. Kernaussagen: Aufrufe hängen an keiner Bindungskennzahl (Testgruppe, kein Video kommt raus) · Für dich ~99 % · Verlust gleichmäßig über Sekunde 0–10, nicht nur die erste · Story-Format besser erst ab 20 s · Länge bis ~100 s kostet keinen Anteil, bringt mehr Wiedergabezeit · 6 Shares in 16 Videos.\n- ✅ Regeln ergänzt (Marcel): A+ Hook bis 10 s · B nächstes Video mit A/B · C bleibt Test · I Weiterleit-Moment (Test) · J Messen 48 h nach jedem Video per Chrome. Drei Stellen angesehen (Rasieren/Eis/Schnee) → bestätigen A+.\n- ❌ Themen: Gondel/Bus/Nachtzug = Horror, Steinfisch-Konzept (Video 18) abgelehnt – „nicht interessant“, keine Tiere mehr. Offene Kandidaten: Klarträume (EN-Belege), Midas (nur 2 Belege), Welt-Szenario.\n- 🔎 Neue Accounts per Chrome-Suche (14:35–14:40): 24 Kandidaten, Follower aller Accounts geholt, 12 mit Treffern in die Startliste (jetzt 30) → `TikTokAusreißer6-12-02 Follower Startliste.md`.\n- Themenklasse „verrückte Tricks“ (Marcel). Ratten von Hanoi abgelehnt → **Video 18 „Kampfjet für Pepsi-Punkte“** (Urteil Leonard v. PepsiCo im Wortlaut geprüft), freigegeben ~15:05 („keine einzige Pepsi“, Marcel nicht ganz überzeugt). ▶️ Produktion 15:03 in eigener Claudian-Session gestartet (`conv-1796220191055-lyg8r17ls`).\n\n## TikTok / Video 18 Pepsi produziert (15:08–15:24)\n- ✅ Fertig in `Zum Hochladen`: Video **119,98 s** (Stimme Lenny, 1 Take, ~153 W/Min) **mit ElevenLabs-Musik (Test)** + Titelbild. Fassung **ohne Musik** liegt in `_Quelldateien\\Pepsi-Kampfjet\\`.\n- 💳 Credits 7.588 → **3.683** (Sprache 2.105, Musik 900, Differenz von 900 ungeklärt). Details: [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „✈️ Video 18“ → „✅ PRODUZIERT“.\n- ⚠️ Beim Anhören prüfen: „Pepsi-Punkten“ (whisper hört „Pumpen“), „tauschst“, „Fehlen dir Punkte“, Musiklautstärke, ob Gesangsfetzen in der Musik sind.\n\n- 🎵 Musik-Test Video 18: Musik nicht hörbar → **ElevenLabs-Musik ab sofort weglassen**, Musik wieder in der App (Marcel, ~15:30). ⚠️ Credits nur noch 3.683 bis 15.12. (900 Abzug ungeklärt).\n\n- 🖼️ Titelbild neu (15:34): Profilraster schneidet auf 3:4 → Texte in den sicheren Bereich gerückt, Regel H ergänzt. 📤 **Video 18 von Marcel hochgeladen** (~15:35). Datei im `Video-Archiv` als „2026-12-02 - Pepsi-Kampfjet (veröffentlicht).mp4“, `Zum Hochladen` leer.\n\n## TikTok / Account @dunkle.chronik3 analysiert (19:48–19:55)\n- 36 Videos, Median 33.000, Bestwert 323.700. Fünf Videos ausgewertet → [[04 Ressourcen/KI & E-Commerce/TikTok - Analyse Account dunkle.chronik3 (02.12.2026).md]]. In der Startliste für `/ausreisser` seit 02.12. (Marcel).\n- 🏰 **Marcel will solche Videos machen** (~19:58): neuer Account sofort, eigener Silhouetten-Stil, 50–60 s, mehr Bauaufwand. Thema offen → [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt.\n- 🎨 **Stilanalyse der Top 3 fertig** (~20:15): [[04 Ressourcen/KI & E-Commerce/TikTok - Stilanalyse dunkle.chronik3 Top 3 (02.12.2026).md]]\n- 📐 **Aufbau und Inhalt des Vorbilds ausgewertet** (20:53–21:04): Ø 55,5 s, Top 3 mit 188–200 W/Min, Szene für Szene → Account-Analyse, letzte zwei Abschnitte. Stimme: Sawyer.\n- 🎬 **Zwei Stilproben gerendert** (~20:35, 0 Credits), Stil gefällt Marcel → [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt.\n\n## Abend-Check (20:01)\n| Wasser | Dehnen | Zähne | News EN | News DE | Duschen | 10-Finger | Englisch | Schwimmen | Lesen | Aufstehen | Schlaf |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ? (bis 20:58 nicht) | 08:00 aufgewacht (Soll 06:00) | ca. 6,5 h (Bett ca. 01:30, evtl. später) |\n\nTag schlecht · Plantreue teilweise · Pausen passen so. Verschlafen, wieder zu spät zur Schule. Nur Lesen ist noch offen.\n\n## Note Französisch (20:27)\n- 🇫🇷 Mündliche Klausur: **10 Punkte**, Marcel sehr enttäuscht. Eingetragen in Noten (Daten) und Noten & Leistungsnachweise Q13. Prüfung war am 23.11.\n- Bewertungsbogen ausgewertet: Sprache 13 · Gespräch 8 · Inhalt 9 = 10,4. Größter Verlust Inhalt (−2,4), wieder „zu allgemein“. Rechnung stimmt, ein Punkt mehr in einem Bereich wäre 11 → [[04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen).md|Bewertungsbogen + Analyse]]\n- 📅 2. Halbjahr im Kalender korrigiert: nur Deutsch, Mathe, Sport als Klausur, Rest Kurzarbeit, alles in der Fachstunde. Falsche Daten berichtigt: Ethik 16.03., Bio 24.02., Mathe 08.03. Neu eingetragen: Geschichte 21.12. (Klausur) und 22.02. (Kurzarbeit), Französisch 01.02. (Kurzarbeit). Abi-Doppeleinträge „Klausur: …“ (27.04., 05.05., 07.05.) auf Marcels Ja gelöscht, die Abiturprüfungen sind jetzt rot.\n\n## TikTok / Zwischenstand Video 18 (20:43)\n- 234 Aufrufe nach ~5 h, ab Stunde 3 fast Stillstand. Bindung besser als der Schnitt (3 s 60 %, 10 s 36 %), Ø 36,7 s = Kanalrekord. Details: [[02 Projekte/TikTok KI-Videos.md]], Video 18.\n\n## TikTok Promote geprüft (20:47–20:52)\n- Marcel hat nach bezahlter Reichweite gefragt, danach Erfahrungen recherchiert. Einschätzung Claude: jetzt nicht, frühestens nach dem 15.12. ein 10-€-Test. **Marcel hat nicht entschieden.** Alles in [[02 Projekte/TikTok KI-Videos.md]], Video 18.\n- Kommentar anpinnen: Marcel findet die Funktion nicht.\n\n## Nächster Schritt (bei Rückkehr)\n- 📕 **Am 03.12. nachfragen: Hast du am 02.12. abends noch gelesen (Minuten + Seiten)?** Bis 20:58 nicht. Antwort ins Habit-Log und in die Tabelle oben.\n- 🏛️ **Geschichte-Schulaufgabe Mo 21.12.:** Lernblöcke fehlen (Erinnerungen).\n- 🎨 **Do 03.12., 11:40–13:10: Schulaufgabe Kunst** (Kalender), Stoff Werkanalyse laut Erinnerungen.\n- 🏰 **Geschichts-Videos (englisch, 1 Pilotvideo, Silhouetten ohne Gesicht):** Stil gefällt Marcel. Offen: Thema, Account (Name + E-Mail/Nummer). Stimme: **Sawyer** (Marcel, ~20:53). Danach Konzept → OK → Produktion. Pflichtlektüre: TikTok KI-Videos (letzter Abschnitt), Stilanalyse, Account-Analyse (letzte zwei Abschnitte). Code-Vorlage: `C:/Users/marce/tiktok-remotion/src/Silhouette.tsx`.\n- 📌 **Video 18:** Kommentar „Ehrlich: Hättest du die 700.000 $ riskiert? 1 = ja · 2 = nein ✈️“ ist gepostet. Anpinnen: in der App gedrückt halten, fehlt die Funktion → weglassen. Fremdkommentar von Marcel_muc beantworten, am Abend Kommentare beantworten (Regel B). Steht in den Erinnerungen.\n- 📊 **Fr 04.12., 17:25** (Kalender): Studio-Werte Video 18 per Chrome holen (Regel J), Vergleich mit Kanal-Schnitt 3 s 51 % · 10 s 28 % · Anteil 22 % ([[04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026).md]]). Erster Test mit Stimme **Lenny** und Themenklasse „verrückte Tricks“.\n- 🎬 **Do 03.12., 17:00 steht ein TikTok-Upload im Kalender, `Zum Hochladen` ist aber leer** (Stand 02.12., 20:56). Entscheiden: Video bauen oder die Instanz löschen.\n- 💳 **Credits nur noch 3.683 bis 15.12.** (~2.100 pro Lenny-Video) → vor dem nächsten Konzept Credit-Engpass entscheiden (Erinnerungen).\n- 🎬 **Nächstes Video:** Regeln A–J + Musik nur in der App + Titelbild im 3:4-Bereich (alles in [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „Regeln aus der Analyse vom 30.11.2026“). Themen per `/ausreisser` (Startliste jetzt 30 Accounts). Marcel will **keine gefährlichen Tiere, keinen Horror**. Offene Trick-Ideen: Eiffelturm verkauft (Lustig 1925), Pudding gegen Flugmeilen.\n- 🔎 „Schlaf Teil 1“ unsichtbar im Profil – in der App prüfen (Erinnerungen).\n- Offene Punkte von gestern: [[05 Daily Notes/2026-12-01.md]] „Nächster Schritt“ (Nachtfahrten-Rechnung, verpasste Schulstunden, Kommentar zu Video 17)."
       }
     },
     "vault": {
-      "capturedAt": "2026-12-02T19:59:18.691Z",
+      "capturedAt": "2026-12-02T20:45:57.158Z",
       "data": {
         "files": [
           "00 Kontext/",
@@ -7304,7 +7304,7 @@
       }
     },
     "ausgaben": {
-      "capturedAt": "2026-12-02T19:59:13.964Z",
+      "capturedAt": "2026-12-02T20:45:54.000Z",
       "data": {
         "etsy": {
           "preisTypisch": 4.99,
