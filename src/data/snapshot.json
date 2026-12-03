@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T20:33:13.895Z",
+  "generatedAt": "2026-12-03T20:46:43.372Z",
   "entries": {
     "fahrschule": {
-      "capturedAt": "2026-12-03T20:33:10.768Z",
+      "capturedAt": "2026-12-03T20:46:39.908Z",
       "data": {
         "budgetGesamt": 2400,
         "preisFahrstunde": 89,
@@ -495,7 +495,7 @@
       }
     },
     "graph": {
-      "capturedAt": "2026-12-03T20:33:13.327Z",
+      "capturedAt": "2026-12-03T20:46:42.821Z",
       "data": {
         "nodes": [
           {
@@ -1531,136 +1531,12 @@
         ],
         "edges": [
           {
-            "source": "04 Ressourcen/KI & E-Commerce/Shorts, Reels, Snapchat - Monetarisierung (Recherche 16.11.2026)",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
             "source": "00 Kontext/Branding",
             "target": "04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable"
           },
           {
             "source": "00 Kontext/Branding",
             "target": "07 Anhänge"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "00 Kontext/Erinnerungen - Archiv"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/Etsy - Gesprächsleitfaden Leon"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Ausreißer-Suche, erster Lauf (30.11.2026)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Noten (Daten)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Kunst/Kunst - Werkanalyse Vorgehen (AB4, AB5, Kurzguide)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/KI & E-Commerce/Shorts, Reels, Snapchat - Monetarisierung (Recherche 16.11.2026)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "05 Daily Notes/2026-11-09"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Biologie/Bio-Test 12.10.2026 - Neuronale Informationsverarbeitung (korrigiert)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "00 Kontext/Vault-Durchsicht 2026-10-17"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "05 Daily Notes/2026-10-14"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
           },
           {
             "source": "00 Kontext/Erinnerungen - Archiv",
@@ -1780,6 +1656,10 @@
           },
           {
             "source": "00 Kontext/Erinnerungen - Archiv",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen - Archiv",
             "target": "04 Ressourcen/PC & Technik/Gmail - Inbox aufräumen (Filter & Label)"
           },
           {
@@ -1845,6 +1725,130 @@
           {
             "source": "00 Kontext/Erinnerungen - Archiv",
             "target": "03 Bereiche/Gesundheit/Gesundheit"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Etsy - Gesprächsleitfaden Leon"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Lizenzen & erlaubte Quellen"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/TikTok KI-Videos"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Ausreißer-Suche, erster Lauf (30.11.2026)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Noten (Daten)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Kunst/Kunst - Werkanalyse Vorgehen (AB4, AB5, Kurzguide)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/KI & E-Commerce/Shorts, Reels, Snapchat - Monetarisierung (Recherche 16.11.2026)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "05 Daily Notes/2026-11-09"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Biologie/Bio-Test 12.10.2026 - Neuronale Informationsverarbeitung (korrigiert)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "00 Kontext/Vault-Durchsicht 2026-10-17"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "05 Daily Notes/2026-10-14"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
+          },
+          {
+            "source": "00 Kontext/ICP",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
           },
           {
             "source": "00 Kontext/Kalender-Kategorien",
@@ -1921,10 +1925,6 @@
           {
             "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "00 Kontext/ICP",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
           },
           {
             "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
@@ -2007,10 +2007,6 @@
             "target": "04 Ressourcen/KI & E-Commerce/Etsy Konkurrenzanalyse Budget Planer"
           },
           {
-            "source": "02 Projekte/Führerschein - Budget (Daten)",
-            "target": "02 Projekte/Führerschein"
-          },
-          {
             "source": "02 Projekte/Führerschein",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
@@ -2069,6 +2065,10 @@
           {
             "source": "02 Projekte/TikTok KI-Videos",
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Posting-Frequenz und Kanalaufbau (Recherche 15.11.2026)"
+          },
+          {
+            "source": "02 Projekte/TikTok KI-Videos",
+            "target": "04 Ressourcen/KI & E-Commerce/Shorts, Reels, Snapchat - Monetarisierung (Recherche 16.11.2026)"
           },
           {
             "source": "02 Projekte/TikTok KI-Videos",
@@ -2143,12 +2143,20 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)"
           },
           {
+            "source": "02 Projekte/Führerschein - Budget (Daten)",
+            "target": "02 Projekte/Führerschein"
+          },
+          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.3 (Folgen)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 5 (Regulierung nach der Finanzkrise)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 6 (Fazit)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)",
@@ -2183,14 +2191,6 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 6 (Fazit)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)"
-          },
-          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
           },
@@ -2208,6 +2208,10 @@
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
@@ -2237,22 +2241,6 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Überarbeitungsblock 3.3 bis 3.6 (07.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "00 Kontext/Erinnerungen - Archiv"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
@@ -2451,20 +2439,16 @@
             "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
           },
           {
+            "source": "03 Bereiche/Finanzen/Finanzen",
+            "target": "04 Ressourcen/Investieren & Immobilien/Investieren & Immobilien"
+          },
+          {
             "source": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)",
             "target": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck"
           },
           {
             "source": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)",
             "target": "02 Projekte/Etsy Listing - Budget Planer"
-          },
-          {
-            "source": "03 Bereiche/Finanzen/Finanzen",
-            "target": "04 Ressourcen/Investieren & Immobilien/Investieren & Immobilien"
-          },
-          {
-            "source": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log",
-            "target": "05 Daily Notes/2026-10-18"
           },
           {
             "source": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten",
@@ -2489,6 +2473,10 @@
           {
             "source": "03 Bereiche/Sport & Fitness/Sport & Fitness",
             "target": "05 Daily Notes/2026-09-15"
+          },
+          {
+            "source": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log",
+            "target": "05 Daily Notes/2026-10-18"
           },
           {
             "source": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren",
@@ -2843,14 +2831,6 @@
             "target": "05 Daily Notes/2026-09-23"
           },
           {
-            "source": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)",
-            "target": "04 Ressourcen/Schule/Sport/Biomechanik - Prinzip der Anfangskraft"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)",
-            "target": "05 Daily Notes/2026-11-25"
-          },
-          {
             "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)",
             "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
           },
@@ -2869,6 +2849,14 @@
           {
             "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
             "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)",
+            "target": "04 Ressourcen/Schule/Sport/Biomechanik - Prinzip der Anfangskraft"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)",
+            "target": "05 Daily Notes/2026-11-25"
           },
           {
             "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)",
@@ -2923,18 +2911,6 @@
             "target": "00 Kontext/Erinnerungen"
           },
           {
-            "source": "05 Daily Notes/2026-09-21",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-21",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-22",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
             "source": "05 Daily Notes/2026-09-17",
             "target": "00 Kontext/Erinnerungen"
           },
@@ -2947,11 +2923,23 @@
             "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
           {
+            "source": "05 Daily Notes/2026-09-22",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
             "source": "05 Daily Notes/2026-09-24",
             "target": "02 Projekte/KI Business (Etsy Shop)"
           },
           {
             "source": "05 Daily Notes/2026-09-24",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-21",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-21",
             "target": "00 Kontext/Erinnerungen"
           },
           {
@@ -3017,6 +3005,30 @@
           {
             "source": "05 Daily Notes/2026-10-06",
             "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "05 Daily Notes/2026-10-06"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "04 Ressourcen/PC & Technik/Windows Energieeinstellungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-07",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
           },
           {
             "source": "05 Daily Notes/2026-10-08",
@@ -3085,30 +3097,6 @@
           {
             "source": "05 Daily Notes/2026-10-10",
             "target": "05 Daily Notes/2026-10-11"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "05 Daily Notes/2026-10-06"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "04 Ressourcen/PC & Technik/Windows Energieeinstellungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-07",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
           },
           {
             "source": "05 Daily Notes/2026-10-11",
@@ -3219,6 +3207,26 @@
             "target": "05 Daily Notes/2026-10-18"
           },
           {
+            "source": "05 Daily Notes/2026-10-15",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-15",
+            "target": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-15",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-15",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-15",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
             "source": "05 Daily Notes/2026-10-19",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
@@ -3245,26 +3253,6 @@
           {
             "source": "05 Daily Notes/2026-10-19",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-15",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-15",
-            "target": "02 Projekte/Zweiwochenplan (15.10.-01.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-15",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-15",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-15",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
           {
             "source": "05 Daily Notes/2026-10-20",
@@ -3329,6 +3317,22 @@
           {
             "source": "05 Daily Notes/2026-10-22",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "00 Kontext/Erinnerungen - Archiv"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
           {
             "source": "05 Daily Notes/2026-10-24",
@@ -3571,10 +3575,6 @@
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
-            "source": "05 Daily Notes/2026-11-02",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
             "source": "05 Daily Notes/2026-11-04",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
@@ -3617,6 +3617,10 @@
           {
             "source": "05 Daily Notes/2026-11-05",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-02",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
             "source": "05 Daily Notes/2026-11-06",
@@ -3807,6 +3811,18 @@
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
+            "source": "05 Daily Notes/2026-11-14",
+            "target": "02 Projekte/TikTok KI-Videos"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-14",
+            "target": "04 Ressourcen/KI & E-Commerce/Etsy Konkurrenzanalyse Budget Planer"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-14",
+            "target": "02 Projekte/Etsy Listing - Budget Planer"
+          },
+          {
             "source": "05 Daily Notes/2026-11-15",
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Posting-Frequenz und Kanalaufbau (Recherche 15.11.2026)"
           },
@@ -3915,22 +3931,6 @@
             "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
           },
           {
-            "source": "05 Daily Notes/2026-11-14",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-14",
-            "target": "04 Ressourcen/KI & E-Commerce/Etsy Konkurrenzanalyse Budget Planer"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-14",
-            "target": "02 Projekte/Etsy Listing - Budget Planer"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-20",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
-          },
-          {
             "source": "05 Daily Notes/2026-11-21",
             "target": "02 Projekte/TikTok KI-Videos"
           },
@@ -3947,24 +3947,16 @@
             "target": "02 Projekte/TikTok KI-Videos"
           },
           {
-            "source": "05 Daily Notes/2026-11-23",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-23",
-            "target": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-23",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
             "source": "05 Daily Notes/2026-11-24",
             "target": "02 Projekte/TikTok KI-Videos"
           },
           {
             "source": "05 Daily Notes/2026-11-24",
             "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-20",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
           },
           {
             "source": "05 Daily Notes/2026-11-25",
@@ -3981,6 +3973,18 @@
           {
             "source": "05 Daily Notes/2026-11-25",
             "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-23",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-23",
+            "target": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-23",
+            "target": "02 Projekte/TikTok KI-Videos"
           },
           {
             "source": "05 Daily Notes/2026-11-26",
@@ -4035,6 +4039,30 @@
             "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend"
           },
           {
+            "source": "05 Daily Notes/2026-11-30",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-30",
+            "target": "02 Projekte/TikTok KI-Videos"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-30",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-30",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Ausreißer-Suche, erster Lauf (30.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-30",
+            "target": "02 Projekte/Führerschein"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-30",
+            "target": "02 Projekte/Führerschein - Budget (Daten)"
+          },
+          {
             "source": "05 Daily Notes/2026-12-01",
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Vorbild Trichternetzspinne 2d.lowpoly (01.12.2026)"
           },
@@ -4077,30 +4105,6 @@
           {
             "source": "05 Daily Notes/2026-12-03",
             "target": "04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-30",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-30",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-30",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Videos 1-14 und Verbesserungsplan (30.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-30",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Ausreißer-Suche, erster Lauf (30.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-30",
-            "target": "02 Projekte/Führerschein"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-30",
-            "target": "02 Projekte/Führerschein - Budget (Daten)"
           },
           {
             "source": "07 Anhänge",
@@ -4182,7 +4186,7 @@
       }
     },
     "habits": {
-      "capturedAt": "2026-12-03T20:33:13.422Z",
+      "capturedAt": "2026-12-03T20:46:42.944Z",
       "data": {
         "tage": [
           {
@@ -6232,7 +6236,7 @@
       }
     },
     "noten": {
-      "capturedAt": "2026-12-03T20:33:13.514Z",
+      "capturedAt": "2026-12-03T20:46:43.021Z",
       "data": {
         "halbjahre": [
           {
@@ -7099,7 +7103,7 @@
       }
     },
     "projects": {
-      "capturedAt": "2026-12-03T20:33:13.634Z",
+      "capturedAt": "2026-12-03T20:46:43.148Z",
       "data": {
         "projects": [
           {
@@ -7169,7 +7173,7 @@
       }
     },
     "reminders": {
-      "capturedAt": "2026-12-03T20:33:13.716Z",
+      "capturedAt": "2026-12-03T20:46:43.220Z",
       "data": {
         "heute": [
           {
@@ -7203,6 +7207,11 @@
             "icon": "🤝",
             "title": "Etsy: Frist für Leon bis So 13.12.2026",
             "details": "Telefonat am 03.12. (abends): Leon ist gerade mit einer eigenen Geschäftsidee beschäftigt und hat wenig Zeit. **Marcel plant ab sofort ohne ihn.** Meldet sich Leon bis So 13.12., kann er noch einsteigen. Ab Mo 14.12. ohne Meldung: **Ledger Lane allein weiter**, Ordner und Absprache dann entsprechend anpassen. Falls er einsteigt: Leitfaden [[02 Projekte/Etsy - Gesprächsleitfaden Leon.md]], Absprache-PDF `Claude Files/02 KI Business/Etsy/Absprache Marcel & Leon (Entwurf).pdf`, Shared access einladen, Ordner per OneDrive freigeben."
+          },
+          {
+            "icon": "🎨",
+            "title": "Etsy: Shopfarbe auswählen",
+            "details": "Banner und Profilbild im Manifestable-Stil liegen in 6 Farben vor (Purpurrot, Abendblau, Salbeigrün, Greige, Terrakotta, Anthrazit), Slogan „Plan your financial freedom“, Ordner `Claude Files/02 KI Business/Etsy/Stilentwürfe/Etsy-fertig/`. Vor dem Hochladen: (1) **Schriftlizenzen prüfen** (Cormorant Garamond, Jost, Pinyon Script → [[02 Projekte/Ledger Lane - Shop mit Leon/Lizenzen & erlaubte Quellen.md]]), (2) **Slogan im Markenregister prüfen** (DPMA + USPTO)."
           },
           {
             "icon": "👩",
@@ -7393,15 +7402,15 @@
       }
     },
     "today": {
-      "capturedAt": "2026-12-03T20:33:13.823Z",
+      "capturedAt": "2026-12-03T20:46:43.307Z",
       "data": {
         "path": "05 Daily Notes/2026-12-03.md",
         "exists": true,
-        "content": "# Donnerstag, 03.12.2026\n\n## Log\n- 🎨 **Kunst-Schulaufgabe (Werkanalyse)** 11:40–13:10: lief laut Marcel **gut**.\n- 📕 Lesen 02.12. nachgefragt: nicht gelesen → ✗ in Habit-Log und Daily Note 02.12.\n- 🎬 **Video 19:** Marcel will heute ein Video bauen (Upload 17:00 stand im Kalender, `Zum Hochladen` war leer). Vorgaben: **~60 s** (spart Credits, Stand 3.683 bis 15.12.), Upload **heute, sobald fertig**. Thema: **eigene Idee von Marcel** (nicht Pudding/Eiffelturm), noch nicht genannt. ~14:45: Römer-Liste angefragt, das Thema ging aber an den **Geschichts-Piloten** (Caesar und die Piraten), nicht an Video 19.\n\n- ~14:50: Thema Video 19 → Marcel: „nix erstmal“. Video 19 vorerst zurückgestellt, Kalendertermin 17:00 noch nicht angefasst.\n- 🏛️ Faktencheck Caesar/Piraten gestartet (Plutarch, Sueton, Velleius über LacusCurtius).\n\n- ~14:55: Marcel will vor der Freigabe **Vergleichsskripte zu weiteren Themen**. Faktenchecks laufen: Kaiserreich versteigert 193 · Gänse vom Kapitol · Horatius an der Brücke.\n\n- ✅ ~15:15: **Geschichts-Pilot „Empire for Sale“ (Skript A, ohne Sprecher, 61,6 s, 0 Credits) produziert**, liegt in `Zum Hochladen (Geschichte EN)`. Caesar und Horatius bleiben als Reserve-Skripte.\n- 🤝 ~17:00: **Etsy neu angehen, mit Leon als Partner.** Marcel: Er hat kaum was für Etsy gemacht, und eigentlich war Etsy das ursprüngliche Ding, nicht TikTok. Allein schafft er das regelmäßige Hochladen nicht. Leon (18+) soll den Shop pflegen, erst mal ohne Bezahlung, später Gewinnbeteiligung bis 50/50. Geklärt und recherchiert: Etsy Shared access (kein Passwort teilen), eigenes Claude-Konto für Leon, schriftliche Absprache wegen GbR-Risiko, Lizenz-Positivliste. ✅ Gemeinsamer Ordner [[02 Projekte/Ledger Lane - Shop mit Leon/Start hier - Leon.md|Ledger Lane - Shop mit Leon]] angelegt, Absprache als PDF zum Ausdrucken.\n\n- ~15:20: Marcel: Video „passt erstmal“. Er macht den Account fertig und lädt hoch (heute oder die Tage), danach soll Claude die Stimme nachträglich einsprechen.\n- 🗑️ 17:49: Kalender-Instanz „🎬 TikTok-Video hochladen“ 03.12., 17:00 gelöscht (Video 19 fand nicht statt, „nix erstmal“).\n\n- 🖼️ 18:07–19:05: **Profilbild-Entwürfe (3) + Namensvorschläge für den englischen Geschichts-Account** gemacht (Marcel meinte TikTok, nicht Twitter). Details in [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „Profilbild + Namensvorschläge Geschichts-Account EN“. ✅ Bild: Entwurf 2 (Wache mit Speer). Name: Marcel überlegt selbst.\n- 🤝 ~20:10: **Telefonat mit Leon:** Er hat gerade wenig Zeit (eigenes Projekt). Etsy läuft **vorerst ohne ihn**. Seine Frist zum Einsteigen ist **So 13.12.2026**. Eingetragen in Erinnerungen, Absprache und Shop-Stand.\n- 🔎 20:10–20:50: **Etsy-Shop „Manifestable“ analysiert** (124k Sales, 35 Listings, digitale iPad-Planer) → [[04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable.md]]. ⭐ Marcel: **Unser Stil lehnt sich daran an**, eingetragen in Branding und in Entscheidungen.md (03.12.).\n\n## Abend-Check (21:2x)\n| Habit | Stand |\n|---|---|\n| 🕕 Aufstehen (Soll 06:30) / 😴 Schlaf | 07:00 (+30 Min) / 6 h (eingeschlafen 01:00) |\n| 🚰 Wasser | ✅ |\n| 🧘 Dehnen | ❌ |\n| 🦷 Zähne | ✅ |\n| 📰 News EN / DE | ❌ / ❌ |\n| 🚿 Duschen | ⬜ nicht fällig (Do abends) |\n| ⌨️ 10-Finger | ❌ |\n| 🇬🇧 Englisch | ❌ |\n| 📕 Lesen | ❌ ausgefallen (Tennis 22–23 Uhr, danach direkt schlafen) |\n| ⚽ Training | ⬜ heute keins · 🎾 dafür Tennis 22:00–23:00 |\nRückblick: Tag **gut**, Plantreue **teilweise**, Pausen passen.\n\n## Nächster Schritt (bei Rückkehr)\n- 🤝 Etsy: Leon hat bis **So 13.12.** Zeit, sich zu melden, bis dahin plant Marcel **ohne ihn**. Schwester-Tipps vor dem ersten neuen Upload mit Claude besprechen.\n- 🎨 Etsy-Stil: Shop-Design an Manifestable anlehnen. Entscheidung offen: **Banner und Icon neu bauen** (bisher Tinte-Blau, passt nicht zum warmen Stil)? Danach ein Probe-Titelbild.\n- 🎾 Tennis 22–23 Uhr eingetragen, Lesen 03.12. gelöscht (Marcel: ausfallen lassen, Ziel Licht aus ca. 23:45).\n- 🗑️ Info von Marcel (03.12.): Beide Etsy-Listings gelöscht (keine Aufrufe, selbst nicht überzeugt) → Shop hat 0 Listings, Neustart mit Leon. In allen Etsy-Dateien nachgezogen.\n- 🎬 Video 19 (deutscher Account): zurückgestellt, Termin 03.12. gelöscht. Nächster Upload-Termin laut Serie Fr 04.12. – klären, ob ein Video kommt.\n- 📊 Fr 04.12., 17:25: Studio-Werte Video 18 per Chrome (Regel J).\n- 🏛️ Geschichte-Schulaufgabe Mo 21.12.: Lernblöcke fehlen (Erinnerungen).\n- 🏰 Geschichts-Pilot „Empire for Sale“: Marcel legt Account an + lädt hoch → dann **Stimme Sawyer nachträglich einsprechen** (~1.000 Credits). Reserve: Caesar, Horatius.\n- 🌐 **Chrome-Uploads testen:** TikTok beim nächsten Video (als Entwurf), Etsy beim ersten neuen Listing (als Entwurf). Lesezugriff auf Etsy klappt (Marcel in Chrome eingeloggt). Browser immer lautlos.\n\n## Etsy über Chrome (17:52–17:56)\n- Nur-Lesen-Test Shop-Manager MyLedgerLane gestartet → **abgebrochen, Etsy gar nicht erreicht**: Fehler „No group with id“ (wie am 14.11.). Ursache: **Chrome war nicht geöffnet.** Nächster Schritt: Chrome öffnen, Test wiederholen.\n- 17:55 Chrome selbst gestartet, Test wiederholt: **Technik funktioniert jetzt**, Etsy hat nicht geblockt (kein Captcha/403) – aber **Weiterleitung auf Login**, Marcel ist in Chrome nicht bei Etsy eingeloggt. Nächster Schritt: Marcel loggt sich einmal ein, dann Test neu.\n- 18:00 **Etsy-Zugriff funktioniert** (Marcel eingeloggt). Alles lesbar: Dashboard, Statistik, Listings, Nachrichten, Zahlungskonto. Stand: 0 Listings (aktiv/Entwurf/inaktiv), 0 Besuche/Bestellungen in 30 Tagen, Saldo 0,00 €, keine Nachrichten. Neue Regel „Browser immer lautlos“ in CLAUDE.md."
+        "content": "# Donnerstag, 03.12.2026\n\n## Log\n- 🎨 **Kunst-Schulaufgabe (Werkanalyse)** 11:40–13:10: lief laut Marcel **gut**.\n- 📕 Lesen 02.12. nachgefragt: nicht gelesen → ✗ in Habit-Log und Daily Note 02.12.\n- 🎬 **Video 19:** Marcel will heute ein Video bauen (Upload 17:00 stand im Kalender, `Zum Hochladen` war leer). Vorgaben: **~60 s** (spart Credits, Stand 3.683 bis 15.12.), Upload **heute, sobald fertig**. Thema: **eigene Idee von Marcel** (nicht Pudding/Eiffelturm), noch nicht genannt. ~14:45: Römer-Liste angefragt, das Thema ging aber an den **Geschichts-Piloten** (Caesar und die Piraten), nicht an Video 19.\n\n- ~14:50: Thema Video 19 → Marcel: „nix erstmal“. Video 19 vorerst zurückgestellt, Kalendertermin 17:00 noch nicht angefasst.\n- 🏛️ Faktencheck Caesar/Piraten gestartet (Plutarch, Sueton, Velleius über LacusCurtius).\n\n- ~14:55: Marcel will vor der Freigabe **Vergleichsskripte zu weiteren Themen**. Faktenchecks laufen: Kaiserreich versteigert 193 · Gänse vom Kapitol · Horatius an der Brücke.\n\n- ✅ ~15:15: **Geschichts-Pilot „Empire for Sale“ (Skript A, ohne Sprecher, 61,6 s, 0 Credits) produziert**, liegt in `Zum Hochladen (Geschichte EN)`. Caesar und Horatius bleiben als Reserve-Skripte.\n- 🤝 ~17:00: **Etsy neu angehen, mit Leon als Partner.** Marcel: Er hat kaum was für Etsy gemacht, und eigentlich war Etsy das ursprüngliche Ding, nicht TikTok. Allein schafft er das regelmäßige Hochladen nicht. Leon (18+) soll den Shop pflegen, erst mal ohne Bezahlung, später Gewinnbeteiligung bis 50/50. Geklärt und recherchiert: Etsy Shared access (kein Passwort teilen), eigenes Claude-Konto für Leon, schriftliche Absprache wegen GbR-Risiko, Lizenz-Positivliste. ✅ Gemeinsamer Ordner [[02 Projekte/Ledger Lane - Shop mit Leon/Start hier - Leon.md|Ledger Lane - Shop mit Leon]] angelegt, Absprache als PDF zum Ausdrucken.\n\n- ~15:20: Marcel: Video „passt erstmal“. Er macht den Account fertig und lädt hoch (heute oder die Tage), danach soll Claude die Stimme nachträglich einsprechen.\n- 🗑️ 17:49: Kalender-Instanz „🎬 TikTok-Video hochladen“ 03.12., 17:00 gelöscht (Video 19 fand nicht statt, „nix erstmal“).\n\n- 🖼️ 18:07–19:05: **Profilbild-Entwürfe (3) + Namensvorschläge für den englischen Geschichts-Account** gemacht (Marcel meinte TikTok, nicht Twitter). Details in [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „Profilbild + Namensvorschläge Geschichts-Account EN“. ✅ Bild: Entwurf 2 (Wache mit Speer). Name: Marcel überlegt selbst.\n- 🤝 ~20:10: **Telefonat mit Leon:** Er hat gerade wenig Zeit (eigenes Projekt). Etsy läuft **vorerst ohne ihn**. Seine Frist zum Einsteigen ist **So 13.12.2026**. Eingetragen in Erinnerungen, Absprache und Shop-Stand.\n- 🔎 20:10–20:50: **Etsy-Shop „Manifestable“ analysiert** (124k Sales, 35 Listings, digitale iPad-Planer) → [[04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable.md]]. ⭐ Marcel: **Unser Stil lehnt sich daran an**, eingetragen in Branding und in Entscheidungen.md (03.12.).\n- 🎨 21:33–21:45: **Stilentwürfe Purpurrot + Abendblau** (Titelbild, Banner, Icon) im Manifestable-Stil gebaut → `07 Anhänge/Ledger Lane Stilentwurf …`. Farbe noch offen. ✅ **Slogan entschieden: „Plan your financial freedom“** (Branding + Entscheidungen.md).\n- 🎨 21:45: **Banner (3360×840) + Profilbild (1000×1000) in 6 Farben** gebaut (Purpurrot, Abendblau, Salbeigrün, Greige, Terrakotta, Anthrazit) → `Claude Files/02 KI Business/Etsy/Stilentwürfe/Etsy-fertig/`. Schriftlizenzen als Vorschlag in die Lizenzdatei eingetragen, To-do in Erinnerungen.\n\n## Abend-Check (21:2x)\n| Habit | Stand |\n|---|---|\n| 🕕 Aufstehen (Soll 06:30) / 😴 Schlaf | 07:00 (+30 Min) / 6 h (eingeschlafen 01:00) |\n| 🚰 Wasser | ✅ |\n| 🧘 Dehnen | ❌ |\n| 🦷 Zähne | ✅ |\n| 📰 News EN / DE | ❌ / ❌ |\n| 🚿 Duschen | ⬜ nicht fällig (Do abends) |\n| ⌨️ 10-Finger | ❌ |\n| 🇬🇧 Englisch | ❌ |\n| 📕 Lesen | ❌ ausgefallen (Tennis 22–23 Uhr, danach direkt schlafen) |\n| ⚽ Training | ⬜ heute keins · 🎾 dafür Tennis 22:00–23:00 |\nRückblick: Tag **gut**, Plantreue **teilweise**, Pausen passen.\n\n## Nächster Schritt (bei Rückkehr)\n- 🤝 Etsy: Leon hat bis **So 13.12.** Zeit, sich zu melden, bis dahin plant Marcel **ohne ihn**. Schwester-Tipps vor dem ersten neuen Upload mit Claude besprechen.\n- 🎨 Etsy-Stil (Vorbild Manifestable, Slogan „Plan your financial freedom“): **Marcel wählt eine der 6 Farben** (Bilder in `Claude Files/02 KI Business/Etsy/Stilentwürfe/Etsy-fertig/`). Danach prüfen: Schriftlizenzen (Cormorant Garamond, Jost, Pinyon Script) + Markencheck Slogan → dann Banner und Profilbild hochladen, ins Änderungsprotokoll eintragen. Nächstes Produkt: digitaler Budget Planner fürs iPad (hyperlinked) im selben Stil.\n- 😴 Morgen Fr 04.12. Wecker 07:00. Heute Tennis 22–23, Lesen ausgefallen.\n- 🎾 Tennis 22–23 Uhr eingetragen, Lesen 03.12. gelöscht (Marcel: ausfallen lassen, Ziel Licht aus ca. 23:45).\n- 🗑️ Info von Marcel (03.12.): Beide Etsy-Listings gelöscht (keine Aufrufe, selbst nicht überzeugt) → Shop hat 0 Listings, Neustart mit Leon. In allen Etsy-Dateien nachgezogen.\n- 🎬 Video 19 (deutscher Account): zurückgestellt, Termin 03.12. gelöscht. Nächster Upload-Termin laut Serie Fr 04.12. – klären, ob ein Video kommt.\n- 📊 Fr 04.12., 17:25: Studio-Werte Video 18 per Chrome (Regel J).\n- 🏛️ Geschichte-Schulaufgabe Mo 21.12.: Lernblöcke fehlen (Erinnerungen).\n- 🏰 Geschichts-Pilot „Empire for Sale“: Marcel legt Account an + lädt hoch → dann **Stimme Sawyer nachträglich einsprechen** (~1.000 Credits). Reserve: Caesar, Horatius.\n- 🌐 **Chrome-Uploads testen:** TikTok beim nächsten Video (als Entwurf), Etsy beim ersten neuen Listing (als Entwurf). Lesezugriff auf Etsy klappt (Marcel in Chrome eingeloggt). Browser immer lautlos.\n\n## Etsy über Chrome (17:52–17:56)\n- Nur-Lesen-Test Shop-Manager MyLedgerLane gestartet → **abgebrochen, Etsy gar nicht erreicht**: Fehler „No group with id“ (wie am 14.11.). Ursache: **Chrome war nicht geöffnet.** Nächster Schritt: Chrome öffnen, Test wiederholen.\n- 17:55 Chrome selbst gestartet, Test wiederholt: **Technik funktioniert jetzt**, Etsy hat nicht geblockt (kein Captcha/403) – aber **Weiterleitung auf Login**, Marcel ist in Chrome nicht bei Etsy eingeloggt. Nächster Schritt: Marcel loggt sich einmal ein, dann Test neu.\n- 18:00 **Etsy-Zugriff funktioniert** (Marcel eingeloggt). Alles lesbar: Dashboard, Statistik, Listings, Nachrichten, Zahlungskonto. Stand: 0 Listings (aktiv/Entwurf/inaktiv), 0 Besuche/Bestellungen in 30 Tagen, Saldo 0,00 €, keine Nachrichten. Neue Regel „Browser immer lautlos“ in CLAUDE.md."
       }
     },
     "vault": {
-      "capturedAt": "2026-12-03T20:33:13.894Z",
+      "capturedAt": "2026-12-03T20:46:43.372Z",
       "data": {
         "files": [
           "00 Kontext/",
@@ -7417,7 +7426,7 @@
       }
     },
     "ausgaben": {
-      "capturedAt": "2026-12-03T20:33:10.698Z",
+      "capturedAt": "2026-12-03T20:46:39.758Z",
       "data": {
         "etsy": {
           "preisTypisch": 4.99,
