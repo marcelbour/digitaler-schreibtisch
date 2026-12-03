@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T20:45:57.159Z",
+  "generatedAt": "2026-12-03T20:31:56.527Z",
   "entries": {
     "fahrschule": {
-      "capturedAt": "2026-12-02T20:45:54.089Z",
+      "capturedAt": "2026-12-03T20:31:51.572Z",
       "data": {
         "budgetGesamt": 2400,
         "preisFahrstunde": 89,
@@ -495,7 +495,7 @@
       }
     },
     "graph": {
-      "capturedAt": "2026-12-02T20:45:56.414Z",
+      "capturedAt": "2026-12-03T20:31:55.483Z",
       "data": {
         "nodes": [
           {
@@ -574,6 +574,11 @@
             "folder": "02 Projekte"
           },
           {
+            "id": "02 Projekte/Etsy - Gesprächsleitfaden Leon",
+            "label": "Etsy - Gesprächsleitfaden Leon",
+            "folder": "02 Projekte"
+          },
+          {
             "id": "02 Projekte/Etsy Listing - Budget Planer",
             "label": "Etsy Listing - Budget Planer",
             "folder": "02 Projekte"
@@ -591,6 +596,46 @@
           {
             "id": "02 Projekte/KI Business (Etsy Shop)",
             "label": "KI Business (Etsy Shop)",
+            "folder": "02 Projekte"
+          },
+          {
+            "id": "02 Projekte/Ledger Lane - Shop mit Leon/Absprache Marcel & Leon",
+            "label": "Absprache Marcel & Leon",
+            "folder": "02 Projekte"
+          },
+          {
+            "id": "02 Projekte/Ledger Lane - Shop mit Leon/Aufgaben",
+            "label": "Aufgaben",
+            "folder": "02 Projekte"
+          },
+          {
+            "id": "02 Projekte/Ledger Lane - Shop mit Leon/CLAUDE",
+            "label": "CLAUDE",
+            "folder": "02 Projekte"
+          },
+          {
+            "id": "02 Projekte/Ledger Lane - Shop mit Leon/Entscheidungen",
+            "label": "Entscheidungen",
+            "folder": "02 Projekte"
+          },
+          {
+            "id": "02 Projekte/Ledger Lane - Shop mit Leon/Lizenzen & erlaubte Quellen",
+            "label": "Lizenzen & erlaubte Quellen",
+            "folder": "02 Projekte"
+          },
+          {
+            "id": "02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand",
+            "label": "Shop-Stand",
+            "folder": "02 Projekte"
+          },
+          {
+            "id": "02 Projekte/Ledger Lane - Shop mit Leon/Start hier - Leon",
+            "label": "Start hier - Leon",
+            "folder": "02 Projekte"
+          },
+          {
+            "id": "02 Projekte/Ledger Lane - Shop mit Leon/Änderungsprotokoll",
+            "label": "Änderungsprotokoll",
             "folder": "02 Projekte"
           },
           {
@@ -826,6 +871,11 @@
           {
             "id": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck",
             "label": "Etsy Shop Launch - Strategie & Realitätscheck",
+            "folder": "04 Ressourcen"
+          },
+          {
+            "id": "04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable",
+            "label": "Etsy-Shopanalyse Manifestable",
             "folder": "04 Ressourcen"
           },
           {
@@ -1464,6 +1514,11 @@
             "folder": "05 Daily Notes"
           },
           {
+            "id": "05 Daily Notes/2026-12-03",
+            "label": "2026-12-03",
+            "folder": "05 Daily Notes"
+          },
+          {
             "id": "07 Anhänge",
             "label": "07 Anhänge",
             "folder": "(root)"
@@ -1476,12 +1531,8 @@
         ],
         "edges": [
           {
-            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
-            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
-          },
-          {
-            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
-            "target": "05 Daily Notes/2026-11-09"
+            "source": "00 Kontext/Branding",
+            "target": "04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable"
           },
           {
             "source": "00 Kontext/Branding",
@@ -1677,6 +1728,14 @@
           },
           {
             "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Etsy - Gesprächsleitfaden Leon"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
             "target": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)"
           },
           {
@@ -1784,16 +1843,40 @@
             "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
           },
           {
-            "source": "00 Kontext/ICP",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
             "source": "00 Kontext/Kalender-Kategorien",
             "target": "03 Bereiche/Sport & Fitness/Sport & Fitness"
           },
           {
             "source": "00 Kontext/Kalender-Kategorien",
             "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "00 Kontext/ICP",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
+          },
+          {
+            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
+            "target": "04 Ressourcen/Schule/Fehlermuster über alle Fächer (Q13)"
+          },
+          {
+            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
+            "target": "00 Kontext/Über mich"
+          },
+          {
+            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
           {
             "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
@@ -1840,38 +1923,6 @@
             "target": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen"
           },
           {
-            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
-          },
-          {
-            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
-            "target": "04 Ressourcen/Schule/Fehlermuster über alle Fächer (Q13)"
-          },
-          {
-            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
-            "target": "00 Kontext/Über mich"
-          },
-          {
-            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
-            "target": "03 Bereiche/Sport & Fitness/Skischuhe - Passform und Größe"
-          },
-          {
-            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
             "source": "02 Projekte/Abitur",
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
@@ -1890,6 +1941,14 @@
           {
             "source": "02 Projekte/Abitur",
             "target": "04 Ressourcen/Schule/Einbringung & Abiturberechnung (OSK-Unterlagen)"
+          },
+          {
+            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
+            "target": "03 Bereiche/Sport & Fitness/Skischuhe - Passform und Größe"
+          },
+          {
+            "source": "01 Inbox/Skischuhe Salomon - eBay-Bestellung ski24_pl",
+            "target": "00 Kontext/Erinnerungen"
           },
           {
             "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
@@ -1928,8 +1987,16 @@
             "target": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)"
           },
           {
+            "source": "02 Projekte/Etsy - Gesprächsleitfaden Leon",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
             "source": "02 Projekte/Etsy Listing - Budget Planer",
             "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "02 Projekte/Etsy Listing - Budget Planer",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand"
           },
           {
             "source": "02 Projekte/Etsy Listing - Budget Planer",
@@ -1966,6 +2033,10 @@
           {
             "source": "02 Projekte/KI Business (Etsy Shop)",
             "target": "00 Kontext/Angebot"
+          },
+          {
+            "source": "02 Projekte/KI Business (Etsy Shop)",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Start hier - Leon"
           },
           {
             "source": "02 Projekte/KI Business (Etsy Shop)",
@@ -2032,10 +2103,6 @@
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Stilanalyse dunkle.chronik3 Top 3 (02.12.2026)"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
@@ -2050,6 +2117,10 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
@@ -2080,10 +2151,6 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 6 (Fazit)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)"
-          },
-          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
           },
@@ -2110,6 +2177,10 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 6 (Fazit)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Block 1 Sinnfehler A1-A28 (Bausteine)",
@@ -2140,14 +2211,6 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)"
-          },
-          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
             "target": "05 Daily Notes/2026-10-18"
           },
@@ -2174,6 +2237,26 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Überarbeitungsblock 3.3 bis 3.6 (07.11.2026)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche",
@@ -2210,18 +2293,6 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Materialsammlung (geparkte Sätze)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Pflichtkorrekturen 08.11.2026 (kopierbereit)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
@@ -2364,16 +2435,16 @@
             "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
           },
           {
+            "source": "03 Bereiche/Finanzen/Finanzen",
+            "target": "04 Ressourcen/Investieren & Immobilien/Investieren & Immobilien"
+          },
+          {
             "source": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)",
             "target": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck"
           },
           {
             "source": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)",
             "target": "02 Projekte/Etsy Listing - Budget Planer"
-          },
-          {
-            "source": "03 Bereiche/Finanzen/Finanzen",
-            "target": "04 Ressourcen/Investieren & Immobilien/Investieren & Immobilien"
           },
           {
             "source": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log",
@@ -2404,6 +2475,10 @@
             "target": "05 Daily Notes/2026-09-15"
           },
           {
+            "source": "04 Ressourcen/KI & E-Commerce/Claude Modelle und Denkstufen",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
             "source": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren",
             "target": "CLAUDE"
           },
@@ -2414,10 +2489,6 @@
           {
             "source": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren",
             "target": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck"
-          },
-          {
-            "source": "04 Ressourcen/KI & E-Commerce/Claude Modelle und Denkstufen",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
           {
             "source": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026",
@@ -2458,6 +2529,14 @@
           {
             "source": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen",
             "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
+            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
+          },
+          {
+            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
+            "target": "05 Daily Notes/2026-11-09"
           },
           {
             "source": "04 Ressourcen/PC & Technik/Obsidian Autostart (Windows)",
@@ -2592,16 +2671,20 @@
             "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
           },
           {
+            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
+            "target": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
             "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
             "target": "00 Kontext/Erinnerungen"
           },
           {
             "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
             "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
-            "target": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)"
           },
           {
             "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
@@ -2624,16 +2707,8 @@
             "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
           },
           {
-            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)",
-            "target": "04 Ressourcen/Schule/Kunst/Kunst - Werkanalyse Vorgehen (AB4, AB5, Kurzguide)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)",
-            "target": "02 Projekte/Abitur"
+            "source": "04 Ressourcen/Schule/Kunst/Kunst - Werkanalyse Vorgehen (AB4, AB5, Kurzguide)",
+            "target": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)"
           },
           {
             "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
@@ -2652,12 +2727,8 @@
             "target": "02 Projekte/Abitur"
           },
           {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
-            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+            "source": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)",
+            "target": "02 Projekte/Abitur"
           },
           {
             "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend",
@@ -2668,8 +2739,16 @@
             "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
           },
           {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)",
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
+            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
             "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)",
+            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
           },
           {
             "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
@@ -2760,18 +2839,6 @@
             "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
           },
           {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
-          },
-          {
             "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse - Kurzfassung",
             "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
           },
@@ -2782,6 +2849,18 @@
           {
             "source": "05 Daily Notes/2026-09-14",
             "target": "04 Ressourcen/KI & E-Commerce/KI & E-Commerce"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
           },
           {
             "source": "05 Daily Notes/2026-09-15",
@@ -2868,6 +2947,18 @@
             "target": "00 Kontext/Erinnerungen"
           },
           {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
+          },
+          {
             "source": "05 Daily Notes/2026-10-05",
             "target": "07 Anhänge"
           },
@@ -2910,18 +3001,6 @@
           {
             "source": "05 Daily Notes/2026-10-06",
             "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
           },
           {
             "source": "05 Daily Notes/2026-10-07",
@@ -3212,22 +3291,6 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
           },
           {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "00 Kontext/Erinnerungen - Archiv"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-23",
-            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
-          },
-          {
             "source": "05 Daily Notes/2026-10-22",
             "target": "05 Daily Notes/2026-10-21"
           },
@@ -3250,6 +3313,22 @@
           {
             "source": "05 Daily Notes/2026-10-22",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "00 Kontext/Erinnerungen - Archiv"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-23",
+            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
           {
             "source": "05 Daily Notes/2026-10-24",
@@ -3496,18 +3575,6 @@
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
-            "source": "05 Daily Notes/2026-11-05",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-05",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-05",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
-          },
-          {
             "source": "05 Daily Notes/2026-11-04",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
@@ -3538,6 +3605,18 @@
           {
             "source": "05 Daily Notes/2026-11-04",
             "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-05",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
           },
           {
             "source": "05 Daily Notes/2026-11-06",
@@ -3720,6 +3799,14 @@
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
           {
+            "source": "05 Daily Notes/2026-11-13",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-13",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
             "source": "05 Daily Notes/2026-11-14",
             "target": "02 Projekte/TikTok KI-Videos"
           },
@@ -3780,14 +3867,6 @@
             "target": "02 Projekte/Führerschein"
           },
           {
-            "source": "05 Daily Notes/2026-11-13",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-13",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
             "source": "05 Daily Notes/2026-11-17",
             "target": "02 Projekte/TikTok KI-Videos"
           },
@@ -3840,14 +3919,6 @@
             "target": "04 Ressourcen/Schule/Deutsch/Prüfungsprofil Deutsch (Bräu)"
           },
           {
-            "source": "05 Daily Notes/2026-11-19",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-19",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
-          },
-          {
             "source": "05 Daily Notes/2026-11-20",
             "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
           },
@@ -3866,6 +3937,14 @@
           {
             "source": "05 Daily Notes/2026-11-22",
             "target": "02 Projekte/TikTok KI-Videos"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-19",
+            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-19",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
           },
           {
             "source": "05 Daily Notes/2026-11-23",
@@ -3944,18 +4023,6 @@
             "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht"
           },
           {
-            "source": "05 Daily Notes/2026-11-29",
-            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-29",
-            "target": "04 Ressourcen/Schule/Mathe/Prüfungsprofil Mathe"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-29",
-            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend"
-          },
-          {
             "source": "05 Daily Notes/2026-11-30",
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
@@ -3980,12 +4047,16 @@
             "target": "02 Projekte/Führerschein - Budget (Daten)"
           },
           {
-            "source": "05 Daily Notes/2026-12-01",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Vorbild Trichternetzspinne 2d.lowpoly (01.12.2026)"
+            "source": "05 Daily Notes/2026-11-29",
+            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
           },
           {
-            "source": "05 Daily Notes/2026-12-01",
-            "target": "02 Projekte/TikTok KI-Videos"
+            "source": "05 Daily Notes/2026-11-29",
+            "target": "04 Ressourcen/Schule/Mathe/Prüfungsprofil Mathe"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-29",
+            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend"
           },
           {
             "source": "05 Daily Notes/2026-12-02",
@@ -4010,6 +4081,26 @@
           {
             "source": "05 Daily Notes/2026-12-02",
             "target": "05 Daily Notes/2026-12-01"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-01",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Analyse Vorbild Trichternetzspinne 2d.lowpoly (01.12.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-01",
+            "target": "02 Projekte/TikTok KI-Videos"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-03",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Start hier - Leon"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-03",
+            "target": "02 Projekte/TikTok KI-Videos"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-03",
+            "target": "04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable"
           },
           {
             "source": "07 Anhänge",
@@ -4091,75 +4182,9 @@
       }
     },
     "habits": {
-      "capturedAt": "2026-12-02T20:45:56.697Z",
+      "capturedAt": "2026-12-03T20:31:55.716Z",
       "data": {
         "tage": [
-          {
-            "datum": "2026-11-19",
-            "wochentag": "Do",
-            "werte": {
-              "auf": {
-                "status": "fehlt",
-                "roh": "06:55 (Soll 06:30, +25 Min, wach 06:30, kurz vor 7 aufgestanden)",
-                "zahl": 6.916666666666667
-              },
-              "schlaf": {
-                "status": "fehlt",
-                "roh": "7–7,5 (eingeschlafen ca. 23:00–23:30)",
-                "zahl": 7
-              },
-              "wasser": {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              "dehnen": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "zaehne": {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              "news": {
-                "status": "fehlt",
-                "roh": "✗ (EN und DE)",
-                "zahl": null
-              },
-              "duschen": {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
-              "zehnfinger": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "englisch": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "lesen": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "schwimmen": {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
-              "training": {
-                "status": "ok",
-                "roh": "✓ (sehr gut, Spaß, mit jüngeren Freunden gespielt)",
-                "zahl": null
-              }
-            }
-          },
           {
             "datum": "2026-11-20",
             "wochentag": "Fr",
@@ -5002,8 +5027,8 @@
                 "zahl": null
               },
               "lesen": {
-                "status": "unbekannt",
-                "roh": "?",
+                "status": "fehlt",
+                "roh": "✗",
                 "zahl": null
               },
               "schwimmen": {
@@ -5014,6 +5039,72 @@
               "training": {
                 "status": "nichtFaellig",
                 "roh": "–",
+                "zahl": null
+              }
+            }
+          },
+          {
+            "datum": "2026-12-03",
+            "wochentag": "Do",
+            "werte": {
+              "auf": {
+                "status": "fehlt",
+                "roh": "07:00 aufgewacht (Soll 06:30, +30 Min)",
+                "zahl": 7
+              },
+              "schlaf": {
+                "status": "fehlt",
+                "roh": "6 (eingeschlafen 01:00)",
+                "zahl": 6
+              },
+              "wasser": {
+                "status": "ok",
+                "roh": "✓",
+                "zahl": null
+              },
+              "dehnen": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "zaehne": {
+                "status": "ok",
+                "roh": "✓",
+                "zahl": null
+              },
+              "news": {
+                "status": "fehlt",
+                "roh": "✗ (EN und DE)",
+                "zahl": null
+              },
+              "duschen": {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
+              },
+              "zehnfinger": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "englisch": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "lesen": {
+                "status": "unbekannt",
+                "roh": "? (geplant 23:00–23:30)",
+                "zahl": null
+              },
+              "schwimmen": {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
+              },
+              "training": {
+                "status": "nichtFaellig",
+                "roh": "– (heute kein Training)",
                 "zahl": null
               }
             }
@@ -5041,11 +5132,6 @@
               }
             },
             "verlauf": [
-              {
-                "status": "fehlt",
-                "roh": "06:55 (Soll 06:30, +25 Min, wach 06:30, kurz vor 7 aufgestanden)",
-                "zahl": 6.916666666666667
-              },
               {
                 "status": "fehlt",
                 "roh": "08:00 (Soll 07:00, +60 Min, wach 07:30, lange im Bett geblieben)",
@@ -5110,14 +5196,19 @@
                 "status": "fehlt",
                 "roh": "08:00 aufgewacht (Soll 06:00, +120 Min; verschlafen, zu spät zur Schule)",
                 "zahl": 8
+              },
+              {
+                "status": "fehlt",
+                "roh": "07:00 aufgewacht (Soll 06:30, +30 Min)",
+                "zahl": 7
               }
             ],
             "erledigt": 1,
             "faellig": 14,
             "quote": 0.07142857142857142,
             "streak": 0,
-            "ausfallStreak": 6,
-            "schnitt": 8.363095238095237,
+            "ausfallStreak": 7,
+            "schnitt": 8.369047619047619,
             "trend": "gleich"
           },
           {
@@ -5132,11 +5223,6 @@
               "numerisch": true
             },
             "verlauf": [
-              {
-                "status": "fehlt",
-                "roh": "7–7,5 (eingeschlafen ca. 23:00–23:30)",
-                "zahl": 7
-              },
               {
                 "status": "ok",
                 "roh": "7,5",
@@ -5201,14 +5287,19 @@
                 "status": "fehlt",
                 "roh": "6,5 (Bett ca. 01:30, evtl. etwas später)",
                 "zahl": 6.5
+              },
+              {
+                "status": "fehlt",
+                "roh": "6 (eingeschlafen 01:00)",
+                "zahl": 6
               }
             ],
             "erledigt": 6,
             "faellig": 14,
             "quote": 0.42857142857142855,
             "streak": 0,
-            "ausfallStreak": 1,
-            "schnitt": 7.214285714285714,
+            "ausfallStreak": 2,
+            "schnitt": 7.142857142857143,
             "trend": "schlechter"
           },
           {
@@ -5229,11 +5320,6 @@
                 "zahl": null
               },
               {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              {
                 "status": "fehlt",
                 "roh": "✗",
                 "zahl": null
@@ -5276,6 +5362,11 @@
               {
                 "status": "fehlt",
                 "roh": "✗",
+                "zahl": null
+              },
+              {
+                "status": "ok",
+                "roh": "✓",
                 "zahl": null
               },
               {
@@ -5297,7 +5388,7 @@
             "erledigt": 11,
             "faellig": 14,
             "quote": 0.7857142857142857,
-            "streak": 3,
+            "streak": 4,
             "ausfallStreak": 0,
             "schnitt": null,
             "trend": "gleich"
@@ -5411,11 +5502,6 @@
                 "zahl": null
               },
               {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              {
                 "status": "fehlt",
                 "roh": "✗",
                 "zahl": null
@@ -5473,14 +5559,19 @@
               {
                 "status": "fehlt",
                 "roh": "✗",
+                "zahl": null
+              },
+              {
+                "status": "ok",
+                "roh": "✓",
                 "zahl": null
               }
             ],
             "erledigt": 7,
             "faellig": 14,
             "quote": 0.5,
-            "streak": 0,
-            "ausfallStreak": 1,
+            "streak": 1,
+            "ausfallStreak": 0,
             "schnitt": null,
             "trend": "gleich"
           },
@@ -5512,11 +5603,6 @@
                 "zahl": null
               },
               {
-                "status": "fehlt",
-                "roh": "✗ (EN und DE)",
-                "zahl": null
-              },
-              {
                 "status": "ok",
                 "roh": "✓ (EN und DE)",
                 "zahl": null
@@ -5529,6 +5615,11 @@
               {
                 "status": "ok",
                 "roh": "✓ (EN und DE)",
+                "zahl": null
+              },
+              {
+                "status": "fehlt",
+                "roh": "✗ (EN und DE)",
                 "zahl": null
               },
               {
@@ -5571,7 +5662,7 @@
             "faellig": 14,
             "quote": 0.14285714285714285,
             "streak": 0,
-            "ausfallStreak": 7,
+            "ausfallStreak": 8,
             "schnitt": null,
             "trend": "schlechter"
           },
@@ -5591,11 +5682,6 @@
               "numerisch": false
             },
             "verlauf": [
-              {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
               {
                 "status": "fehlt",
                 "roh": "✗",
@@ -5659,6 +5745,11 @@
               {
                 "status": "fehlt",
                 "roh": "✗",
+                "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "–",
                 "zahl": null
               }
             ],
@@ -5884,11 +5975,6 @@
               },
               {
                 "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              {
-                "status": "fehlt",
                 "roh": "✗ (Nachtrag 24.11.)",
                 "zahl": null
               },
@@ -5933,8 +6019,13 @@
                 "zahl": null
               },
               {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              {
                 "status": "unbekannt",
-                "roh": "?",
+                "roh": "? (geplant 23:00–23:30)",
                 "zahl": null
               }
             ],
@@ -5961,11 +6052,6 @@
               "numerisch": true
             },
             "verlauf": [
-              {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
               {
                 "status": "nichtFaellig",
                 "roh": "–",
@@ -6030,6 +6116,11 @@
                 "status": "fehlt",
                 "roh": "✗",
                 "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
               }
             ],
             "erledigt": 0,
@@ -6056,11 +6147,6 @@
             },
             "verlauf": [
               {
-                "status": "ok",
-                "roh": "✓ (sehr gut, Spaß, mit jüngeren Freunden gespielt)",
-                "zahl": null
-              },
-              {
                 "status": "nichtFaellig",
                 "roh": "–",
                 "zahl": null
@@ -6123,25 +6209,30 @@
               {
                 "status": "nichtFaellig",
                 "roh": "–",
+                "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "– (heute kein Training)",
                 "zahl": null
               }
             ],
-            "erledigt": 1,
-            "faellig": 1,
-            "quote": 1,
-            "streak": 1,
+            "erledigt": 0,
+            "faellig": 0,
+            "quote": null,
+            "streak": 0,
             "ausfallStreak": 0,
             "schnitt": null,
             "trend": null
           }
         ],
-        "tageGesamt": 38,
-        "letzterEintrag": "2026-12-02",
+        "tageGesamt": 39,
+        "letzterEintrag": "2026-12-03",
         "tageSeitLetztem": 0
       }
     },
     "noten": {
-      "capturedAt": "2026-12-02T20:45:56.781Z",
+      "capturedAt": "2026-12-03T20:31:55.872Z",
       "data": {
         "halbjahre": [
           {
@@ -7008,7 +7099,7 @@
       }
     },
     "projects": {
-      "capturedAt": "2026-12-02T20:45:56.969Z",
+      "capturedAt": "2026-12-03T20:31:56.047Z",
       "data": {
         "projects": [
           {
@@ -7038,6 +7129,13 @@
             "status": "aktiv",
             "nextStep": "Sobald die genauen Kolloquium-Tage (Sport + Französisch) sowie der genaue Sport-Praxis-Termin feststehen, in den Kalender eintragen",
             "priority": 5
+          },
+          {
+            "name": "Etsy - Gesprächsleitfaden Leon",
+            "path": "02 Projekte/Etsy - Gesprächsleitfaden Leon.md",
+            "status": "aktiv",
+            "nextStep": "Zeit pro Woche → Ziel Listings pro Woche",
+            "priority": null
           },
           {
             "name": "Etsy Listing - Budget Planer",
@@ -7071,7 +7169,7 @@
       }
     },
     "reminders": {
-      "capturedAt": "2026-12-02T20:45:57.027Z",
+      "capturedAt": "2026-12-03T20:31:56.125Z",
       "data": {
         "heute": [
           {
@@ -7096,6 +7194,21 @@
           }
         ],
         "woche": [
+          {
+            "icon": "🌐",
+            "title": "Uploads per Chrome testen",
+            "details": "(vereinbart 03.12.): (1) **TikTok:** nächstes fertiges Video per Chrome in TikTok Studio hochladen – nur als **Entwurf/eingeplant**, Marcel gibt frei. (2) **Etsy:** sobald das neue Produkt fertig ist (vorerst ohne Leon, siehe Frist 13.12.), erstes Listing **komplett als Entwurf** anlegen (Bilder + PDF + Texte + „with AI“), nicht veröffentlichen. Offen ist nur, ob Datei-Uploads über das Chrome-Werkzeug klappen. Lautlos, Budget 3–5 $."
+          },
+          {
+            "icon": "🤝",
+            "title": "Etsy: Frist für Leon bis So 13.12.2026",
+            "details": "Telefonat am 03.12. (abends): Leon ist gerade mit einer eigenen Geschäftsidee beschäftigt und hat wenig Zeit. **Marcel plant ab sofort ohne ihn.** Meldet sich Leon bis So 13.12., kann er noch einsteigen. Ab Mo 14.12. ohne Meldung: **Ledger Lane allein weiter**, Ordner und Absprache dann entsprechend anpassen. Falls er einsteigt: Leitfaden [[02 Projekte/Etsy - Gesprächsleitfaden Leon.md]], Absprache-PDF `Claude Files/02 KI Business/Etsy/Absprache Marcel & Leon (Entwurf).pdf`, Shared access einladen, Ordner per OneDrive freigeben."
+          },
+          {
+            "icon": "👩",
+            "title": "Etsy: Schwester nach Tipps fragen",
+            "details": "(Upload-Rhythmus, Fotos, SEO, was bei ihrem Gutschein-Shop funktioniert) – vor dem ersten neuen Upload, Ergebnis mit Claude besprechen und in [[02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand.md]] eintragen"
+          },
           {
             "icon": "🏛️",
             "title": "Geschichte-Schulaufgabe Mo 21.12.2026, 08:00: Stoff klären und Lernblöcke eintragen",
@@ -7123,8 +7236,8 @@
           },
           {
             "icon": "🏰",
-            "title": "TikTok: neuer englischer Account für Geschichts-Videos",
-            "details": "(entschieden 02.12.) – 1 Pilotvideo. Offen: Account-Name, eigene E-Mail oder Handynummer, Thema. Stimme: Sawyer (02.12.). Details: [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt."
+            "title": "TikTok Geschichts-Account (englisch): Account fertig machen → Pilotvideo „Empire for Sale“ hochladen → danach Claude die Stimme (Sawyer) nachträglich einsprechen lassen",
+            "details": "Video ist fertig (03.12., ohne Sprecher, 60,3 s) in `Claude Files- `[WOCHE]` 🏰 **TikTok: neuer englischer Account für Geschichts-Videos** (entschieden 02.12.) – 1 Pilotvideo. Offen: Account-Name, eigene E-Mail oder Handynummer, Thema. Stimme: Sawyer (02.12.). Details: [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt.2 KI BusinessTikTokZum Hochladen (Geschichte EN)`, Caption + Kommentar in der Projektdatei. Offen: Account-Name, eigene E-Mail oder Handynummer. Marcel macht das „heute oder die Tage“. Stimme kostet ca. 1.000 Credits (Stand 3.683 bis 15.12.). Reserve-Skripte: Caesar, Horatius. Details: [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt."
           },
           {
             "icon": "📈",
@@ -7179,7 +7292,7 @@
           {
             "icon": "🎨",
             "title": "Kunst: Referatsthema klären",
-            "details": "**Marcel hat die Lehrerin gefragt, wartet auf Antwort (18.11.)**. Offen: welches der 24 Werke ([[04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht).md]]), wann, wie lang. Klausur Do 03.12.2026, Stoff = Werkanalyse ([[04 Ressourcen/Schule/Kunst/Kunst - Werkanalyse Vorgehen (AB4, AB5, Kurzguide).md]])."
+            "details": "**Marcel hat die Lehrerin gefragt, wartet auf Antwort (18.11.)**. Offen: welches der 24 Werke ([[04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht).md]]), wann, wie lang. ✅ Klausur Do 03.12.2026 geschrieben (lief laut Marcel gut, Note offen), Stoff war Werkanalyse ([[04 Ressourcen/Schule/Kunst/Kunst - Werkanalyse Vorgehen (AB4, AB5, Kurzguide).md]])."
           },
           {
             "icon": "📊",
@@ -7280,15 +7393,15 @@
       }
     },
     "today": {
-      "capturedAt": "2026-12-02T20:45:57.110Z",
+      "capturedAt": "2026-12-03T20:31:56.214Z",
       "data": {
-        "path": "05 Daily Notes/2026-12-02.md",
+        "path": "05 Daily Notes/2026-12-03.md",
         "exists": true,
-        "content": "# 2026-12-02 (Mi)\n\n## TikTok / Claude in Chrome (00:58–01:22)\n- **Chrome-Test gelaufen.** Claudian bekommt die Chrome-Werkzeuge **nicht** – das Plugin (v2.3.49) hat keinen Schalter dafür. Erweiterung und Kopplung („Browser 1\") sind in Ordnung.\n- **Lösung:** Claude im Terminal mit `--chrome` funktioniert. Claude kann diese Terminal-Session auch **selbst aus Claudian starten** (`claude -p --chrome …`), getestet um 01:19. Regel steht in der CLAUDE.md, Abschnitt „🌐 Browser-Aufgaben aus Claudian\".\n- **Video 17 „Blauring-Krake\" nach ~1 Tag** (über Chrome abgelesen, 01:15 in [[02 Projekte/TikTok KI-Videos.md]] eingetragen): 227 Aufrufe · Ø 28,26 s von 174 s · 6,8 % ganz angeschaut · Bindungskurve identisch mit 01.12. Höchste absolute Wiedergabezeit der fünf Vergleichsvideos, aber niedrigster Anteil der Länge. Zählt als Längentest nur eingeschränkt (174 s statt 90–120 s). Endvergleich Di 15.12.\n- **Kosten:** Läuft über das Abo, kein Extra-Geld. ⚠️ Im Konto ist „Extra Usage\" eingeschaltet – nur wenn das Limit erschöpft ist, kann echtes Geld anfallen. Ausschalten ginge in den claude.ai-Einstellungen (Marcels Entscheidung, keine Pflicht).\n\n## TikTok / Gesamtauswertung aller Videos (01:23–01:30)\n- Marcel will **alle Videos zusammen auswerten** (Bindungskurve, Ø Wiedergabezeit, Zu-Ende-Quote …) und daraus Schlüsse für die nächsten Videos ziehen, auch für das heutige.\n- 🔑 **Kanal heißt jetzt `@what_if_clips_`** (umbenannt von `ai_cartoon_shorts_`, von Marcel bestätigt). Erster Chrome-Lauf hat deshalb abgebrochen.\n- ▶️ **01:28 zweiter Chrome-Lauf gestartet** (Hintergrund, Sonnet, max. 8 $): liest in TikTok Studio für jedes Video die Kennzahlen + Bindungskurve aus. ✅ **01:43 fertig: alle 16 Beiträge ausgelesen** (Kennzahlen + Bindungskurve), gesichert in `Claude Files\\02 KI Business\\TikTok\\Studio-Werte\\2026-12-02 Studio-Werte alle Videos (Rohdaten Chrome).md`. Noch nicht geprüft, nicht ausgewertet. ⚠️ Schlaf Teil 1 (23.11.) fehlt in der Liste – klären.\n- 📅 Heute 17:00 ist ein Upload im Kalender, `Zum Hochladen` ist aber leer (Video 17 lief schon am 01.12.).\n\n## TikTok / Gesamtauswertung geprüft und ausgewertet (13:42–13:47)\n- ✅ Rohdaten geprüft: Aufrufe passen zu Metricool, Werte vom 01.12. identisch, „Bank“ jetzt eindeutig zugeordnet. Ø Wiedergabe liegt immer etwas unter Gesamtzeit ÷ Aufrufe (TikTok rechnet anders, kein Ablesefehler).\n- ✅ **Schlaf Teil 1:** online und öffentlich (Metricool + oEmbed), fehlt aber tatsächlich in der Studio-Beitragsliste. Grund ungeklärt. Werte per Chrome-Nachlauf über Direktlink geholt.\n- 📊 Notiz: [[04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026).md]]. Kernaussagen: Aufrufe hängen an keiner Bindungskennzahl (Testgruppe, kein Video kommt raus) · Für dich ~99 % · Verlust gleichmäßig über Sekunde 0–10, nicht nur die erste · Story-Format besser erst ab 20 s · Länge bis ~100 s kostet keinen Anteil, bringt mehr Wiedergabezeit · 6 Shares in 16 Videos.\n- ✅ Regeln ergänzt (Marcel): A+ Hook bis 10 s · B nächstes Video mit A/B · C bleibt Test · I Weiterleit-Moment (Test) · J Messen 48 h nach jedem Video per Chrome. Drei Stellen angesehen (Rasieren/Eis/Schnee) → bestätigen A+.\n- ❌ Themen: Gondel/Bus/Nachtzug = Horror, Steinfisch-Konzept (Video 18) abgelehnt – „nicht interessant“, keine Tiere mehr. Offene Kandidaten: Klarträume (EN-Belege), Midas (nur 2 Belege), Welt-Szenario.\n- 🔎 Neue Accounts per Chrome-Suche (14:35–14:40): 24 Kandidaten, Follower aller Accounts geholt, 12 mit Treffern in die Startliste (jetzt 30) → `TikTokAusreißer6-12-02 Follower Startliste.md`.\n- Themenklasse „verrückte Tricks“ (Marcel). Ratten von Hanoi abgelehnt → **Video 18 „Kampfjet für Pepsi-Punkte“** (Urteil Leonard v. PepsiCo im Wortlaut geprüft), freigegeben ~15:05 („keine einzige Pepsi“, Marcel nicht ganz überzeugt). ▶️ Produktion 15:03 in eigener Claudian-Session gestartet (`conv-1796220191055-lyg8r17ls`).\n\n## TikTok / Video 18 Pepsi produziert (15:08–15:24)\n- ✅ Fertig in `Zum Hochladen`: Video **119,98 s** (Stimme Lenny, 1 Take, ~153 W/Min) **mit ElevenLabs-Musik (Test)** + Titelbild. Fassung **ohne Musik** liegt in `_Quelldateien\\Pepsi-Kampfjet\\`.\n- 💳 Credits 7.588 → **3.683** (Sprache 2.105, Musik 900, Differenz von 900 ungeklärt). Details: [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „✈️ Video 18“ → „✅ PRODUZIERT“.\n- ⚠️ Beim Anhören prüfen: „Pepsi-Punkten“ (whisper hört „Pumpen“), „tauschst“, „Fehlen dir Punkte“, Musiklautstärke, ob Gesangsfetzen in der Musik sind.\n\n- 🎵 Musik-Test Video 18: Musik nicht hörbar → **ElevenLabs-Musik ab sofort weglassen**, Musik wieder in der App (Marcel, ~15:30). ⚠️ Credits nur noch 3.683 bis 15.12. (900 Abzug ungeklärt).\n\n- 🖼️ Titelbild neu (15:34): Profilraster schneidet auf 3:4 → Texte in den sicheren Bereich gerückt, Regel H ergänzt. 📤 **Video 18 von Marcel hochgeladen** (~15:35). Datei im `Video-Archiv` als „2026-12-02 - Pepsi-Kampfjet (veröffentlicht).mp4“, `Zum Hochladen` leer.\n\n## TikTok / Account @dunkle.chronik3 analysiert (19:48–19:55)\n- 36 Videos, Median 33.000, Bestwert 323.700. Fünf Videos ausgewertet → [[04 Ressourcen/KI & E-Commerce/TikTok - Analyse Account dunkle.chronik3 (02.12.2026).md]]. In der Startliste für `/ausreisser` seit 02.12. (Marcel).\n- 🏰 **Marcel will solche Videos machen** (~19:58): neuer Account sofort, eigener Silhouetten-Stil, 50–60 s, mehr Bauaufwand. Thema offen → [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt.\n- 🎨 **Stilanalyse der Top 3 fertig** (~20:15): [[04 Ressourcen/KI & E-Commerce/TikTok - Stilanalyse dunkle.chronik3 Top 3 (02.12.2026).md]]\n- 📐 **Aufbau und Inhalt des Vorbilds ausgewertet** (20:53–21:04): Ø 55,5 s, Top 3 mit 188–200 W/Min, Szene für Szene → Account-Analyse, letzte zwei Abschnitte. Stimme: Sawyer.\n- 🎬 **Zwei Stilproben gerendert** (~20:35, 0 Credits), Stil gefällt Marcel → [[02 Projekte/TikTok KI-Videos.md]], letzter Abschnitt.\n\n## Abend-Check (20:01)\n| Wasser | Dehnen | Zähne | News EN | News DE | Duschen | 10-Finger | Englisch | Schwimmen | Lesen | Aufstehen | Schlaf |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ? (bis 20:58 nicht) | 08:00 aufgewacht (Soll 06:00) | ca. 6,5 h (Bett ca. 01:30, evtl. später) |\n\nTag schlecht · Plantreue teilweise · Pausen passen so. Verschlafen, wieder zu spät zur Schule. Nur Lesen ist noch offen.\n\n## Note Französisch (20:27)\n- 🇫🇷 Mündliche Klausur: **10 Punkte**, Marcel sehr enttäuscht. Eingetragen in Noten (Daten) und Noten & Leistungsnachweise Q13. Prüfung war am 23.11.\n- Bewertungsbogen ausgewertet: Sprache 13 · Gespräch 8 · Inhalt 9 = 10,4. Größter Verlust Inhalt (−2,4), wieder „zu allgemein“. Rechnung stimmt, ein Punkt mehr in einem Bereich wäre 11 → [[04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen).md|Bewertungsbogen + Analyse]]\n- 📅 2. Halbjahr im Kalender korrigiert: nur Deutsch, Mathe, Sport als Klausur, Rest Kurzarbeit, alles in der Fachstunde. Falsche Daten berichtigt: Ethik 16.03., Bio 24.02., Mathe 08.03. Neu eingetragen: Geschichte 21.12. (Klausur) und 22.02. (Kurzarbeit), Französisch 01.02. (Kurzarbeit). Abi-Doppeleinträge „Klausur: …“ (27.04., 05.05., 07.05.) auf Marcels Ja gelöscht, die Abiturprüfungen sind jetzt rot.\n\n## TikTok / Zwischenstand Video 18 (20:43)\n- 234 Aufrufe nach ~5 h, ab Stunde 3 fast Stillstand. Bindung besser als der Schnitt (3 s 60 %, 10 s 36 %), Ø 36,7 s = Kanalrekord. Details: [[02 Projekte/TikTok KI-Videos.md]], Video 18.\n\n## TikTok Promote geprüft (20:47–20:52)\n- Marcel hat nach bezahlter Reichweite gefragt, danach Erfahrungen recherchiert. Einschätzung Claude: jetzt nicht, frühestens nach dem 15.12. ein 10-€-Test. **Marcel hat nicht entschieden.** Alles in [[02 Projekte/TikTok KI-Videos.md]], Video 18.\n- Kommentar anpinnen: Marcel findet die Funktion nicht.\n\n## Nächster Schritt (bei Rückkehr)\n- 📕 **Am 03.12. nachfragen: Hast du am 02.12. abends noch gelesen (Minuten + Seiten)?** Bis 20:58 nicht. Antwort ins Habit-Log und in die Tabelle oben.\n- 🏛️ **Geschichte-Schulaufgabe Mo 21.12.:** Lernblöcke fehlen (Erinnerungen).\n- 🎨 **Do 03.12., 11:40–13:10: Schulaufgabe Kunst** (Kalender), Stoff Werkanalyse laut Erinnerungen.\n- 🏰 **Geschichts-Videos (englisch, 1 Pilotvideo, Silhouetten ohne Gesicht):** Stil gefällt Marcel. Offen: Thema, Account (Name + E-Mail/Nummer). Stimme: **Sawyer** (Marcel, ~20:53). Danach Konzept → OK → Produktion. Pflichtlektüre: TikTok KI-Videos (letzter Abschnitt), Stilanalyse, Account-Analyse (letzte zwei Abschnitte). Code-Vorlage: `C:/Users/marce/tiktok-remotion/src/Silhouette.tsx`.\n- 📌 **Video 18:** Kommentar „Ehrlich: Hättest du die 700.000 $ riskiert? 1 = ja · 2 = nein ✈️“ ist gepostet. Anpinnen: in der App gedrückt halten, fehlt die Funktion → weglassen. Fremdkommentar von Marcel_muc beantworten, am Abend Kommentare beantworten (Regel B). Steht in den Erinnerungen.\n- 📊 **Fr 04.12., 17:25** (Kalender): Studio-Werte Video 18 per Chrome holen (Regel J), Vergleich mit Kanal-Schnitt 3 s 51 % · 10 s 28 % · Anteil 22 % ([[04 Ressourcen/KI & E-Commerce/TikTok - Gesamtauswertung Studio-Werte Videos 2-17 (02.12.2026).md]]). Erster Test mit Stimme **Lenny** und Themenklasse „verrückte Tricks“.\n- 🎬 **Do 03.12., 17:00 steht ein TikTok-Upload im Kalender, `Zum Hochladen` ist aber leer** (Stand 02.12., 20:56). Entscheiden: Video bauen oder die Instanz löschen.\n- 💳 **Credits nur noch 3.683 bis 15.12.** (~2.100 pro Lenny-Video) → vor dem nächsten Konzept Credit-Engpass entscheiden (Erinnerungen).\n- 🎬 **Nächstes Video:** Regeln A–J + Musik nur in der App + Titelbild im 3:4-Bereich (alles in [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „Regeln aus der Analyse vom 30.11.2026“). Themen per `/ausreisser` (Startliste jetzt 30 Accounts). Marcel will **keine gefährlichen Tiere, keinen Horror**. Offene Trick-Ideen: Eiffelturm verkauft (Lustig 1925), Pudding gegen Flugmeilen.\n- 🔎 „Schlaf Teil 1“ unsichtbar im Profil – in der App prüfen (Erinnerungen).\n- Offene Punkte von gestern: [[05 Daily Notes/2026-12-01.md]] „Nächster Schritt“ (Nachtfahrten-Rechnung, verpasste Schulstunden, Kommentar zu Video 17)."
+        "content": "# Donnerstag, 03.12.2026\n\n## Log\n- 🎨 **Kunst-Schulaufgabe (Werkanalyse)** 11:40–13:10: lief laut Marcel **gut**.\n- 📕 Lesen 02.12. nachgefragt: nicht gelesen → ✗ in Habit-Log und Daily Note 02.12.\n- 🎬 **Video 19:** Marcel will heute ein Video bauen (Upload 17:00 stand im Kalender, `Zum Hochladen` war leer). Vorgaben: **~60 s** (spart Credits, Stand 3.683 bis 15.12.), Upload **heute, sobald fertig**. Thema: **eigene Idee von Marcel** (nicht Pudding/Eiffelturm), noch nicht genannt. ~14:45: Römer-Liste angefragt, das Thema ging aber an den **Geschichts-Piloten** (Caesar und die Piraten), nicht an Video 19.\n\n- ~14:50: Thema Video 19 → Marcel: „nix erstmal“. Video 19 vorerst zurückgestellt, Kalendertermin 17:00 noch nicht angefasst.\n- 🏛️ Faktencheck Caesar/Piraten gestartet (Plutarch, Sueton, Velleius über LacusCurtius).\n\n- ~14:55: Marcel will vor der Freigabe **Vergleichsskripte zu weiteren Themen**. Faktenchecks laufen: Kaiserreich versteigert 193 · Gänse vom Kapitol · Horatius an der Brücke.\n\n- ✅ ~15:15: **Geschichts-Pilot „Empire for Sale“ (Skript A, ohne Sprecher, 61,6 s, 0 Credits) produziert**, liegt in `Zum Hochladen (Geschichte EN)`. Caesar und Horatius bleiben als Reserve-Skripte.\n- 🤝 ~17:00: **Etsy neu angehen, mit Leon als Partner.** Marcel: Er hat kaum was für Etsy gemacht, und eigentlich war Etsy das ursprüngliche Ding, nicht TikTok. Allein schafft er das regelmäßige Hochladen nicht. Leon (18+) soll den Shop pflegen, erst mal ohne Bezahlung, später Gewinnbeteiligung bis 50/50. Geklärt und recherchiert: Etsy Shared access (kein Passwort teilen), eigenes Claude-Konto für Leon, schriftliche Absprache wegen GbR-Risiko, Lizenz-Positivliste. ✅ Gemeinsamer Ordner [[02 Projekte/Ledger Lane - Shop mit Leon/Start hier - Leon.md|Ledger Lane - Shop mit Leon]] angelegt, Absprache als PDF zum Ausdrucken.\n\n- ~15:20: Marcel: Video „passt erstmal“. Er macht den Account fertig und lädt hoch (heute oder die Tage), danach soll Claude die Stimme nachträglich einsprechen.\n- 🗑️ 17:49: Kalender-Instanz „🎬 TikTok-Video hochladen“ 03.12., 17:00 gelöscht (Video 19 fand nicht statt, „nix erstmal“).\n\n- 🖼️ 18:07–19:05: **Profilbild-Entwürfe (3) + Namensvorschläge für den englischen Geschichts-Account** gemacht (Marcel meinte TikTok, nicht Twitter). Details in [[02 Projekte/TikTok KI-Videos.md]], Abschnitt „Profilbild + Namensvorschläge Geschichts-Account EN“. ✅ Bild: Entwurf 2 (Wache mit Speer). Name: Marcel überlegt selbst.\n- 🤝 ~20:10: **Telefonat mit Leon:** Er hat gerade wenig Zeit (eigenes Projekt). Etsy läuft **vorerst ohne ihn**. Seine Frist zum Einsteigen ist **So 13.12.2026**. Eingetragen in Erinnerungen, Absprache und Shop-Stand.\n- 🔎 20:10–20:50: **Etsy-Shop „Manifestable“ analysiert** (124k Sales, 35 Listings, digitale iPad-Planer) → [[04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable.md]]. ⭐ Marcel: **Unser Stil lehnt sich daran an**, eingetragen in Branding und in Entscheidungen.md (03.12.).\n\n## Abend-Check (21:2x)\n| Habit | Stand |\n|---|---|\n| 🕕 Aufstehen (Soll 06:30) / 😴 Schlaf | 07:00 (+30 Min) / 6 h (eingeschlafen 01:00) |\n| 🚰 Wasser | ✅ |\n| 🧘 Dehnen | ❌ |\n| 🦷 Zähne | ✅ |\n| 📰 News EN / DE | ❌ / ❌ |\n| 🚿 Duschen | ⬜ nicht fällig (Do abends) |\n| ⌨️ 10-Finger | ❌ |\n| 🇬🇧 Englisch | ❌ |\n| 📕 Lesen (23:00–23:30) | ⏳ läuft noch, am 04.12. nachfragen |\n| ⚽ Training | ⬜ heute keins |\nRückblick: Tag **gut**, Plantreue **teilweise**, Pausen passen.\n\n## Nächster Schritt (bei Rückkehr)\n- 🤝 Etsy: Leon hat bis **So 13.12.** Zeit, sich zu melden, bis dahin plant Marcel **ohne ihn**. Schwester-Tipps vor dem ersten neuen Upload mit Claude besprechen.\n- 🎨 Etsy-Stil: Shop-Design an Manifestable anlehnen. Entscheidung offen: **Banner und Icon neu bauen** (bisher Tinte-Blau, passt nicht zum warmen Stil)? Danach ein Probe-Titelbild.\n- ⏳ Habit-Log 03.12.: nur Lesen fehlt noch, am 04.12. nachfragen.\n- 🗑️ Info von Marcel (03.12.): Beide Etsy-Listings gelöscht (keine Aufrufe, selbst nicht überzeugt) → Shop hat 0 Listings, Neustart mit Leon. In allen Etsy-Dateien nachgezogen.\n- 🎬 Video 19 (deutscher Account): zurückgestellt, Termin 03.12. gelöscht. Nächster Upload-Termin laut Serie Fr 04.12. – klären, ob ein Video kommt.\n- 📊 Fr 04.12., 17:25: Studio-Werte Video 18 per Chrome (Regel J).\n- 🏛️ Geschichte-Schulaufgabe Mo 21.12.: Lernblöcke fehlen (Erinnerungen).\n- 🏰 Geschichts-Pilot „Empire for Sale“: Marcel legt Account an + lädt hoch → dann **Stimme Sawyer nachträglich einsprechen** (~1.000 Credits). Reserve: Caesar, Horatius.\n- 🌐 **Chrome-Uploads testen:** TikTok beim nächsten Video (als Entwurf), Etsy beim ersten neuen Listing (als Entwurf). Lesezugriff auf Etsy klappt (Marcel in Chrome eingeloggt). Browser immer lautlos.\n\n## Etsy über Chrome (17:52–17:56)\n- Nur-Lesen-Test Shop-Manager MyLedgerLane gestartet → **abgebrochen, Etsy gar nicht erreicht**: Fehler „No group with id“ (wie am 14.11.). Ursache: **Chrome war nicht geöffnet.** Nächster Schritt: Chrome öffnen, Test wiederholen.\n- 17:55 Chrome selbst gestartet, Test wiederholt: **Technik funktioniert jetzt**, Etsy hat nicht geblockt (kein Captcha/403) – aber **Weiterleitung auf Login**, Marcel ist in Chrome nicht bei Etsy eingeloggt. Nächster Schritt: Marcel loggt sich einmal ein, dann Test neu.\n- 18:00 **Etsy-Zugriff funktioniert** (Marcel eingeloggt). Alles lesbar: Dashboard, Statistik, Listings, Nachrichten, Zahlungskonto. Stand: 0 Listings (aktiv/Entwurf/inaktiv), 0 Besuche/Bestellungen in 30 Tagen, Saldo 0,00 €, keine Nachrichten. Neue Regel „Browser immer lautlos“ in CLAUDE.md."
       }
     },
     "vault": {
-      "capturedAt": "2026-12-02T20:45:57.158Z",
+      "capturedAt": "2026-12-03T20:31:56.525Z",
       "data": {
         "files": [
           "00 Kontext/",
@@ -7304,7 +7417,7 @@
       }
     },
     "ausgaben": {
-      "capturedAt": "2026-12-02T20:45:54.000Z",
+      "capturedAt": "2026-12-03T20:31:51.382Z",
       "data": {
         "etsy": {
           "preisTypisch": 4.99,
