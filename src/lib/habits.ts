@@ -178,7 +178,7 @@ export const HABITS: HabitDef[] = [
     tage: [
       "Mo",
       "Mi",
-      "Fr"
+      "Do"
     ],
     numerisch: false
   },
