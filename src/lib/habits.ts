@@ -112,8 +112,8 @@ export const HABITS: HabitDef[] = [
       Mo: 6,
       Di: 6.5,
       Mi: 6,
-      Do: 6.5,
-      Fr: 7,
+      Do: 6,
+      Fr: 7.5,
       Sa: 9,
       So: 9
     }
