@@ -2,7 +2,10 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { CARD, HEADING, iconBadge, ROW } from "@/lib/ui";
-import { abiNote, type NotenStand, type Slot } from "@/lib/noten";
+import { abiNote, punkteFuerNote, type NotenStand, type Slot } from "@/lib/noten";
+
+/** Persönliches Ziel: Abi-Schnitt 1,9 oder besser. */
+const ZIEL_NOTE = 1.9;
 import { NotenWasWaereWenn } from "@/components/NotenWasWaereWenn";
 
 /** Farbskala für Notenpunkte – rot bei wenig, grün bei viel. */
@@ -93,6 +96,11 @@ export function NotenWidget() {
       return neu;
     });
   };
+
+  // ---- Ziel-Markierung im Balken: ab wie vielen Punkten steht 1,9? ----
+  const zielPunkte = data
+    ? punkteFuerNote(ZIEL_NOTE, data.soll.maxGesamt, data.soll.bestehen)
+    : null;
 
   // ---- Abiturrechnung ----
   const abi = useMemo(() => {
@@ -252,6 +260,13 @@ export function NotenWidget() {
                     style={{ left: `${(data.soll.bestehen / data.soll.maxGesamt) * 100}%` }}
                     title={`Bestehensgrenze: unter ${data.soll.bestehen} Punkten gibt es kein Abitur`}
                   />
+                  {zielPunkte !== null && (
+                    <div
+                      className="absolute inset-y-0 w-0.5 bg-emerald-400"
+                      style={{ left: `${(zielPunkte / data.soll.maxGesamt) * 100}%` }}
+                      title={`Ziel: ab ${zielPunkte} Punkten steht ${fmt(ZIEL_NOTE, 1)} oder besser`}
+                    />
+                  )}
                 </div>
                 {/* Legende zum Balken – ohne sie ist er nicht lesbar */}
                 <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-[10px] text-zinc-500">
@@ -268,6 +283,12 @@ export function NotenWidget() {
                     <span className="h-2.5 w-0.5 bg-rose-400" />
                     Bestehensgrenze {data.soll.bestehen} P
                   </span>
+                  {zielPunkte !== null && (
+                    <span className="flex items-center gap-1">
+                      <span className="h-2.5 w-0.5 bg-emerald-400" />
+                      Ziel {fmt(ZIEL_NOTE, 1)}: ab {zielPunkte} P
+                    </span>
+                  )}
                 </div>
                 <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-0.5 text-[11px] text-zinc-500">
                   <span>
