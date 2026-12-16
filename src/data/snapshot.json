@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T15:14:58.297Z",
+  "generatedAt": "2026-12-16T15:15:47.079Z",
   "entries": {
     "fahrschule": {
-      "capturedAt": "2026-12-16T15:14:51.084Z",
+      "capturedAt": "2026-12-16T15:15:44.662Z",
       "data": {
         "budgetGesamt": 2400,
         "preisFahrstunde": 89,
@@ -517,7 +517,7 @@
       }
     },
     "graph": {
-      "capturedAt": "2026-12-16T15:14:57.754Z",
+      "capturedAt": "2026-12-16T15:15:46.736Z",
       "data": {
         "nodes": [
           {
@@ -1773,14 +1773,6 @@
         ],
         "edges": [
           {
-            "source": "00 Kontext/Branding",
-            "target": "04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable"
-          },
-          {
-            "source": "00 Kontext/Branding",
-            "target": "07 Anhänge"
-          },
-          {
             "source": "00 Kontext/Erinnerungen - Archiv",
             "target": "02 Projekte/TikTok KI-Videos"
           },
@@ -2089,6 +2081,66 @@
             "target": "03 Bereiche/Gesundheit/Gesundheit"
           },
           {
+            "source": "00 Kontext/Branding",
+            "target": "04 Ressourcen/KI & E-Commerce/Etsy-Shopanalyse Manifestable"
+          },
+          {
+            "source": "00 Kontext/Branding",
+            "target": "07 Anhänge"
+          },
+          {
+            "source": "00 Kontext/ICP",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "00 Kontext/Kalender-Kategorien",
+            "target": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026"
+          },
+          {
+            "source": "00 Kontext/Kalender-Kategorien",
+            "target": "03 Bereiche/Sport & Fitness/Sport & Fitness"
+          },
+          {
+            "source": "00 Kontext/Kalender-Kategorien",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "02 Projekte/Führerschein"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "04 Ressourcen/Schule/Biologie/Bio-Test 12.10.2026 - Neuronale Informationsverarbeitung (korrigiert)"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "04 Ressourcen/Schule/Noten (Daten)"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Skill-Grundlage Geschichts-Video (13.12.2026)"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Themenliste Geschichte EN (04.12.2026)"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Studio-Auswertung History in Shadows Videos 1-4 (14.12.2026)"
+          },
+          {
+            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
+            "target": "03 Bereiche/Sport & Fitness/Sport & Fitness"
+          },
+          {
             "source": "00 Kontext/Erinnerungen",
             "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
           },
@@ -2199,58 +2251,6 @@
           {
             "source": "00 Kontext/Erinnerungen",
             "target": "05 Daily Notes/2026-11-09"
-          },
-          {
-            "source": "00 Kontext/ICP",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "00 Kontext/Kalender-Kategorien",
-            "target": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026"
-          },
-          {
-            "source": "00 Kontext/Kalender-Kategorien",
-            "target": "03 Bereiche/Sport & Fitness/Sport & Fitness"
-          },
-          {
-            "source": "00 Kontext/Kalender-Kategorien",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "02 Projekte/Führerschein"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "04 Ressourcen/Schule/Biologie/Bio-Test 12.10.2026 - Neuronale Informationsverarbeitung (korrigiert)"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "04 Ressourcen/Schule/Noten (Daten)"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Skill-Grundlage Geschichts-Video (13.12.2026)"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Themenliste Geschichte EN (04.12.2026)"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "04 Ressourcen/KI & E-Commerce/TikTok - Studio-Auswertung History in Shadows Videos 1-4 (14.12.2026)"
-          },
-          {
-            "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
-            "target": "03 Bereiche/Sport & Fitness/Sport & Fitness"
           },
           {
             "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
@@ -2393,42 +2393,6 @@
             "target": "00 Kontext/Erinnerungen"
           },
           {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "01 Inbox/Brain Dump"
-          },
-          {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "02 Projekte/Führerschein - Budget (Daten)"
-          },
-          {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "04 Ressourcen/Schule/Noten (Daten)"
-          },
-          {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "04 Ressourcen/Schule/Einbringung & Abiturberechnung (OSK-Unterlagen)"
-          },
-          {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
-            "target": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)"
-          },
-          {
             "source": "02 Projekte/Etsy - Gesprächsleitfaden Leon",
             "target": "02 Projekte/KI Business (Etsy Shop)"
           },
@@ -2447,6 +2411,10 @@
           {
             "source": "02 Projekte/Führerschein - Budget (Daten)",
             "target": "02 Projekte/Führerschein"
+          },
+          {
+            "source": "02 Projekte/Führerschein - Budget (Daten)",
+            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
           {
             "source": "02 Projekte/Führerschein",
@@ -2505,6 +2473,70 @@
             "target": "04 Ressourcen/KI & E-Commerce/KI-Geld-Videos - Auswertung 27.11.2026"
           },
           {
+            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
+            "target": "01 Inbox/Brain Dump"
+          },
+          {
+            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
+            "target": "04 Ressourcen/Schule/Noten (Daten)"
+          },
+          {
+            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
+            "target": "04 Ressourcen/Schule/Einbringung & Abiturberechnung (OSK-Unterlagen)"
+          },
+          {
+            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
+            "target": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Gliederungs-Revision (25.10.2026)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
+          },
+          {
             "source": "02 Projekte/TikTok KI-Videos",
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Posting-Frequenz und Kanalaufbau (Recherche 15.11.2026)"
           },
@@ -2555,38 +2587,6 @@
           {
             "source": "02 Projekte/TikTok KI-Videos",
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Studio-Auswertung History in Shadows Videos 1-4 (14.12.2026)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 2 fertigschreiben",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Gliederungs-Revision (25.10.2026)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.1 (SCHUFA-Scoring)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.3 (Ausfallwahrscheinlichkeit PD)",
@@ -2751,18 +2751,6 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung",
             "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
-            "target": "05 Daily Notes/2026-11-09"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit",
@@ -3029,6 +3017,14 @@
             "target": "02 Projekte/Abitur"
           },
           {
+            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
+            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
+          },
+          {
+            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
+            "target": "05 Daily Notes/2026-11-09"
+          },
+          {
             "source": "04 Ressourcen/PC & Technik/Obsidian Autostart (Windows)",
             "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
@@ -3095,6 +3091,18 @@
           {
             "source": "04 Ressourcen/Schule/Biologie/Neuronale Informationsverarbeitung",
             "target": "05 Daily Notes/2026-10-11"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
+            "target": "05 Daily Notes/2026-11-09"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Übergabe Abschlussarbeiten (09.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
           },
           {
             "source": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie",
@@ -3217,12 +3225,12 @@
             "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
           },
           {
-            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
-            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
+            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
+            "target": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch"
           },
           {
-            "source": "04 Ressourcen/PC & Technik/Obsidian - Dateiwiederherstellung auslesen und zurückschreiben",
-            "target": "05 Daily Notes/2026-11-09"
+            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
           {
             "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
@@ -3231,10 +3239,6 @@
           {
             "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
             "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
-            "target": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)"
           },
           {
             "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
@@ -3357,6 +3361,22 @@
             "target": "02 Projekte/Abitur"
           },
           {
+            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
             "source": "04 Ressourcen/Schule/Notenschlüssel Oberstufe",
             "target": "05 Daily Notes/2026-09-23"
           },
@@ -3471,10 +3491,6 @@
           {
             "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)",
             "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Französisch/Französisch - Große mündliche Prüfung 23.11.2026 (Bewertungsbogen)",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
           {
             "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft - Prüfschemata als Ablaufketten",
@@ -3979,22 +3995,6 @@
           {
             "source": "05 Daily Notes/2026-10-23",
             "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
           },
           {
             "source": "05 Daily Notes/2026-10-24",
@@ -4777,22 +4777,6 @@
             "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller - Analysen und Sekundärliteratur"
           },
           {
-            "source": "05 Daily Notes/2026-12-06",
-            "target": "04 Ressourcen/Schule/Biologie/Bio Heft 13 (Mitschülerin) - Mitschrift komplett"
-          },
-          {
-            "source": "05 Daily Notes/2026-12-06",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
-          },
-          {
-            "source": "05 Daily Notes/2026-12-06",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil"
-          },
-          {
-            "source": "05 Daily Notes/2026-12-06",
-            "target": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie"
-          },
-          {
             "source": "05 Daily Notes/2026-12-07",
             "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller - Gliederung"
           },
@@ -4937,6 +4921,46 @@
             "target": "02 Projekte/TikTok KI-Videos"
           },
           {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten - Archiv und Kalibrierungs-Log"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log - Archiv Oktober-November 2026"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "00 Kontext/Kalender-Kategorien"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-16",
+            "target": "01 Inbox/Prompt - Vault ausmisten und verschlanken"
+          },
+          {
             "source": "07 Anhänge",
             "target": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen"
           },
@@ -5011,12 +5035,28 @@
           {
             "source": "CLAUDE",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-06",
+            "target": "04 Ressourcen/Schule/Biologie/Bio Heft 13 (Mitschülerin) - Mitschrift komplett"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-06",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-06",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-06",
+            "target": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie"
           }
         ]
       }
     },
     "habits": {
-      "capturedAt": "2026-12-16T15:14:57.830Z",
+      "capturedAt": "2026-12-16T15:15:46.786Z",
       "data": {
         "tage": [
           {
@@ -7066,7 +7106,7 @@
       }
     },
     "noten": {
-      "capturedAt": "2026-12-16T15:14:57.896Z",
+      "capturedAt": "2026-12-16T15:15:46.839Z",
       "data": {
         "halbjahre": [
           {
@@ -7947,7 +7987,7 @@
       }
     },
     "projects": {
-      "capturedAt": "2026-12-16T15:14:57.970Z",
+      "capturedAt": "2026-12-16T15:15:46.942Z",
       "data": {
         "projects": [
           {
@@ -8038,7 +8078,7 @@
       }
     },
     "reminders": {
-      "capturedAt": "2026-12-16T15:14:57.996Z",
+      "capturedAt": "2026-12-16T15:15:46.984Z",
       "data": {
         "heute": [
           {
@@ -8105,8 +8145,8 @@
           },
           {
             "icon": "🏰",
-            "title": "TikTok „History in Shadows“: Video 7 = Großer Brand von London",
-            "details": "(Start mit `/geschichtsvideo`). Videos 4–6 veröffentlicht, Links in [[02 Projekte/TikTok KI-Videos.md]]. **Offen:** (1) Zahlen-Check von Video 4+5 · (2) 🎙️ Hörprobe Betonungs-Experiment (`_Quelldateien/Betonungs-Experiment/Vergleich_Original-A-B_hintereinander.mp3`) · (3) Marcel zeigt 1–2 Beispielvideos zum Muster „größter Fehler seines Lebens“ (Themenliste Abschnitt L), danach Themenwahl schärfen · (4) Marcel: alte Upload-Tabs in Chrome verwerfen, prüfen ob „Crucified“ im Saladin-Video hörbar ist."
+            "title": "TikTok „History in Shadows“: nächstes Video (8) mit `/geschichtsvideo`",
+            "details": "Videos 4–7 veröffentlicht (Video 7 Great Fire of London am 16.12., 13:05), Links in [[02 Projekte/TikTok KI-Videos.md]]. **Offen:** (1) Zahlen-Check von Video 4+5 · (2) 🎙️ Hörprobe Betonungs-Experiment (`_Quelldateien/Betonungs-Experiment/Vergleich_Original-A-B_hintereinander.mp3`) · (3) Marcel zeigt 1–2 Beispielvideos zum Muster „größter Fehler seines Lebens“ (Themenliste Abschnitt L), danach Themenwahl schärfen · (4) Marcel: alte Upload-Tabs in Chrome verwerfen, prüfen ob „Crucified“ im Saladin-Video hörbar ist."
           },
           {
             "icon": "📝",
@@ -8177,15 +8217,15 @@
       }
     },
     "today": {
-      "capturedAt": "2026-12-16T15:14:58.035Z",
+      "capturedAt": "2026-12-16T15:15:47.043Z",
       "data": {
         "path": "05 Daily Notes/2026-12-16.md",
         "exists": true,
-        "content": "# 2026-12-16\n\n## Log\n- 13:05 🎬 **Video 7 „Great Fire of London“ veröffentlicht:** https://www.tiktok.com/@historyinshadows_/video/7719871382766619926 (61 s; nur 3 von 5 Hashtags markiert). Details: [[02 Projekte/TikTok KI-Videos.md]]"
+        "content": "# 2026-12-16\n\n## Log\n- 13:05 🎬 **Video 7 „Great Fire of London“ veröffentlicht:** https://www.tiktok.com/@historyinshadows_/video/7719871382766619926 (61 s; nur 3 von 5 Hashtags markiert). Details: [[02 Projekte/TikTok KI-Videos.md]]\n- 12:17–16:2x 🧹 **Ausmisten Phase 1 (Kontextdateien) fertig** – Sicherungen in `Claude Files/06 Housekeeping/Sicherung Ausmisten 2026-12/`:\n  - [[00 Kontext/Erinnerungen.md]] 55 → 15 KB: alle 38 alten Punkte einzeln mit Marcel geklärt; Erledigtes/Hinfälliges/Langfassungen mit `AUSSORTIERT 16.12.` ins Archiv; Regelkopf als Kurzform, Original in [[00 Kontext/Vault-Regeln - Belege und Hintergrund.md]]. Prüfungsgespräch 21.01.2027 **bestätigt** (auch in [[02 Projekte/W-Seminararbeit/W-Seminararbeit.md]]); ISB-Bewertungsbogen in die Prüfungsgespräch-Datei, Abschnitt 6.\n  - [[03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten.md]] 98 → 7 KB; Rest + Kalibrierungs-Log → [[03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten - Archiv und Kalibrierungs-Log.md]] (neue Log-Einträge dort; `/abend`, `/sessionende` und Hook angepasst).\n  - [[03 Bereiche/Routinen & Gewohnheiten/Habit-Log.md]] 42 → 16 KB; Altlog → [[03 Bereiche/Routinen & Gewohnheiten/Habit-Log - Archiv Oktober-November 2026.md]] (Widget liest nur „Log ab 26.10.\").\n  - `/abend` 9,2 → 5,4 KB (veraltete Soll-Zeiten Do/Fr korrigiert) · `/testanalyse` 9,2 → 5,5 KB · Skill geschichtsvideo 13,5 → 10,2 KB · [[00 Kontext/Kalender-Kategorien.md]] 9,2 → 4,8 KB. Originale: [[00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026.md]].\n  - Snapshot + Push ✅ (tiktok-Route 503, alter Stand bleibt).\n\n## Nächster Schritt (bei Rückkehr)\n- 🧹 Ausmisten **Phase 2** (Vault ordnerweise: 01 Inbox → 02 → 03 → 04 → 06 → 07 Anhänge), danach **Phase 3** (Claude Files 4,7 GB, tiktok-remotion 1,9 GB). Auftrag: [[01 Inbox/Prompt - Vault ausmisten und verschlanken.md]]"
       }
     },
     "vault": {
-      "capturedAt": "2026-12-16T15:14:58.296Z",
+      "capturedAt": "2026-12-16T15:15:47.078Z",
       "data": {
         "files": [
           "00 Kontext/",
@@ -8201,7 +8241,7 @@
       }
     },
     "ausgaben": {
-      "capturedAt": "2026-12-16T15:14:50.944Z",
+      "capturedAt": "2026-12-16T15:15:44.583Z",
       "data": {
         "etsy": {
           "preisTypisch": 4.99,
