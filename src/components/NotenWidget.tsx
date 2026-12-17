@@ -414,11 +414,11 @@ export function NotenWidget() {
                           key={s.id}
                           onClick={() => toggle(s)}
                           title={
-                            s.pflicht
+                            (s.pflicht
                               ? `${s.fach} – Pflichteinbringung, nicht abwählbar`
                               : `${s.fach} – klicken zum ${an ? "Streichen" : "Einbringen"}${
                                   empfohlen ? " · empfohlen: einbringen" : " · empfohlen: streichen"
-                                }`
+                                }`) + (s.hinweis ? `\n${s.hinweis}` : "")
                           }
                           className={`flex items-center gap-1.5 rounded px-1 py-[3px] text-[11px] ${
                             klickbar ? "cursor-pointer hover:bg-white/5" : ""
