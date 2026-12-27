@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T14:39:25.306Z",
+  "generatedAt": "2026-12-27T20:00:22.247Z",
   "entries": {
     "fahrschule": {
-      "capturedAt": "2026-12-22T14:39:10.686Z",
+      "capturedAt": "2026-12-27T20:00:18.006Z",
       "data": {
         "budgetGesamt": 2400,
         "preisFahrstunde": 89,
@@ -555,7 +555,7 @@
       }
     },
     "graph": {
-      "capturedAt": "2026-12-22T14:39:23.963Z",
+      "capturedAt": "2026-12-27T20:00:21.625Z",
       "data": {
         "nodes": [
           {
@@ -1844,6 +1844,26 @@
             "folder": "05 Daily Notes"
           },
           {
+            "id": "05 Daily Notes/2026-12-22",
+            "label": "2026-12-22",
+            "folder": "05 Daily Notes"
+          },
+          {
+            "id": "05 Daily Notes/2026-12-25",
+            "label": "2026-12-25",
+            "folder": "05 Daily Notes"
+          },
+          {
+            "id": "05 Daily Notes/2026-12-26",
+            "label": "2026-12-26",
+            "folder": "05 Daily Notes"
+          },
+          {
+            "id": "05 Daily Notes/2026-12-27",
+            "label": "2026-12-27",
+            "folder": "05 Daily Notes"
+          },
+          {
             "id": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
             "label": "Zweiwochenplan (15.10.-01.11.2026)",
             "folder": "06 Archiv"
@@ -1867,102 +1887,6 @@
           {
             "source": "00 Kontext/Branding",
             "target": "07 Anhänge"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "00 Kontext/Erinnerungen - Archiv"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/PC & Technik/OneDrive - Speicherplatz und Papierkorb"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Ethik/Ethik-Kurzarbeit 17.11.2026 - Naturrecht, Menschenrechte, Radbruch (korrigiert)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "05 Daily Notes/2026-12-09"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Noten (Daten)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Lizenzen & erlaubte Quellen"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Geschichte/Geschichte-Schulaufgabe 21.12. - Erklärtexte zum ganzen Stoff"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/TikTok KI-Videos"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
-          },
-          {
-            "source": "00 Kontext/Erinnerungen",
-            "target": "05 Daily Notes/2026-11-09"
           },
           {
             "source": "00 Kontext/Erinnerungen - Archiv",
@@ -2214,6 +2138,10 @@
           },
           {
             "source": "00 Kontext/Erinnerungen - Archiv",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen - Archiv",
             "target": "04 Ressourcen/PC & Technik/Gmail - Inbox aufräumen (Filter & Label)"
           },
           {
@@ -2269,6 +2197,94 @@
             "target": "03 Bereiche/Gesundheit/Gesundheit"
           },
           {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/PC & Technik/OneDrive - Speicherplatz und Papierkorb"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Ethik/Ethik-Kurzarbeit 17.11.2026 - Naturrecht, Menschenrechte, Radbruch (korrigiert)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "05 Daily Notes/2026-12-09"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Noten (Daten)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Geschichte/Geschichte-Schulaufgabe 21.12. - Erklärtexte zum ganzen Stoff"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/TikTok KI-Videos"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude-Videos - Auswertung 19.11.2026"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
+          },
+          {
+            "source": "00 Kontext/Erinnerungen",
+            "target": "05 Daily Notes/2026-11-09"
+          },
+          {
             "source": "00 Kontext/ICP",
             "target": "02 Projekte/KI Business (Etsy Shop)"
           },
@@ -2319,50 +2335,6 @@
           {
             "source": "00 Kontext/Kurzbefehle - Langfassungen vor Straffung 16.12.2026",
             "target": "03 Bereiche/Sport & Fitness/Sport & Fitness"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "05 Daily Notes/2026-10-17"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude Modelle und Denkstufen"
-          },
-          {
-            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
-            "target": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen"
           },
           {
             "source": "00 Kontext/Vault-Regeln - Belege und Hintergrund",
@@ -2429,28 +2401,48 @@
             "target": "02 Projekte/TikTok KI-Videos"
           },
           {
-            "source": "02 Projekte/Abitur",
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
           {
-            "source": "02 Projekte/Abitur",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen"
           },
           {
-            "source": "02 Projekte/Abitur",
-            "target": "05 Daily Notes/2026-10-11"
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral"
           },
           {
-            "source": "02 Projekte/Abitur",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller"
           },
           {
-            "source": "02 Projekte/Abitur",
-            "target": "04 Ressourcen/Schule/Einbringung & Abiturberechnung (OSK-Unterlagen)"
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "05 Daily Notes/2026-10-17"
           },
           {
-            "source": "02 Projekte/Abitur",
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
             "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)"
+          },
+          {
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude Modelle und Denkstufen"
+          },
+          {
+            "source": "00 Kontext/Vault-Durchsicht 2026-10-17",
+            "target": "04 Ressourcen/KI & E-Commerce/Wirtschaft vor acht - ARD-Mediathek auslesen"
           },
           {
             "source": "02 Projekte/Digitaler Schreibtisch (Dashboard)",
@@ -2563,6 +2555,30 @@
           {
             "source": "02 Projekte/KI Business (Etsy Shop)",
             "target": "04 Ressourcen/KI & E-Commerce/KI-Geld-Videos - Auswertung 27.11.2026"
+          },
+          {
+            "source": "02 Projekte/Abitur",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "02 Projekte/Abitur",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "02 Projekte/Abitur",
+            "target": "05 Daily Notes/2026-10-11"
+          },
+          {
+            "source": "02 Projekte/Abitur",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "02 Projekte/Abitur",
+            "target": "04 Ressourcen/Schule/Einbringung & Abiturberechnung (OSK-Unterlagen)"
+          },
+          {
+            "source": "02 Projekte/Abitur",
+            "target": "00 Kontext/Erinnerungen"
           },
           {
             "source": "02 Projekte/TikTok KI-Videos - Archiv What-If-Account (Nov-Dez 2026)",
@@ -2697,6 +2713,18 @@
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 1 (Einleitung)"
           },
           {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Block 1 Sinnfehler A1-A28 (Bausteine)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
+          },
+          {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
           },
@@ -2719,30 +2747,6 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Befundliste (Durchsicht 06.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 4.2 (Fehlerhafte Wahrscheinlichkeitsmodelle)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Block 1 Sinnfehler A1-A28 (Bausteine)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fehlerliste (Schlussdurchgang 08.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch",
@@ -2779,6 +2783,18 @@
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Nutzungstabelle (Anhang)",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Überarbeitungsblock 3.3 bis 3.6 (07.11.2026)"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Fragen an die Lehrkraft",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - KI-Dokumentation, Schlusserklärung & Prüfungsgespräch"
           },
           {
             "source": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Lesefassung 2.2 C+D und 3.1 (zum Mitlesen)",
@@ -3015,6 +3031,14 @@
           {
             "source": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "03 Bereiche/Sport & Fitness/Sport & Fitness",
+            "target": "05 Daily Notes/2026-09-15"
+          },
+          {
+            "source": "03 Bereiche/Sport & Fitness/Sport & Fitness",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
           {
             "source": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren",
@@ -3293,28 +3317,280 @@
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
           {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft - Prüfschemata als Ablaufketten",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff"
+            "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
+            "target": "00 Kontext/Erinnerungen"
           },
           {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
+            "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Geschichte/Geschichte-Schulaufgabe 21.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Geschichte/Buch S. 58-91 - USA, Russland und China (Kapitel 2)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
+            "target": "05 Daily Notes/2026-09-22"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
+            "target": "05 Daily Notes/2026-09-23"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Kunst/Kunst - Werkanalyse Vorgehen (AB4, AB5, Kurzguide)",
+            "target": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
+            "target": "05 Daily Notes/2026-09-24"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
+            "target": "05 Daily Notes/2026-09-25"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
+            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
+            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend",
+            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend",
+            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)",
+            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
+            "target": "04 Ressourcen/Schule/Mathe/Prüfungsprofil Mathe"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
+            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
+            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Mathe/Prüfungsprofil Mathe",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
+            "target": "04 Ressourcen/Schule/Deutsch/Mario und der Zauberer - Lektüretest-Fragen"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
+            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
+            "target": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
+            "target": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten (Daten)",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten (Daten)",
+            "target": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Noten (Daten)",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Notenschlüssel Oberstufe",
+            "target": "05 Daily Notes/2026-09-23"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)",
+            "target": "04 Ressourcen/Schule/Sport/Biomechanik - Prinzip der Anfangskraft"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)",
+            "target": "05 Daily Notes/2026-11-25"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Grundlagen der Biomechanik (Band 3, S. 12-32)",
+            "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse - Kurzfassung",
+            "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)",
+            "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
+            "target": "04 Ressourcen/Schule/Sport/Sport-Kurzarbeit 26.11.2026 - Bewegungsanalyse oberes Zuspiel (korrigiert)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
+            "target": "04 Ressourcen/Schule/Sport/Grundlagen der Biomechanik (Band 3, S. 12-32)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
+            "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
+            "target": "04 Ressourcen/Schule/Sport/Koordinative Fähigkeiten, Technik und Techniktraining (Band 2, S. 180-205)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
+            "target": "04 Ressourcen/Schule/Sport/Ernährung (Band 3, S. 115-152)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Kurzarbeit 26.11.2026 - Bewegungsanalyse oberes Zuspiel (korrigiert)",
+            "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Kurzarbeit 26.11.2026 - Bewegungsanalyse oberes Zuspiel (korrigiert)",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Sport/Grundlagen der Biomechanik (Band 3, S. 12-32)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Sport/Koordinative Fähigkeiten, Technik und Techniktraining (Band 2, S. 180-205)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Sport/Ernährung (Band 3, S. 115-152)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Letzte Zusammenfassung am Vorabend",
+            "target": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Letzte Zusammenfassung am Vorabend",
+            "target": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Schlagwörter zum Auswendiglernen"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Schlagwörter zum Auswendiglernen",
+            "target": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
+            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
             "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
           },
           {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil",
             "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
           },
           {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil",
             "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
           },
           {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)",
             "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft - Prüfschemata als Ablaufketten",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff"
           },
           {
             "source": "05 Daily Notes/2026-09-14",
@@ -3331,10 +3607,6 @@
           {
             "source": "05 Daily Notes/2026-09-15",
             "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-15",
-            "target": "03 Bereiche/Sport & Fitness/Sport & Fitness"
           },
           {
             "source": "05 Daily Notes/2026-09-15",
@@ -3381,6 +3653,26 @@
             "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
           },
           {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
+          },
+          {
+            "source": "04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff",
+            "target": "02 Projekte/Abitur"
+          },
+          {
             "source": "05 Daily Notes/2026-09-21",
             "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
           },
@@ -3390,19 +3682,7 @@
           },
           {
             "source": "05 Daily Notes/2026-09-22",
-            "target": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-22",
             "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-23",
-            "target": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-23",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
           },
           {
             "source": "05 Daily Notes/2026-09-24",
@@ -3419,18 +3699,6 @@
           {
             "source": "05 Daily Notes/2026-09-25",
             "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "02 Projekte/KI Business (Etsy Shop)"
-          },
-          {
-            "source": "05 Daily Notes/2026-09-29",
-            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
           },
           {
             "source": "05 Daily Notes/2026-10-05",
@@ -3455,6 +3723,18 @@
           {
             "source": "05 Daily Notes/2026-10-05",
             "target": "04 Ressourcen/KI & E-Commerce/Etsy Shop Launch - Strategie & Realitätscheck"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
+          },
+          {
+            "source": "05 Daily Notes/2026-09-29",
+            "target": "04 Ressourcen/KI & E-Commerce/Claude & Vault Workflow optimieren"
           },
           {
             "source": "05 Daily Notes/2026-10-06",
@@ -3673,36 +3953,40 @@
             "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
           },
           {
+            "source": "05 Daily Notes/2026-10-17",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-17",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-17",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-17",
+            "target": "02 Projekte/Führerschein"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-17",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-17",
+            "target": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-17",
+            "target": "05 Daily Notes/2026-10-18"
+          },
+          {
             "source": "05 Daily Notes/2026-10-18",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
-            "source": "05 Daily Notes/2026-10-19",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-19",
-            "target": "03 Bereiche/Finanzen/Housekeeping-Rechnungen (Airbnb)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-19",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-19",
-            "target": "05 Daily Notes/2026-10-20"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-19",
-            "target": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-19",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-19",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+            "source": "05 Daily Notes/2026-10-20",
+            "target": "05 Daily Notes/2026-10-19"
           },
           {
             "source": "05 Daily Notes/2026-10-20",
@@ -3813,262 +4097,6 @@
             "target": "00 Kontext/Erinnerungen"
           },
           {
-            "source": "04 Ressourcen/Schule/Geschichte/Geschichte-Schulaufgabe 21.12. - Erklärtexte zum ganzen Stoff",
-            "target": "04 Ressourcen/Schule/Geschichte/Buch S. 58-91 - USA, Russland und China (Kapitel 2)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Informatik/Laufzeit von Algorithmen",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)",
-            "target": "04 Ressourcen/Schule/Kunst/Kunst - Werkanalyse Vorgehen (AB4, AB5, Kurzguide)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Kunst/Kunst - Referatsthemen 13 Körper (Übersicht)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
-            "target": "05 Daily Notes/2026-09-24"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
-            "target": "05 Daily Notes/2026-09-25"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Flächeninhalt und bestimmtes Integral",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
-            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend",
-            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend",
-            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Stoff (Buchfotos)",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
-            "target": "04 Ressourcen/Schule/Mathe/Prüfungsprofil Mathe"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
-            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Mathe/Prüfungsprofil Mathe",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
-            "target": "04 Ressourcen/Schule/Deutsch/Mario und der Zauberer - Lektüretest-Fragen"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
-            "target": "04 Ressourcen/Schule/Mathe/Kurzarbeit 20.11.2026 - Stoff (Buchfotos)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
-            "target": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
-            "target": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten (Daten)",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten (Daten)",
-            "target": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Noten (Daten)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Notenbogen Q12 (Halbjahresleistungen 12-1 und 12-2)",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)",
-            "target": "04 Ressourcen/Schule/Sport/Biomechanik - Prinzip der Anfangskraft"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)",
-            "target": "05 Daily Notes/2026-11-25"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Grundlagen der Biomechanik (Band 3, S. 12-32)",
-            "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)",
-            "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse - Kurzfassung",
-            "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
-            "target": "04 Ressourcen/Schule/Sport/Sport-Kurzarbeit 26.11.2026 - Bewegungsanalyse oberes Zuspiel (korrigiert)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
-            "target": "04 Ressourcen/Schule/Sport/Grundlagen der Biomechanik (Band 3, S. 12-32)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
-            "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
-            "target": "04 Ressourcen/Schule/Sport/Koordinative Fähigkeiten, Technik und Techniktraining (Band 2, S. 180-205)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport",
-            "target": "04 Ressourcen/Schule/Sport/Ernährung (Band 3, S. 115-152)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Kurzarbeit 26.11.2026 - Bewegungsanalyse oberes Zuspiel (korrigiert)",
-            "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Kurzarbeit 26.11.2026 - Bewegungsanalyse oberes Zuspiel (korrigiert)",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
-            "target": "04 Ressourcen/Schule/Sport/Grundlagen der Biomechanik (Band 3, S. 12-32)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
-            "target": "04 Ressourcen/Schule/Sport/Bewegungsanalyse, Bewegungsmerkmale und biomechanische Prinzipien (Band 3, S. 33-62)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
-            "target": "04 Ressourcen/Schule/Sport/Koordinative Fähigkeiten, Technik und Techniktraining (Band 2, S. 180-205)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
-            "target": "04 Ressourcen/Schule/Sport/Ernährung (Band 3, S. 115-152)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff",
-            "target": "04 Ressourcen/Schule/Sport/Prüfungsprofil Sport"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Letzte Zusammenfassung am Vorabend",
-            "target": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Letzte Zusammenfassung am Vorabend",
-            "target": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Schlagwörter zum Auswendiglernen"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Schlagwörter zum Auswendiglernen",
-            "target": "04 Ressourcen/Schule/Sport/Sport-Schulaufgabe 17.12. - Erklärtexte zum ganzen Stoff"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
-            "target": "04 Ressourcen/Schule/Notenschlüssel Oberstufe"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "03 Bereiche/Sport & Fitness/Sport & Fitness",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
             "source": "05 Daily Notes/2026-10-25",
             "target": "05 Daily Notes/2026-10-24"
           },
@@ -4153,6 +4181,74 @@
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
+            "source": "05 Daily Notes/2026-10-19",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-19",
+            "target": "03 Bereiche/Finanzen/Housekeeping-Rechnungen (Airbnb)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-19",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-19",
+            "target": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-19",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Quellen & Recherche"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-19",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-29",
+            "target": "CLAUDE"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-29",
+            "target": "02 Projekte/Führerschein"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-29",
+            "target": "02 Projekte/Führerschein - Budget (Daten)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-29",
+            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-29",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.2 (Bedingte Wahrscheinlichkeit)"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-29",
+            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-29",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-10-29",
+            "target": "03 Bereiche/Sport & Fitness/Skischuhe - Passform und Größe"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-01",
+            "target": "05 Daily Notes/2026-10-31"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-01",
+            "target": "00 Kontext/Erinnerungen - Archiv"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-02",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
             "source": "05 Daily Notes/2026-10-28",
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
@@ -4195,78 +4291,6 @@
           {
             "source": "05 Daily Notes/2026-10-28",
             "target": "04 Ressourcen/Schule/Wirtschaft/Prüfungsprofil Wirtschaft und Recht"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-29",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-29",
-            "target": "02 Projekte/Führerschein"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-29",
-            "target": "02 Projekte/Führerschein - Budget (Daten)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-29",
-            "target": "02 Projekte/Digitaler Schreibtisch (Dashboard)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-29",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Arbeitsblatt Kapitel 3.2 (Bedingte Wahrscheinlichkeit)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-29",
-            "target": "00 Kontext/Vault-Regeln - Belege und Hintergrund"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-29",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-29",
-            "target": "03 Bereiche/Sport & Fitness/Skischuhe - Passform und Größe"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-31",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-31",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-31",
-            "target": "05 Daily Notes/2026-10-30"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-31",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-31",
-            "target": "CLAUDE"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-31",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-31",
-            "target": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-01",
-            "target": "05 Daily Notes/2026-10-31"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-01",
-            "target": "00 Kontext/Erinnerungen - Archiv"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-02",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
             "source": "05 Daily Notes/2026-11-03",
@@ -4525,6 +4549,42 @@
             "target": "03 Bereiche/Finanzen/Ausgaben KI & Tools (Daten)"
           },
           {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "00 Kontext/Erinnerungen - Archiv"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "04 Ressourcen/KI & E-Commerce/Shorts, Reels, Snapchat - Monetarisierung (Recherche 16.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "04 Ressourcen/Schule/Noten (Daten)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "02 Projekte/TikTok KI-Videos"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "04 Ressourcen/Schule/Sport/Biomechanik - Prinzip der Anfangskraft"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "04 Ressourcen/Schule/Ethik/Ethik - Was ist Recht (Lernzettel Ex 17.11.2026)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-16",
+            "target": "02 Projekte/Führerschein"
+          },
+          {
             "source": "05 Daily Notes/2026-11-17",
             "target": "02 Projekte/TikTok KI-Videos"
           },
@@ -4641,42 +4701,6 @@
             "target": "04 Ressourcen/Schule/Sport/Lernzettel Bewegungsanalyse (LE 2-4)"
           },
           {
-            "source": "05 Daily Notes/2026-10-17",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-17",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-17",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-17",
-            "target": "02 Projekte/Führerschein"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-17",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-17",
-            "target": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)"
-          },
-          {
-            "source": "05 Daily Notes/2026-10-17",
-            "target": "05 Daily Notes/2026-10-18"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
-            "target": "00 Kontext/Erinnerungen"
-          },
-          {
-            "source": "04 Ressourcen/Schule/Französisch/Prüfungsprofil Französisch",
-            "target": "04 Ressourcen/Schule/Französisch/Französisch - Bildbeschreibung & Karikaturanalyse (Vokabeln)"
-          },
-          {
             "source": "05 Daily Notes/2026-11-26",
             "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
           },
@@ -4715,18 +4739,6 @@
           {
             "source": "05 Daily Notes/2026-11-28",
             "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Aufgabenliste aus dem Unterricht"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-29",
-            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-29",
-            "target": "04 Ressourcen/Schule/Mathe/Prüfungsprofil Mathe"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-29",
-            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend"
           },
           {
             "source": "05 Daily Notes/2026-11-30",
@@ -4805,24 +4817,20 @@
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Themenliste Geschichte EN (04.12.2026)"
           },
           {
+            "source": "05 Daily Notes/2026-11-29",
+            "target": "04 Ressourcen/Schule/Mathe/Mathe-Kurzarbeit 20.11.2026 - Integrale, Rotation, Dichte (korrigiert)"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-29",
+            "target": "04 Ressourcen/Schule/Mathe/Prüfungsprofil Mathe"
+          },
+          {
+            "source": "05 Daily Notes/2026-11-29",
+            "target": "04 Ressourcen/Schule/Mathe/Klausur 30.11.2026 - Komplett-Durchlauf am Vorabend"
+          },
+          {
             "source": "05 Daily Notes/2026-12-05",
             "target": "04 Ressourcen/Schule/Deutsch/Referat Q13 - Herta Müller - Analysen und Sekundärliteratur"
-          },
-          {
-            "source": "05 Daily Notes/2026-12-06",
-            "target": "04 Ressourcen/Schule/Biologie/Bio Heft 13 (Mitschülerin) - Mitschrift komplett"
-          },
-          {
-            "source": "05 Daily Notes/2026-12-06",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
-          },
-          {
-            "source": "05 Daily Notes/2026-12-06",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil"
-          },
-          {
-            "source": "05 Daily Notes/2026-12-06",
-            "target": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie"
           },
           {
             "source": "05 Daily Notes/2026-12-07",
@@ -4887,6 +4895,22 @@
           {
             "source": "05 Daily Notes/2026-12-11",
             "target": "04 Ressourcen/Schule/Sport/Ernährung (Band 3, S. 115-152)"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-06",
+            "target": "04 Ressourcen/Schule/Biologie/Bio Heft 13 (Mitschülerin) - Mitschrift komplett"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-06",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79)"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-06",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-06",
+            "target": "04 Ressourcen/Schule/Biologie/Prüfungsprofil Biologie"
           },
           {
             "source": "05 Daily Notes/2026-12-12",
@@ -5045,32 +5069,32 @@
             "target": "04 Ressourcen/KI & E-Commerce/TikTok - Referenzvideo beckett_cj, 200-View-Jail (20.12.2026)"
           },
           {
-            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
+            "source": "05 Daily Notes/2026-12-25",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Entscheidungen"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-25",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Shop-Stand"
+          },
+          {
+            "source": "05 Daily Notes/2026-12-25",
             "target": "00 Kontext/Erinnerungen"
           },
           {
-            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+            "source": "05 Daily Notes/2026-12-25",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
           },
           {
-            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "05 Daily Notes/2026-10-25"
+            "source": "05 Daily Notes/2026-12-26",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Lizenzen & erlaubte Quellen"
           },
           {
-            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
+            "source": "05 Daily Notes/2026-12-26",
+            "target": "02 Projekte/KI Business (Etsy Shop)"
           },
           {
-            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
-          },
-          {
-            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "02 Projekte/Abitur"
-          },
-          {
-            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
-            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
+            "source": "05 Daily Notes/2026-12-27",
+            "target": "02 Projekte/Ledger Lane - Shop mit Leon/Entscheidungen"
           },
           {
             "source": "07 Anhänge",
@@ -5149,114 +5173,68 @@
             "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
           {
-            "source": "05 Daily Notes/2026-11-16",
-            "target": "00 Kontext/Erinnerungen - Archiv"
-          },
-          {
-            "source": "05 Daily Notes/2026-11-16",
+            "source": "05 Daily Notes/2026-10-31",
             "target": "03 Bereiche/Routinen & Gewohnheiten/Habit-Log"
           },
           {
-            "source": "05 Daily Notes/2026-11-16",
-            "target": "04 Ressourcen/KI & E-Commerce/Shorts, Reels, Snapchat - Monetarisierung (Recherche 16.11.2026)"
+            "source": "05 Daily Notes/2026-10-31",
+            "target": "00 Kontext/Erinnerungen"
           },
           {
-            "source": "05 Daily Notes/2026-11-16",
-            "target": "04 Ressourcen/Schule/Noten & Leistungsnachweise Q13"
+            "source": "05 Daily Notes/2026-10-31",
+            "target": "05 Daily Notes/2026-10-30"
           },
           {
-            "source": "05 Daily Notes/2026-11-16",
-            "target": "04 Ressourcen/Schule/Noten (Daten)"
+            "source": "05 Daily Notes/2026-10-31",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
           },
           {
-            "source": "05 Daily Notes/2026-11-16",
-            "target": "02 Projekte/TikTok KI-Videos"
+            "source": "05 Daily Notes/2026-10-31",
+            "target": "CLAUDE"
           },
           {
-            "source": "05 Daily Notes/2026-11-16",
-            "target": "04 Ressourcen/Schule/Sport/Biomechanik - Prinzip der Anfangskraft"
+            "source": "05 Daily Notes/2026-10-31",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit"
           },
           {
-            "source": "05 Daily Notes/2026-11-16",
-            "target": "04 Ressourcen/Schule/Ethik/Ethik - Was ist Recht (Lernzettel Ex 17.11.2026)"
+            "source": "05 Daily Notes/2026-10-31",
+            "target": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)"
           },
           {
-            "source": "05 Daily Notes/2026-11-16",
-            "target": "02 Projekte/Führerschein"
+            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "00 Kontext/Erinnerungen"
+          },
+          {
+            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "03 Bereiche/Routinen & Gewohnheiten/Routinen & Gewohnheiten"
+          },
+          {
+            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "05 Daily Notes/2026-10-25"
+          },
+          {
+            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Bauplan (Gliederung im Detail)"
+          },
+          {
+            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "02 Projekte/W-Seminararbeit/W-Seminararbeit - Schreibanleitung"
+          },
+          {
+            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "02 Projekte/Abitur"
+          },
+          {
+            "source": "06 Archiv/Zweiwochenplan (15.10.-01.11.2026)",
+            "target": "04 Ressourcen/Schule/Wirtschaft/Recht - Leistungsstörungen beim Kauf (S. 54-64)"
           }
         ]
       }
     },
     "habits": {
-      "capturedAt": "2026-12-22T14:39:24.251Z",
+      "capturedAt": "2026-12-27T20:00:21.805Z",
       "data": {
         "tage": [
-          {
-            "datum": "2026-12-07",
-            "wochentag": "Mo",
-            "werte": {
-              "auf": {
-                "status": "fehlt",
-                "roh": "06:30 (Soll 06:00, +30 Min)",
-                "zahl": 6.5
-              },
-              "schlaf": {
-                "status": "fehlt",
-                "roh": "4 (eingeschlafen erst ca. 02:30, Einschlafprobleme)",
-                "zahl": 4
-              },
-              "wasser": {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              "dehnen": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "zaehne": {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              "news": {
-                "status": "ok",
-                "roh": "✓ (EN und DE)",
-                "zahl": null
-              },
-              "duschen": {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              "zehnfinger": {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              "englisch": {
-                "status": "fehlt",
-                "roh": "✗",
-                "zahl": null
-              },
-              "lesen": {
-                "status": "fehlt",
-                "roh": "✗ (am 08.12. nachgefragt: nichts gelesen)",
-                "zahl": null
-              },
-              "schwimmen": {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
-              "training": {
-                "status": "nichtFaellig",
-                "roh": "– (Winterpause bis Feb.)",
-                "zahl": null
-              }
-            }
-          },
           {
             "datum": "2026-12-08",
             "wochentag": "Di",
@@ -6114,6 +6092,72 @@
                 "zahl": null
               }
             }
+          },
+          {
+            "datum": "2026-12-27",
+            "wochentag": "So",
+            "werte": {
+              "auf": {
+                "status": "fehlt",
+                "roh": "12:00 (Soll 09:00, ca. 3 h zu spät)",
+                "zahl": 12
+              },
+              "schlaf": {
+                "status": "ok",
+                "roh": "8 (eingeschlafen ca. 04:00)",
+                "zahl": 8
+              },
+              "wasser": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "dehnen": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "zaehne": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "news": {
+                "status": "fehlt",
+                "roh": "✗ (EN und DE nicht)",
+                "zahl": null
+              },
+              "duschen": {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
+              },
+              "zehnfinger": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "englisch": {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
+              },
+              "lesen": {
+                "status": "ok",
+                "roh": "offen (Abfrage morgen)",
+                "zahl": null
+              },
+              "schwimmen": {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
+              },
+              "training": {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
+              }
+            }
           }
         ],
         "habits": [
@@ -6138,11 +6182,6 @@
               }
             },
             "verlauf": [
-              {
-                "status": "fehlt",
-                "roh": "06:30 (Soll 06:00, +30 Min)",
-                "zahl": 6.5
-              },
               {
                 "status": "ok",
                 "roh": "06:30 (Soll 06:30, eingehalten)",
@@ -6207,14 +6246,19 @@
                 "status": "fehlt",
                 "roh": "10:00 (Soll 09:00, ca. 1 h zu spät)",
                 "zahl": 10
+              },
+              {
+                "status": "fehlt",
+                "roh": "12:00 (Soll 09:00, ca. 3 h zu spät)",
+                "zahl": 12
               }
             ],
             "erledigt": 4,
             "faellig": 14,
             "quote": 0.2857142857142857,
             "streak": 0,
-            "ausfallStreak": 1,
-            "schnitt": 7.494047619047619,
+            "ausfallStreak": 2,
+            "schnitt": 7.886904761904762,
             "trend": "schlechter"
           },
           {
@@ -6229,11 +6273,6 @@
               "numerisch": true
             },
             "verlauf": [
-              {
-                "status": "fehlt",
-                "roh": "4 (eingeschlafen erst ca. 02:30, Einschlafprobleme)",
-                "zahl": 4
-              },
               {
                 "status": "ok",
                 "roh": "8 (22:30–06:30)",
@@ -6298,14 +6337,19 @@
                 "status": "ok",
                 "roh": "9 (Bett ca. 01:00)",
                 "zahl": 9
+              },
+              {
+                "status": "ok",
+                "roh": "8 (eingeschlafen ca. 04:00)",
+                "zahl": 8
               }
             ],
-            "erledigt": 7,
+            "erledigt": 8,
             "faellig": 14,
-            "quote": 0.5,
-            "streak": 1,
+            "quote": 0.5714285714285714,
+            "streak": 2,
             "ausfallStreak": 0,
-            "schnitt": 6.921428571428571,
+            "schnitt": 7.207142857142856,
             "trend": "besser"
           },
           {
@@ -6320,11 +6364,6 @@
               "numerisch": false
             },
             "verlauf": [
-              {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
               {
                 "status": "ok",
                 "roh": "✓",
@@ -6389,13 +6428,18 @@
                 "status": "ok",
                 "roh": "✓",
                 "zahl": null
+              },
+              {
+                "status": "fehlt",
+                "roh": "✗",
+                "zahl": null
               }
             ],
-            "erledigt": 13,
+            "erledigt": 12,
             "faellig": 14,
-            "quote": 0.9285714285714286,
-            "streak": 7,
-            "ausfallStreak": 0,
+            "quote": 0.8571428571428571,
+            "streak": 0,
+            "ausfallStreak": 1,
             "schnitt": null,
             "trend": "gleich"
           },
@@ -6518,11 +6562,6 @@
                 "zahl": null
               },
               {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              {
                 "status": "fehlt",
                 "roh": "✗",
                 "zahl": null
@@ -6565,6 +6604,11 @@
               {
                 "status": "ok",
                 "roh": "✓",
+                "zahl": null
+              },
+              {
+                "status": "fehlt",
+                "roh": "✗",
                 "zahl": null
               },
               {
@@ -6573,11 +6617,11 @@
                 "zahl": null
               }
             ],
-            "erledigt": 8,
+            "erledigt": 7,
             "faellig": 14,
-            "quote": 0.5714285714285714,
+            "quote": 0.5,
             "streak": 0,
-            "ausfallStreak": 1,
+            "ausfallStreak": 2,
             "schnitt": null,
             "trend": "gleich"
           },
@@ -6593,11 +6637,6 @@
               "numerisch": false
             },
             "verlauf": [
-              {
-                "status": "ok",
-                "roh": "✓ (EN und DE)",
-                "zahl": null
-              },
               {
                 "status": "ok",
                 "roh": "✓ (EN und DE)",
@@ -6662,15 +6701,20 @@
                 "status": "fehlt",
                 "roh": "✗ (EN und DE nicht)",
                 "zahl": null
+              },
+              {
+                "status": "fehlt",
+                "roh": "✗ (EN und DE nicht)",
+                "zahl": null
               }
             ],
-            "erledigt": 2,
+            "erledigt": 1,
             "faellig": 14,
-            "quote": 0.14285714285714285,
+            "quote": 0.07142857142857142,
             "streak": 0,
-            "ausfallStreak": 12,
+            "ausfallStreak": 13,
             "schnitt": null,
-            "trend": "schlechter"
+            "trend": "gleich"
           },
           {
             "def": {
@@ -6689,11 +6733,6 @@
             },
             "verlauf": [
               {
-                "status": "ok",
-                "roh": "✓",
-                "zahl": null
-              },
-              {
                 "status": "nichtFaellig",
                 "roh": "–",
                 "zahl": null
@@ -6741,6 +6780,11 @@
               {
                 "status": "fehlt",
                 "roh": "✗",
+                "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "–",
                 "zahl": null
               },
               {
@@ -6759,13 +6803,13 @@
                 "zahl": null
               }
             ],
-            "erledigt": 1,
-            "faellig": 6,
-            "quote": 0.16666666666666666,
+            "erledigt": 0,
+            "faellig": 5,
+            "quote": 0,
             "streak": 0,
             "ausfallStreak": 5,
             "schnitt": null,
-            "trend": "schlechter"
+            "trend": "gleich"
           },
           {
             "def": {
@@ -6781,8 +6825,8 @@
             },
             "verlauf": [
               {
-                "status": "ok",
-                "roh": "✓",
+                "status": "fehlt",
+                "roh": "✗",
                 "zahl": null
               },
               {
@@ -6851,11 +6895,11 @@
                 "zahl": null
               }
             ],
-            "erledigt": 1,
+            "erledigt": 0,
             "faellig": 14,
-            "quote": 0.07142857142857142,
+            "quote": 0,
             "streak": 0,
-            "ausfallStreak": 13,
+            "ausfallStreak": 14,
             "schnitt": null,
             "trend": "gleich"
           },
@@ -6966,11 +7010,6 @@
             "verlauf": [
               {
                 "status": "fehlt",
-                "roh": "✗ (am 08.12. nachgefragt: nichts gelesen)",
-                "zahl": null
-              },
-              {
-                "status": "fehlt",
                 "roh": "✗ (Champions-League-Abend)",
                 "zahl": null
               },
@@ -7033,12 +7072,17 @@
                 "status": "ok",
                 "roh": "offen (Abfrage morgen)",
                 "zahl": null
+              },
+              {
+                "status": "ok",
+                "roh": "offen (Abfrage morgen)",
+                "zahl": null
               }
             ],
-            "erledigt": 3,
+            "erledigt": 4,
             "faellig": 14,
-            "quote": 0.21428571428571427,
-            "streak": 1,
+            "quote": 0.2857142857142857,
+            "streak": 2,
             "ausfallStreak": 0,
             "schnitt": 27,
             "trend": "besser"
@@ -7058,11 +7102,6 @@
               "numerisch": true
             },
             "verlauf": [
-              {
-                "status": "nichtFaellig",
-                "roh": "–",
-                "zahl": null
-              },
               {
                 "status": "nichtFaellig",
                 "roh": "–",
@@ -7127,6 +7166,11 @@
                 "status": "nichtFaellig",
                 "roh": "–",
                 "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "–",
+                "zahl": null
               }
             ],
             "erledigt": 0,
@@ -7169,11 +7213,6 @@
               },
               {
                 "status": "nichtFaellig",
-                "roh": "– (Winterpause bis Feb.)",
-                "zahl": null
-              },
-              {
-                "status": "nichtFaellig",
                 "roh": "–",
                 "zahl": null
               },
@@ -7210,6 +7249,11 @@
               {
                 "status": "nichtFaellig",
                 "roh": "– (Winterpause bis 02.02.)",
+                "zahl": null
+              },
+              {
+                "status": "nichtFaellig",
+                "roh": "–",
                 "zahl": null
               },
               {
@@ -7232,13 +7276,13 @@
             "trend": null
           }
         ],
-        "tageGesamt": 56,
-        "letzterEintrag": "2026-12-20",
-        "tageSeitLetztem": 2
+        "tageGesamt": 57,
+        "letzterEintrag": "2026-12-27",
+        "tageSeitLetztem": 0
       }
     },
     "noten": {
-      "capturedAt": "2026-12-22T14:39:24.346Z",
+      "capturedAt": "2026-12-27T20:00:21.880Z",
       "data": {
         "halbjahre": [
           {
@@ -8148,7 +8192,7 @@
       }
     },
     "projects": {
-      "capturedAt": "2026-12-22T14:39:24.506Z",
+      "capturedAt": "2026-12-27T20:00:21.970Z",
       "data": {
         "projects": [
           {
@@ -8232,21 +8276,16 @@
       }
     },
     "reminders": {
-      "capturedAt": "2026-12-22T14:39:24.550Z",
+      "capturedAt": "2026-12-27T20:00:22.041Z",
       "data": {
         "heute": [
           {
-            "icon": "🏛️",
-            "title": "Geschichte-Schulaufgabe Mo 21.12.2026, 08:00",
-            "details": "Stoff steht (Buch S. 58–91): [[04 Ressourcen/Schule/Geschichte/Geschichte-Schulaufgabe 21.12. - Erklärtexte zum ganzen Stoff.md]] · Lernblätter-PDF in `Claude Files/01 Schule/Geschichte/`. Nach Rückgabe: Note in beide Notendateien, dann `/testanalyse Geschichte`."
+            "icon": "🔑",
+            "title": "Heute 22.12. (Marcel: „mach ich gleich“): `claude auth login` im Terminal ausführen",
+            "details": "Die Anmeldung von Claude Code läuft frühestens am 22.12. ab (Warnung beim TikTok-Upload 17.12.); danach laufen Chrome-Uploads (TikTok, Etsy) nicht mehr."
           }
         ],
         "woche": [
-          {
-            "icon": "🔑",
-            "title": "Vor Di 22.12.: `claude auth login` im Terminal ausführen",
-            "details": "Die Anmeldung von Claude Code läuft frühestens am 22.12. ab (Warnung beim TikTok-Upload 17.12.); danach laufen Chrome-Uploads (TikTok, Etsy) nicht mehr."
-          },
           {
             "icon": "☁️",
             "title": "OneDrive-Papierkorb leeren – deine Entscheidung (danach endgültig weg)",
@@ -8265,12 +8304,7 @@
           {
             "icon": "👟",
             "title": "WICHTIG: Nike-Reklamation Fußballschuhe einreichen",
-            "details": "📅 Do 17.12. nicht geschafft → neuer Termin **Fr 18.12., 17:00–17:30** (nach Volleyball + Puffer). 🎯 **Keine Reparatur, sondern neue Schuhe oder Geld zurück.** Mercurial Superfly 10 Elite AG-Pro, Gr. 45.5, 167,99 €, Bestellnr. **C01569206714**, bestellt 26.02.2026. Löcher beidseitig im Socken-Kragen. Online-Antrag: https://www.nike.com/de/help/a/schuhe-garantie („Einen Anspruch einreichen“), Fotos: ganzer Schuh, Nahaufnahme Loch, Etikett mit Stylenummer. **Beweislastumkehr § 477 nur bis ca. Ende Feb. 2027.** 📝 **Formulartext:** „Bei meinen Mercurial Superfly 10 Elite AG-Pro (Bestellnummer C01569206714, bestellt am 26.02.2026) ist an beiden Schuhen der Socken-Kragen eingerissen, auf beiden Seiten ist ein Loch entstanden. Ich trage die Schuhe ausschließlich auf Kunstrasen, im normalen Fußballtraining und bei Spielen. Da der Schaden an beiden Schuhen gleichzeitig nach rund neun Monaten auftritt, gehe ich von einem Material- bzw. Verarbeitungsfehler aus. Eine Reparatur möchte ich nicht. Ich bitte um ein neues Paar im selben Modell und in derselben Größe (45.5) oder, falls das nicht möglich ist, um die Erstattung des Kaufpreises von 167,99 €. Fotos des gesamten Schuhs, der Löcher und des Etiketts sind angehängt.“"
-          },
-          {
-            "icon": "📈",
-            "title": "Wirtschaft-Schulaufgabe nachschreiben: Di 22.12.2026, 13:30",
-            "details": "(von Marcel am 18.12. gemeldet, als 🎓 im Kalender 13:30–15:00, Dauer 90 Min angenommen). Am 11.12. krank verpasst, Attest abgegeben. Bis dahin Stoff warm halten: [[04 Ressourcen/Schule/Wirtschaft/Wirtschaft-Schulaufgabe 11.12. - Erklärtexte zum ganzen Stoff.md]] · [[04 Ressourcen/Schule/Wirtschaft/Recht - Verzug, Schlechtleistung und Gewährleistung (S. 64-79).md]] · [[04 Ressourcen/Schule/Wirtschaft/Recht - Paragrafen-Übersicht und Gutachtenstil.md]] · PDF `Recht - Prüfungsschemata zum Ausdrucken.pdf` in `Claude Files/01 Schule/Wirtschaft/Schulaufgabe 11.12.2026 - Buch S. 54-79/`. Offen: Aufgaben/Beispiele aus dem Buch in denselben Ordner hochladen → eigene Notiz."
+            "details": "📅 17.12. und 18.12. nicht geschafft → neuer Termin **Mi 23.12., 15:00–15:30** (Marcel gewählt 22.12.). 🎯 **Keine Reparatur, sondern neue Schuhe oder Geld zurück.** Mercurial Superfly 10 Elite AG-Pro, Gr. 45.5, 167,99 €, Bestellnr. **C01569206714**, bestellt 26.02.2026. Löcher beidseitig im Socken-Kragen. Online-Antrag: https://www.nike.com/de/help/a/schuhe-garantie („Einen Anspruch einreichen“), Fotos: ganzer Schuh, Nahaufnahme Loch, Etikett mit Stylenummer. **Beweislastumkehr § 477 nur bis ca. Ende Feb. 2027.** 📝 **Formulartext:** „Bei meinen Mercurial Superfly 10 Elite AG-Pro (Bestellnummer C01569206714, bestellt am 26.02.2026) ist an beiden Schuhen der Socken-Kragen eingerissen, auf beiden Seiten ist ein Loch entstanden. Ich trage die Schuhe ausschließlich auf Kunstrasen, im normalen Fußballtraining und bei Spielen. Da der Schaden an beiden Schuhen gleichzeitig nach rund neun Monaten auftritt, gehe ich von einem Material- bzw. Verarbeitungsfehler aus. Eine Reparatur möchte ich nicht. Ich bitte um ein neues Paar im selben Modell und in derselben Größe (45.5) oder, falls das nicht möglich ist, um die Erstattung des Kaufpreises von 167,99 €. Fotos des gesamten Schuhs, der Löcher und des Etiketts sind angehängt.“"
           },
           {
             "icon": "🌐",
@@ -8278,9 +8312,14 @@
             "details": "sobald das neue Produkt fertig ist, erstes Listing **komplett als Entwurf** anlegen (Bilder + PDF + Texte + „with AI“), nicht veröffentlichen. Technik aus dem TikTok-Test (13.12.): `--add-dir` für den Dateiordner, max. **10,4 MB** pro Datei, Windows-Dateidialog geht nicht, jede Sitzung sieht nur ihre eigenen Tabs. Lautlos, Budget 3–5 $."
           },
           {
-            "icon": "🎨",
-            "title": "Etsy: Shopfarbe auswählen",
-            "details": "Banner und Profilbild im Manifestable-Stil liegen in 6 Farben vor (Purpurrot, Abendblau, Salbeigrün, Greige, Terrakotta, Anthrazit), Slogan „Plan your financial freedom“, Ordner `Claude Files/02 KI Business/Etsy/Stilentwürfe/Etsy-fertig/`. Vor dem Hochladen: (1) **Schriftlizenzen prüfen** (Cormorant Garamond, Jost, Pinyon Script → [[02 Projekte/Ledger Lane - Shop mit Leon/Lizenzen & erlaubte Quellen.md]]), (2) **Slogan im Markenregister prüfen** (DPMA + USPTO)."
+            "icon": "🔎",
+            "title": "Etsy: Slogan „Plan your financial freedom“ im Markenregister prüfen (DPMA + USPTO)",
+            "details": "Banner v3 mit Gummiband + Profilbild sind schon hochgeladen, Schriften am 26.12. geprüft (alle OFL 1.1). Bei einem Treffer: Slogan ändern und Banner neu bauen."
+          },
+          {
+            "icon": "✍️",
+            "title": "Etsy: Announcement, Story headline, FAQ (neu anlegen) und Seller details („Bourbr“-Tippfehler) eintragen",
+            "details": "Texte: Announcement v2 + 7 FAQ v2 (für die drei Arten druckbar/ausfüllbar/Autosumme) in [[02 Projekte/KI Business (Etsy Shop).md]], Abschnitt „Vorbereitete Texte für den Shop“. Shop title passt schon. Danach per Chrome gegenprüfen lassen."
           },
           {
             "icon": "👩",
@@ -8290,7 +8329,7 @@
           {
             "icon": "🛍️",
             "title": "Etsy – was noch offen ist:",
-            "details": "(1) ausfüllbares PDF mit Autosumme für beide Listings + zweites Produkt Spar-Challenge (noch kein Termin, Klausurenplan beachten) · (2) nächstes Produkt planen (Ziel ~20 Listings in 90 Tagen) · (3) Foto-Mockups (gebaut 16.11., Ordner „Mockups Foto“) – Marcel prüft und lädt hoch · (4) **Leon hat sich bis 13.12. nicht gemeldet → Ledger Lane allein:** Ordner und Absprache entsprechend anpassen. Beide Listings live seit 14.11. Details: [[02 Projekte/KI Business (Etsy Shop).md]]"
+            "details": "(1) ausfüllbares PDF mit Autosumme für beide Listings + zweites Produkt Spar-Challenge (noch kein Termin, Klausurenplan beachten) · (2) nächstes Produkt planen (Ziel ~20 Listings in 90 Tagen; Kandidat seit 25.12.: interaktiver Google-Sheets/Excel-Planer, Marcel überlegt noch) · (3) Foto-Mockups (gebaut 16.11., Ordner „Mockups Foto“) – Marcel prüft und lädt hoch · (4) **Leon hat sich bis 13.12. nicht gemeldet → Ledger Lane allein:** Ordner und Absprache entsprechend anpassen. Beide Listings live seit 14.11. Details: [[02 Projekte/KI Business (Etsy Shop).md]]"
           },
           {
             "icon": "🚗",
@@ -8376,15 +8415,15 @@
       }
     },
     "today": {
-      "capturedAt": "2026-12-22T14:39:24.660Z",
+      "capturedAt": "2026-12-27T20:00:22.179Z",
       "data": {
-        "path": "05 Daily Notes/2026-12-22.md",
-        "exists": false,
-        "content": null
+        "path": "05 Daily Notes/2026-12-27.md",
+        "exists": true,
+        "content": "# 2026-12-27\n\n## Log\n- 🛍️ ~20:20: **Erstes Etsy-Produkt (Neustart) entschieden.** Zuerst kommt der **Budget Planner 2027**, danach die undatierte Version aus denselben Seiten. Eingetragen in [[02 Projekte/Ledger Lane - Shop mit Leon/Entscheidungen.md]]. Die Art (druckbar, ausfüllbar oder Autosumme) ist noch offen. Als Nächstes legen wir die Seitenstruktur fest.\n\n## Nächster Schritt (bei Rückkehr)\n1. Seitenstruktur des Budget Planner 2027 festlegen, dann bauen. Alte Werkzeuge liegen in `Claude Files/02 KI Business/Etsy/Produkt 1 - Budget Planer/`.\n2. Marcel entscheidet die Art: druckbar, ausfüllbar oder mit Autosumme.\n3. **Am 28.12. beim ersten Kontakt:** Gemeinsam mit Marcel die Habit-Log-Lücke 21.–26.12. nachtragen (Marcels Wunsch). Dazu Lesen vom 20.12. und vom 27.12. abfragen (Minuten und Seiten)."
       }
     },
     "vault": {
-      "capturedAt": "2026-12-22T14:39:25.306Z",
+      "capturedAt": "2026-12-27T20:00:22.247Z",
       "data": {
         "files": [
           "00 Kontext/",
@@ -8401,7 +8440,7 @@
       }
     },
     "ausgaben": {
-      "capturedAt": "2026-12-22T14:39:10.523Z",
+      "capturedAt": "2026-12-27T20:00:17.920Z",
       "data": {
         "etsy": {
           "preisTypisch": 4.99,
